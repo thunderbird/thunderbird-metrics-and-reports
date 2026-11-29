@@ -15,7 +15,7 @@ _For **engineering**: the support signals worth investigating this month vs last
 
 | | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 1030 | 765 | ▼ -265 (-26%) |
+| Support questions (load) | 1030 | 773 | ▼ -257 (-25%) |
 | Version × cause spikes flagged | 15 | 6 | ▼ -9 |
 | — of which **new** regressions | 2 | 0 | ▼ -2 |
 | Cause-level surges flagged | 3 | 0 | ▼ -3 |
@@ -44,7 +44,7 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 | Cause clusters (provider / protocol / AV / feature) | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
 | feat:attachments | 107 | 11 | ▼ -96 (-90%) |
-| m:yahooemail | 53 | 26 | ▼ -27 (-51%) |
+| m:yahooemail | 53 | 27 | ▼ -26 (-49%) |
 | m:att | 28 | 5 | ▼ -23 (-82%) |
 | m:spectrum | 8 | 29 | ▲ +21 |
 | proto:oauth | 32 | 17 | ▼ -15 (-47%) |
@@ -60,7 +60,7 @@ _None — every cause cluster in November 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 251 | 181 | ▼ -70 (-28%) |
+| v153 | 251 | 184 | ▼ -67 (-27%) |
 | v157 | 262 | 4 | ▼ -258 (-98%) |
 | v159 | 48 | 158 | ▲ +110 (+229%) |
 | v158 | 169 | 15 | ▼ -154 (-91%) |
@@ -71,25 +71,25 @@ _None — every cause cluster in November 2026 has appeared in a prior month._
 
 | Operating-system mix | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 848 | 618 | ▼ -230 (-27%) |
-| os:linux | 83 | 64 | ▼ -19 (-23%) |
-| os:macos | 66 | 60 | ▼ -6 (-9%) |
-| os:android | 8 | 8 | ▬ 0 |
+| os:windows | 848 | 623 | ▼ -225 (-27%) |
+| os:linux | 83 | 65 | ▼ -18 (-22%) |
+| os:macos | 66 | 61 | ▼ -5 (-8%) |
+| os:android | 8 | 9 | ▲ +1 |
 | os:other | 9 | 3 | ▼ -6 |
 
 ### Topic mix
 
 | Topic mix | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 246 | 188 | ▼ -58 (-24%) |
+| send-and-receive-email | 246 | 190 | ▼ -56 (-23%) |
 | attachments | 183 | 12 | ▼ -171 (-93%) |
-| email-and-messaging | 88 | 79 | ▼ -9 (-10%) |
-| customization | 90 | 52 | ▼ -38 (-42%) |
+| email-and-messaging | 88 | 80 | ▼ -8 (-9%) |
+| customization | 90 | 53 | ▼ -37 (-41%) |
 | account-management | 38 | 74 | ▲ +36 (+95%) |
-| connectivity | 39 | 56 | ▲ +17 (+44%) |
+| connectivity | 39 | 57 | ▲ +18 (+46%) |
 
 ---
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · November 2026 vs October 2026._
 
-_Last updated: 2026-11-29 08:05 UTC_
+_Last updated: 2026-11-29 20:04 UTC_
