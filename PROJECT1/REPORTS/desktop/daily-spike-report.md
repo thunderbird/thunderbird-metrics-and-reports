@@ -5,12 +5,12 @@ title: DAILY: Thunderbird Desktop — Support Spike Report
 
 # DAILY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2026-09-02 … 2026-11-30 · **daily** grain · trailing 90 days · 2752 questions · no AI (regex + traditional stats)_
+_Generated 2026-09-02 … 2026-11-30 · **daily** grain · trailing 90 days · 2763 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 2752 questions, 30.6/day avg
-- **Answered (non-creator):** 2129/2752 (77%)
+- **Volume:** 2763 questions, 30.7/day avg
+- **Answered (non-creator):** 2138/2763 (77%)
 - **First-answer time (median):** 2.8h (p25 0.8h / p75 10.0h)
-- **Total volume trend:** `▆▆▅▃▃▆▅▅▄▅▃▄▄▅▆▄▃▃▃▄▅▇▅▄▃▃▄▄▅▅▅▄▄▇█▇▆▆▃▃▅▅▅▅▄▂▃▅▄▄▅▄▃▃▃▃▄▄▄▃▄▄▄▄▄▃▃▃▄▄▅▄▄▃▄▅▄▄▄▃▂▂▄▅▃▅▃▂▂▁`
+- **Total volume trend:** `▆▆▅▃▃▆▅▅▄▅▃▄▄▅▆▄▃▃▃▄▅▇▅▄▃▃▄▄▅▅▅▄▄▇█▇▆▆▃▃▅▅▅▅▄▂▃▅▄▄▅▄▃▃▃▃▄▄▄▃▄▄▄▄▄▃▃▃▄▄▅▄▄▃▄▅▄▄▄▃▂▂▄▅▃▅▃▂▂▂`
 
 > ⏱ **Reading spike timing:** a spike dates when users **piled in** — a *lagging* signal, usually days after an incident's onset and often near its resolution (e.g. the Jun 2023 Libero outage began ~Jun 14; the questions spiked Jun 19). Treat these as pain-cluster / triage signals, **not** real-time incident detection.
 
@@ -23,8 +23,8 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 
 | Signal | Lift | When | Version × Cause | Qs | Served | Example questions | Trend |
 |:--|---:|:--|:--|--:|:--|:--|:--|
-| 🆕 new | **111.7×** | 2026-10-06 | v140 × m:att | 4 | 75% ans · 2.7h | [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") [1610259](https://support.mozilla.org/questions/1610259 "Why Thunderbird on Linux will no longer connect to att.net email with POP3.") [1610309](https://support.mozilla.org/questions/1610309 "AOL setup on MX Linux... fails authentication SOLVED by mailnews.oauth.usePrivat") · [explore ↗](explorer.html#grain=daily&version=140&cause=m:att&period=2026-10-06) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| 🆕 new | **81.3×** | 2026-09-23 | v153 × m:alice_it | 5 | 100% ans · 3.1h | [1606888](https://support.mozilla.org/questions/1606888 "non mi funziona la mail alice.it") [1606928](https://support.mozilla.org/questions/1606928 "non ricevo le mail di Alicemail") [1606938](https://support.mozilla.org/questions/1606938 "Alice mail") [1607000](https://support.mozilla.org/questions/1607000 "non scarico messaggi") [1607026](https://support.mozilla.org/questions/1607026 "Non riesco a scaricare posta alice su thunderbid, mi da errore di collegamento..") · [explore ↗](explorer.html#grain=daily&version=153&cause=m:alice_it&period=2026-09-23) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▁█▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| 🆕 new | **111.9×** | 2026-10-06 | v140 × m:att | 4 | 75% ans · 2.7h | [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") [1610259](https://support.mozilla.org/questions/1610259 "Why Thunderbird on Linux will no longer connect to att.net email with POP3.") [1610309](https://support.mozilla.org/questions/1610309 "AOL setup on MX Linux... fails authentication SOLVED by mailnews.oauth.usePrivat") · [explore ↗](explorer.html#grain=daily&version=140&cause=m:att&period=2026-10-06) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| 🆕 new | **81.4×** | 2026-09-23 | v153 × m:alice_it | 5 | 100% ans · 3.1h | [1606888](https://support.mozilla.org/questions/1606888 "non mi funziona la mail alice.it") [1606928](https://support.mozilla.org/questions/1606928 "non ricevo le mail di Alicemail") [1606938](https://support.mozilla.org/questions/1606938 "Alice mail") [1607000](https://support.mozilla.org/questions/1607000 "non scarico messaggi") [1607026](https://support.mozilla.org/questions/1607026 "Non riesco a scaricare posta alice su thunderbid, mi da errore di collegamento..") · [explore ↗](explorer.html#grain=daily&version=153&cause=m:alice_it&period=2026-09-23) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▂▁█▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | 🆕 new | **7.7×** | 2026-10-04 | v157 × feat:attachments | 5 | 100% ans · 12.1h | [1609599](https://support.mozilla.org/questions/1609599 "na de laatste update kan ik geen bijlages toevoegen aan een e-mail") [1609601](https://support.mozilla.org/questions/1609601 "Change the app that opens email attachments") [1609642](https://support.mozilla.org/questions/1609642 "Attach button does not respond. Drag and Drop works. (bug2077590)") [1609643](https://support.mozilla.org/questions/1609643 "email beantwoorden, bijlage knop werkt niet") [1609719](https://support.mozilla.org/questions/1609719 "Unable to attach files to email") · [explore ↗](explorer.html#grain=daily&version=157&cause=feat:attachments&period=2026-10-04) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▄▂▅▅▅▄▆█▃▄▅▄▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | 🆕 new | **7.7×** | 2026-09-16 | v153 × m:yahooemail | 4 | 75% ans · 0.8h | [1604613](https://support.mozilla.org/questions/1604613 "Error messages.  t-bird Linux Mint ＂.p＂ and ＂UID Fetch＂") [1604699](https://support.mozilla.org/questions/1604699 "I messaggi di un account vanno anche in un secondo account") [1604799](https://support.mozilla.org/questions/1604799 "thunderbird deleting my emails from the POP server") [1604953](https://support.mozilla.org/questions/1604953 "Thunderbird won't send emails between  2 AOL accounts") · [explore ↗](explorer.html#grain=daily&version=153&cause=m:yahooemail&period=2026-09-16) | `▁▁▃▁▃▁▅▃▃▅▁▅▃▃█▁▃▃▁▁▁▁▃▁▃▃▁▃▁▃▃▁▃▁▃▁▁▅▃▁▁▃▁▁▁▁▁▁▁▃▃▁▁▁▅▃▁▁▁▁▁▁▁▁▁▁▁▃▁▁▃▃▁▁▁▃▃▃▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↗ spreading | **11.0×** | 2026-10-05 | v153 × feat:attachments | 6 | 83% ans · 0.6h | [1609864](https://support.mozilla.org/questions/1609864 "allegati che non si possono più inserire nell'email") [1609904](https://support.mozilla.org/questions/1609904 "Unable to attach a document to a return email") [1609918](https://support.mozilla.org/questions/1609918 "allegati") [1609979](https://support.mozilla.org/questions/1609979 "why can't i attach files to sent email?") [1609986](https://support.mozilla.org/questions/1609986 "not launching file explorer to attach files") [1610030](https://support.mozilla.org/questions/1610030 "Thunderbird ＂Attach＂ button nor yellow attach bar reminder functioning.") · [explore ↗](explorer.html#grain=daily&version=153&cause=feat:attachments&period=2026-10-05) | `▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▂▂▁█▇▇▇▂▆▁▃▅▃▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -38,7 +38,7 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 | ↗ spreading | **3.8×** | 2026-10-14 | v158 × m:gmail | 5 | 100% ans · 22.2h | [1611781](https://support.mozilla.org/questions/1611781 "Unable to write the email to the mailbox - can't pop download emails from gmail") [1611880](https://support.mozilla.org/questions/1611880 "Unable to Add a Gmail Account to Thunderbird Despite Successful Authentication") [1611900](https://support.mozilla.org/questions/1611900 "Address Books in Desktop Thundermail in Windows 11") [1611935](https://support.mozilla.org/questions/1611935 "Google Popup Sign-in from T-0Bird links to a *ghost*/ disabled gmail account") [1611950](https://support.mozilla.org/questions/1611950 "problem with double entries in the sent folder") · [explore ↗](explorer.html#grain=daily&version=158&cause=m:gmail&period=2026-10-14) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▃▂▂▁▂▄█▃▃▂▁▁▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↗ spreading | **3.7×** | 2026-09-07 | v155 × proto:pop | 4 | 75% ans · 5.2h | [1602660](https://support.mozilla.org/questions/1602660 "pop3 account creation error") [1602682](https://support.mozilla.org/questions/1602682 "Login to server pop3.virginmedia.com with username ******* failed") [1602703](https://support.mozilla.org/questions/1602703 "Thunderbird freezes downloading messages when it reaches a message from aliexpre") [1602714](https://support.mozilla.org/questions/1602714 "Is syncronization bidirectional with IMAP accounts?") · [explore ↗](explorer.html#grain=daily&version=155&cause=proto:pop&period=2026-09-07) | `▆▁▃▃▁█▁▁▃▆▃▁▁▃▁▁▃▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↗ spreading | **3.1×** | 2026-11-05 | v159 × m:gmail | 4 | 75% ans · 8.4h | [1616042](https://support.mozilla.org/questions/1616042 "How do I unsync my old email account that no longer exists from Thunderbird?") [1616054](https://support.mozilla.org/questions/1616054 "About the Gmail Data Transfer to Thunderbird") [1616142](https://support.mozilla.org/questions/1616142 "Google Caldav: Microsoft meeting notices stored locally but not on Google calend") [1616165](https://support.mozilla.org/questions/1616165 "One email account will not open.") · [explore ↗](explorer.html#grain=daily&version=159&cause=m:gmail&period=2026-11-05) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▃▃▅▅▃▁█▃▁▁▆▅▁▁▁▁▁▃▁▃▁▁▁▁▁▁▁▁▁▁▁▁` |
-| ↻ recurring | **14.6×** | 2026-10-10 | v153 × feat:attachments | 4 | 100% ans · 0.9h | [1611065](https://support.mozilla.org/questions/1611065 "Suddenly I can't attach anything to my emails!") [1611069](https://support.mozilla.org/questions/1611069 "it has not been possible to attach files to emails using the paperclip icon.") [1611096](https://support.mozilla.org/questions/1611096 "Can no longer attach photos with e-mail.") [1611102](https://support.mozilla.org/questions/1611102 "Can no longer attach photos with e-mail. (locked duplicate)") · [explore ↗](explorer.html#grain=daily&version=153&cause=feat:attachments&period=2026-10-10) | `▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▂▂▁█▇▇▇▂▆▁▃▅▃▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| ↻ recurring | **14.7×** | 2026-10-10 | v153 × feat:attachments | 4 | 100% ans · 0.9h | [1611065](https://support.mozilla.org/questions/1611065 "Suddenly I can't attach anything to my emails!") [1611069](https://support.mozilla.org/questions/1611069 "it has not been possible to attach files to emails using the paperclip icon.") [1611096](https://support.mozilla.org/questions/1611096 "Can no longer attach photos with e-mail.") [1611102](https://support.mozilla.org/questions/1611102 "Can no longer attach photos with e-mail. (locked duplicate)") · [explore ↗](explorer.html#grain=daily&version=153&cause=feat:attachments&period=2026-10-10) | `▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▂▂▁█▇▇▇▂▆▁▃▅▃▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↻ recurring | **12.2×** | 2026-10-08 | v153 × feat:attachments | 5 | 100% ans · 0.6h | [1610569](https://support.mozilla.org/questions/1610569 "The file picker does not open when you click the “Attach” button") [1610581](https://support.mozilla.org/questions/1610581 "Cannot attach files to emails in Thunderbird") [1610617](https://support.mozilla.org/questions/1610617 "Attachment function not accessible anymore") [1610652](https://support.mozilla.org/questions/1610652 "Attachment to an email is not possible with Tunderbird") [1610745](https://support.mozilla.org/questions/1610745 "Why can't I attach a document to my email") · [explore ↗](explorer.html#grain=daily&version=153&cause=feat:attachments&period=2026-10-08) | `▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▂▂▁█▇▇▇▂▆▁▃▅▃▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↻ recurring | **9.8×** | 2026-10-09 | v157 × feat:attachments | 8 | 100% ans · 6.8h | [1610829](https://support.mozilla.org/questions/1610829 "impossibile inserire allegati") [1610832](https://support.mozilla.org/questions/1610832 "No attachment possible") [1610834](https://support.mozilla.org/questions/1610834 "Keien Aänge weren geöffnet // No attachments will be opened") [1610883](https://support.mozilla.org/questions/1610883 "Ik kan geen bijlagen voegen bij mijn email") [1610903](https://support.mozilla.org/questions/1610903 "blokkering van bijlagen koppelen in emailbericht") [1610926](https://support.mozilla.org/questions/1610926 "I cannot attach files") +2 · [explore ↗](explorer.html#grain=daily&version=157&cause=feat:attachments&period=2026-10-09) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▄▂▅▅▅▄▆█▃▄▅▄▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↻ recurring | **9.8×** | 2026-10-07 | v153 × feat:attachments | 5 | 100% ans · 2.0h | [1610392](https://support.mozilla.org/questions/1610392 "Recurring Issue with Attachment Button in Thunderbird Desktop") [1610416](https://support.mozilla.org/questions/1610416 "sinds de update 153.4.0esr van 05 oktober kan ik geen bijlagen meer koppelen aan") [1610444](https://support.mozilla.org/questions/1610444 "Thunderbird has stopped to include attachments via key. Only drag and drop funct") [1610449](https://support.mozilla.org/questions/1610449 "A problem with sending attachments with an email") [1610548](https://support.mozilla.org/questions/1610548 "Unable to add an attachment to the email being sent") · [explore ↗](explorer.html#grain=daily&version=153&cause=feat:attachments&period=2026-10-07) | `▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▂▂▁█▇▇▇▂▆▁▃▅▃▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -75,12 +75,12 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 628 | `▃▃▂▁▂▃▃▄▃▃▂▃▄▄▄▃▂▂▂▃▃▅▄▂▃▂▃▃▄▃▄▃▂▆█▆▅▅▃▂▄▆▃▅▃▂▃▃▃▃▃▂▂▂▄▄▃▃▃▂▂▂▂▃▃▃▃▃▃▄▅▃▃▃▄▃▃▄▅▂▂▂▄▅▃▃▁▂▃▁` |
+| v153 | 630 | `▃▃▂▁▂▃▃▄▃▃▂▃▄▄▄▃▂▂▂▃▃▅▄▂▃▂▃▃▄▃▄▃▂▆█▆▅▅▃▂▄▆▃▅▃▂▃▃▃▃▃▂▂▂▄▄▃▃▃▂▂▂▂▃▃▃▃▃▃▄▅▃▃▃▄▃▃▄▅▂▂▂▄▅▃▃▁▂▃▂` |
 | v157 | 269 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▅▅▆▇█▇▇▇▃▃▆▅▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v155 | 242 | `▅▇▇▅▅▇▅▆▅▇▅▄▅█▄▂▂▁▁▁▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v156 | 223 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▆▅▂▄▅▅█▆▄▃▄▆▆▆▃▂▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v159 | 206 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂█▆▄▆█▆▃▆▆▄▅▇▆▃▂▂▁▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁` |
-| v158 | 184 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▆▆▅▄▂███▆▆▅▅▄▅▃▁▁▁▁▁▂▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| v158 | 185 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▆▆▅▄▂███▆▆▅▅▄▅▃▁▁▁▁▁▂▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 
 ### Top mail providers
 
@@ -108,9 +108,9 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| proto:imap | 237 | `▆▅▂▂▅█▂▅▂▆▂▁▇▄▅▄▃▁▃▃▂▂▂▄▂▃▂▄▆▃▅▃▄▅▅▄▁▃▂▃▂█▂▇▂▃▂▃▁▆▅▃▄▆▂▃▃▄▅▄▂▃▆▄▄█▂▁▃▅▄▆▄▅▆▆▄▁▃▄▅▂▄▄▄▃▃▂▁▂` |
+| proto:imap | 238 | `▆▅▂▂▅█▂▅▂▆▂▁▇▄▅▄▃▁▃▃▂▂▂▄▂▃▂▄▆▃▅▃▄▅▅▄▁▃▂▃▂█▂▇▂▃▂▃▁▆▅▃▄▆▂▃▃▄▅▄▂▃▆▄▄█▂▁▃▅▄▆▄▅▆▆▄▁▃▄▅▂▄▄▄▃▃▂▁▃` |
 | proto:pop | 157 | `▅▁▂▂▂█▃▁▃▇▂▁▃▃▃▃▃▂▃▃▃▆▇▂▃▃▅▅▃▅▃▁▂▃▅▅▁▃▂▃▂▃▅▃▃▂▂▃▂▃▆▃▆▂▂▂▅▂▁▃▁▂▅▃▁▅▂▂▁▅▂▅▃▅▃▁▃▃▃▂▃▁▃▂▁▁▅▂▁▁` |
-| proto:smtp | 138 | `▆▅▆▁▅▃▅▆▃▅▃▃▅▆█▆▆▁▁▆▅▅▁█▃▁▃▃▅▅█▃▁▃▅▃▁▃▁▃▁▃▃▃▅▁▁▃▃▃▅▅▁▃▆▃▃▃▅▅▆▅▃▃▃█▁▁▆█▃▁▆██▅▁▅▆▃▃▁▃▃▁▆█▁▁▃` |
+| proto:smtp | 139 | `▆▅▆▁▅▃▅▆▃▅▃▃▅▆█▆▆▁▁▆▅▅▁█▃▁▃▃▅▅█▃▁▃▅▃▁▃▁▃▁▃▃▃▅▁▁▃▃▃▅▅▁▃▆▃▃▃▅▅▆▅▃▃▃█▁▁▆█▃▁▆██▅▁▅▆▃▃▁▃▃▁▆█▁▁▅` |
 | proto:oauth | 76 | `▂▁▇▂▁▁▂▄▁▂▁▂▄▁▄▁▂▁▁▂▂▁▁▄▂▁▁▂▇▁▂▁▂▂▅▁▂▄▁▂▁▅▂▂▁▂▁▂▁▂▄▁▂▁▄█▂▁▁▅▂▂▁▁▄▂▁▂▁▅▂▁▂▂▂▁▂▂▂▁▁▁▁▂▁▁▁▁▁▂` |
 | proto:caldav | 15 | `▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁█▁▁▁▁▁▁██▁▁▁███▁▁▁█▁██▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁█▁▁▁▁█▁▁█▁▁▁▁▁▁▁` |
 | proto:ews | 12 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▅▁▁▁▁▅▁▁▁▁▅▁▁▁▅▁▁▁▁█▁▁▁▁▅▁▁▁▁▅▅▁▁▁▁▁▁▅▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -119,7 +119,7 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| av:defender | 11 | `▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▅▅▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▅▁▁▁▁▁▁▅▁▁▁▅▁` |
+| av:defender | 12 | `▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▅▅▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▅▁▁▁▁▁▁▅▁▁▁▅▅` |
 | av:norton | 11 | `▁▁▅▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▁▁▁▁▁██▁▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁` |
 | av:bitdefender | 10 | `▁▁▅▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁█▁▁▁▁▁▁▁▅▅▁▁▁▁` |
 | av:mcafee | 8 | `▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁██▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -130,9 +130,9 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 2264 | `▆▆▄▃▃▆▄▄▄▅▃▄▄▅▅▄▄▂▃▄▅▇▅▄▂▃▄▄▄▅▅▅▄▇█▆▆▆▃▃▄▅▄▅▄▃▂▅▄▅▄▄▃▃▃▃▄▄▄▃▃▅▄▄▄▃▃▃▄▄▄▄▄▃▄▅▄▃▄▃▂▂▄▄▃▄▃▂▂▁` |
-| os:linux | 211 | `▂▃▆▂▁▃▅▆▃▃▂▃▂▁▆▂▂▃▁▂▅▁▄▂▃▂█▂▇▄▃▃▃▄▅▇▁▃▂▅▅▄▃▃▄▁▄▂▅▃▇▅▂▁▄▆▆▃▅▁▃▂▃▄▆▃▃▆▅▁▅▄▄▂▃▂▅▄▅▁▂▁▃▄▂▆▁▂▂▁` |
-| os:macos | 189 | `▂▂▃▂▃▄▄▅▂▅▂▁▂▆▂▂▁▂▃▂▄▄▅▁▄▂▄▅▄▁▂▂▁▄▄█▂▂▂▁▅▄▃▅▂▁▅▄▂▂▃▂▂▇▄▂▂▂▅▂▅▁▁▃▁▂▁▂▅▅▄▃▅▃▅▅▅▄▅▃▂▁▅▃▂▄▁▂▄▁` |
+| os:windows | 2272 | `▆▆▄▃▃▆▄▄▄▅▃▄▄▅▅▄▄▂▃▄▅▇▅▄▂▃▄▄▄▅▅▅▄▇█▆▆▆▃▃▄▅▄▅▄▃▂▅▄▅▄▄▃▃▃▃▄▄▄▃▃▅▄▄▄▃▃▃▄▄▄▄▄▃▄▅▄▃▄▃▂▂▄▄▃▄▃▂▂▂` |
+| os:linux | 213 | `▂▃▆▂▁▃▅▆▃▃▂▃▂▁▆▂▂▃▁▂▅▁▄▂▃▂█▂▇▄▃▃▃▄▅▇▁▃▂▅▅▄▃▃▄▁▄▂▅▃▇▅▂▁▄▆▆▃▅▁▃▂▃▄▆▃▃▆▅▁▅▄▄▂▃▂▅▄▅▁▂▁▃▄▂▆▁▂▂▃` |
+| os:macos | 190 | `▂▂▃▂▃▄▄▅▂▅▂▁▂▆▂▂▁▂▃▂▄▄▅▁▄▂▄▅▄▁▂▂▁▄▄█▂▂▂▁▅▄▃▅▂▁▅▄▂▂▃▂▂▇▄▂▂▂▅▂▅▁▁▃▁▂▁▂▅▅▄▃▅▃▅▅▅▄▅▃▂▁▅▃▂▄▁▂▄▂` |
 | os:android | 22 | `█▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▅▁▁▁▁▁▅▁▁▁▁▁▅▁▁▁▅▁▁▁▁▅▁▁▁▁▁▁▁▅▁█▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▅▁▅▅▁▅▁▁▁▁▅▁▁▅▁▁▁▅▁` |
 | os:other | 16 | `▁▁▁▁▁▅▁▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▅▅▁▁▁▁▅▁▅▅▅▁▁▁▅▁▅▅▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▁` |
 
@@ -151,4 +151,4 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 _Notes: spikes detected at **daily** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-daily-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-daily-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-daily-rollup.csv`._
 
-_Last updated: 2026-11-30 04:36 UTC_
+_Last updated: 2026-11-30 16:37 UTC_
