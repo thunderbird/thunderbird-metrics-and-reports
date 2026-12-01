@@ -5,18 +5,18 @@ title: Thunderbird Desktop Report - 2026-12
 
 # Thunderbird Desktop Report - 2026-12
 
-*Last updated: 2026-12-01T21:12:00.300830*
+*Last updated: 2026-12-01T22:12:38.844536*
 
 ## Summary
 
 | Date | Num Questions | Num Solved | Solved Percentage | Num Ignored | Ignored Percentage | Synthetic Solved By Random Contributors | Synthetic Solved By Random Contributors Percentage | Synthetic Solved By Trusted Contributors | Synthetic Solved By Trusted Contributors Percentage | Synthetic Solved Rate |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12 | 21 | 1 | 5 | 10 | 48 | 1 | 5 | 8 | 38 | 43 |
+| 2026-12 | 29 | 1 | 3 | 11 | 38 | 2 | 7 | 11 | 38 | 41 |
 
 ## Details
 
 | Date | Question Ids Question Creator Answered Last | Question Ids Trusted Contributor Answered Last | Question Ids Random Contributor Answered Last |
 | --- | --- | --- | --- |
-| 2026-12 | 1620991 | [1620932](https://support.mozilla.org/questions/1620932 "Tags on emails not remaining attached"); [1620934](https://support.mozilla.org/questions/1620934 "Outgoing email is slow and doesn't always work."); [1620943](https://support.mozilla.org/questions/1620943 "DONATE"); [1621012](https://support.mozilla.org/questions/1621012 "Thunderbird not loading emails after the latest update"); [1621027](https://support.mozilla.org/questions/1621027 "I need all folders to be subscribed by default when adding an email account."); [1621048](https://support.mozilla.org/questions/1621048 "Can i retrieve my 2019 gmail. I think i deleted it"); [1621049](https://support.mozilla.org/questions/1621049 "How do I delete unread messages (many) in Thunderbird."); [1621056](https://support.mozilla.org/questions/1621056 "password hassle") | 1621033 |
+| 2026-12 | [1620991](https://support.mozilla.org/questions/1620991 "Windows 11, Troubleshoot Mode Stuck"); [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled"); [1621041](https://support.mozilla.org/questions/1621041 "Apply current view to .... Folder and their childrens does not work any longer"); [1621133](https://support.mozilla.org/questions/1621133 "I cannot attach to a message in Mac version because the attachment window is non") | [1620932](https://support.mozilla.org/questions/1620932 "Tags on emails not remaining attached"); [1620934](https://support.mozilla.org/questions/1620934 "Outgoing email is slow and doesn't always work."); [1620942](https://support.mozilla.org/questions/1620942 "How do I get all my emails from the older version of Thunderbird on the new vers"); [1620943](https://support.mozilla.org/questions/1620943 "DONATE"); [1621012](https://support.mozilla.org/questions/1621012 "Thunderbird not loading emails after the latest update"); [1621027](https://support.mozilla.org/questions/1621027 "I need all folders to be subscribed by default when adding an email account."); [1621048](https://support.mozilla.org/questions/1621048 "Can i retrieve my 2019 gmail. I think i deleted it"); [1621049](https://support.mozilla.org/questions/1621049 "How do I delete unread messages (many) in Thunderbird."); [1621056](https://support.mozilla.org/questions/1621056 "password hassle"); [1621086](https://support.mozilla.org/questions/1621086 "won't accept password"); [1621136](https://support.mozilla.org/questions/1621136 "Exactly what does Thunderbird do?") | [1621033](https://support.mozilla.org/questions/1621033 "non riesco aprire thunderbird, mi compare una schermata con la barra strumenti, "); [1621120](https://support.mozilla.org/questions/1621120 "come posso importare delle cartelle locali di posta da un pc ad un altro") |
 
 [Back to Dashboard](/)
