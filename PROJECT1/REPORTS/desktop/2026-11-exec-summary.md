@@ -5,7 +5,7 @@ title: "2026-11 exec summary: Thunderbird Desktop support spikes"
 
 # November 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-11. It covers 780 Thunderbird Desktop support questions. The tool wrote this page on 2026-11-30 05:32 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-11. It covers 801 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-01 05:38 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -27,36 +27,34 @@ Executive summary for 2026-11. It covers 780 Thunderbird Desktop support questio
 
 </details>
 
-## November 2026: 18 spikes to investigate
+## November 2026: 19 spikes to investigate
 
-13 of them tie to a Thunderbird version. 5 of them are cause-level. Every row is in the collapsed blocks below.
+13 of them tie to a Thunderbird version. 6 of them are cause-level. Every row is in the collapsed blocks below.
 
-November 2026 is still in progress. The counts will grow.
-
-In short: Calendar and SMTP. Both are in [What stands out](#what-stands-out), with 6 smaller clusters.
+In short: Calendar and OAuth. Both are in [What stands out](#what-stands-out), with 7 smaller clusters.
 
 | Detector | daily | weekly | monthly |
 |:--|--:|--:|--:|
 | version×cause (a release caused the problem) | 6 | 7 | 0 |
-| cause-level (mail host, protocol, antivirus, feature) | 1 | 4 | 0 |
+| cause-level (mail host, protocol, antivirus, feature) | 1 | 4 | 1 |
 
 Three more numbers for context:
 
-- Volume: 780 questions. 379 of them (49%) carry a cause tag. The count per day was `▆▇▇▆▆▆▅▅▇▇█▇▇▅▆█▇▆▇▅▄▄▇█▅█▅▃▃▂`, one block per day from November 1 to November 30.
-- Answers: 615 of the 780 questions (79%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.0 hours.
-- Release-adoption version spikes: 33. Users move to a new release, so the bare counts rise. These are not incidents.
+- Volume: 801 questions. 387 of them (48%) carry a cause tag. The count per day was `▆▇▇▆▆▆▅▅▇▇█▇▇▅▆█▇▆▇▅▄▄▇█▅█▅▃▃▆`, one block per day from November 1 to November 30.
+- Answers: 633 of the 801 questions (79%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.0 hours.
+- Release-adoption version spikes: 35. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All November 2026 detail](#all-november-2026-detail) below.
 
 ## What stands out {#what-stands-out}
 
 1. Calendar ([`feat:calendar`](explorer.html#grain=monthly&cause=feat:calendar&period=2026-11), 3 spikes): 24 questions in November, under the monthly bar. It peaked on 2026-11-01 at 9.0 times expected, on Thunderbird 159.
-2. SMTP ([`proto:smtp`](explorer.html#grain=monthly&cause=proto:smtp&period=2026-11), 2 spikes): 50 questions in November, under the monthly bar. It peaked on 2026-11-15 at 7.1 times expected, on Thunderbird 153.
-3. OAuth ([`proto:oauth`](explorer.html#grain=monthly&cause=proto:oauth&period=2026-11), 2 spikes): 18 questions in November, under the monthly bar. It peaked in the week of 2026-10-26 at 7.0 times expected, on Thunderbird 158.
-4. IMAP ([`proto:imap`](explorer.html#grain=monthly&cause=proto:imap&period=2026-11), 2 spikes): 81 questions in November, under the monthly bar. It peaked on 2026-11-21 at 6.5 times expected, on Thunderbird 160.
+2. OAuth ([`proto:oauth`](explorer.html#grain=monthly&cause=proto:oauth&period=2026-11), 2 spikes): 18 questions in November, under the monthly bar. It peaked in the week of 2026-10-26 at 7.1 times expected, on Thunderbird 158.
+3. SMTP ([`proto:smtp`](explorer.html#grain=monthly&cause=proto:smtp&period=2026-11), 2 spikes): 51 questions in November, under the monthly bar. It peaked on 2026-11-15 at 7.1 times expected, on Thunderbird 153.
+4. IMAP ([`proto:imap`](explorer.html#grain=monthly&cause=proto:imap&period=2026-11), 2 spikes): 82 questions in November, under the monthly bar. It peaked on 2026-11-21 at 6.5 times expected, on Thunderbird 160.
 5. Gmail ([`m:gmail`](explorer.html#grain=monthly&cause=m:gmail&period=2026-11), 3 spikes): 85 questions in November, under the monthly bar. It peaked on 2026-11-10 at 6.0 times expected, on Thunderbird 153.
 
-3 more clusters fired: [`m:spectrum`](explorer.html#grain=monthly&cause=m:spectrum&period=2026-11), [`m:comcast`](explorer.html#grain=monthly&cause=m:comcast&period=2026-11), [`feat:import_export`](explorer.html#grain=monthly&cause=feat:import_export&period=2026-11). They are in the detail below.
+4 more clusters fired: [`m:spectrum`](explorer.html#grain=monthly&cause=m:spectrum&period=2026-11), [`m:comcast`](explorer.html#grain=monthly&cause=m:comcast&period=2026-11), [`feat:import_export`](explorer.html#grain=monthly&cause=feat:import_export&period=2026-11), [`m:thundermail`](explorer.html#grain=monthly&cause=m:thundermail&period=2026-11). They are in the detail below.
 
 In 4 clusters, fewer than 60% of the questions got an answer: `v159 × feat:calendar` on 2026-11-01 (25% answered), `v153 × m:gmail` on 2026-11-10 (40% answered), `v158 × proto:oauth` in the week of 2026-10-26 (0% answered), `v153 × proto:oauth` in the week of 2026-10-26 (50% answered).
 
@@ -101,7 +99,7 @@ Cause alone:
 |:--|--:|:--|:--|--:|:--|:--|:--|
 | daily | 9.0× | 2026-11-01 | v159 × feat:calendar | 4 | 25% answered (below 60%), 0.5h | spreading | [1615309](https://support.mozilla.org/questions/1615309 "When I create an event in the Thunderbird calendar and enter text in the “Detail") [1615363](https://support.mozilla.org/questions/1615363 "TB 159 - Graph Calendar not automatically detected on account setup") [1615397](https://support.mozilla.org/questions/1615397 "Make Calendar Notification Window AlwaysOnTop") [1615399](https://support.mozilla.org/questions/1615399 "＂Thunderbird＂ access to Calendar functions are NOT FUNCTIONING at all. Thanks fo") |
 | daily | 7.1× | 2026-11-15 | v153 × proto:smtp | 4 | 75% answered, 1.9h | spreading | [1618157](https://support.mozilla.org/questions/1618157 "I can receive Thunderbird message but I cannot send.") [1618242](https://support.mozilla.org/questions/1618242 "Email body is not showing in Thundirbird, but is visible in Apple Mail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
-| weekly | 7.0× | 2026-10-26 | v158 × proto:oauth | 5 | 0% answered (below 60%) | spreading | [1614222](https://support.mozilla.org/questions/1614222 "Outlook.de receives mail but cannot send with OAuth2: “SmtpClientAuthentication ") [1614358](https://support.mozilla.org/questions/1614358 "Thunderbird has stopped downloading emails from Yahoo") [1614376](https://support.mozilla.org/questions/1614376 "Outlook email account can receive mail but loses authentication and stop sending") [1614513](https://support.mozilla.org/questions/1614513 "Thunderbird 158.1 receives emails from my new Outlook.com account but cannot sen") [1614656](https://support.mozilla.org/questions/1614656 "Authentication Failure (outlook)") |
+| weekly | 7.1× | 2026-10-26 | v158 × proto:oauth | 5 | 0% answered (below 60%) | spreading | [1614222](https://support.mozilla.org/questions/1614222 "Outlook.de receives mail but cannot send with OAuth2: “SmtpClientAuthentication ") [1614358](https://support.mozilla.org/questions/1614358 "Thunderbird has stopped downloading emails from Yahoo") [1614376](https://support.mozilla.org/questions/1614376 "Outlook email account can receive mail but loses authentication and stop sending") [1614513](https://support.mozilla.org/questions/1614513 "Thunderbird 158.1 receives emails from my new Outlook.com account but cannot sen") [1614656](https://support.mozilla.org/questions/1614656 "Authentication Failure (outlook)") |
 | daily | 6.5× | 2026-11-21 | v160 × proto:imap | 4 | 75% answered, 23.1h | spreading | [1619242](https://support.mozilla.org/questions/1619242 "Incoming emails are duplicated") [1619318](https://support.mozilla.org/questions/1619318 "problem with deleted items") [1619329](https://support.mozilla.org/questions/1619329 "Cannot setup Cogeco email in Thunderbird....error ＂cannot find server＂ all setti") [1619368](https://support.mozilla.org/questions/1619368 "Deletes and moves of e-mail messages from IMAP-inbox not synced to server") |
 | daily | 6.0× | 2026-11-10 | v153 × m:gmail | 5 | 40% answered (below 60%), 2.0h | spreading | [1617146](https://support.mozilla.org/questions/1617146 "I have one email that will not allow other emails to forward to it (inbox doesn'") [1617152](https://support.mozilla.org/questions/1617152 "Thunderbird cannot send emails from multiple accounts – SMTP timeouts and OAuth2") [1617168](https://support.mozilla.org/questions/1617168 "email scomparse") [1617219](https://support.mozilla.org/questions/1617219 "missing emails") [1617255](https://support.mozilla.org/questions/1617255 "su un PC non scarico più la posta di una casella Aruba e di una casella Gmail") |
 | weekly | 5.2× | 2026-10-26 | v159 × feat:calendar | 10 | 70% answered, 17.5h | spreading | [1614718](https://support.mozilla.org/questions/1614718 "How do I turn off the sound for event notifications in the calendar?") [1614764](https://support.mozilla.org/questions/1614764 "My calendar stopped working (will not load my calendars), cannot change day , mo") [1614798](https://support.mozilla.org/questions/1614798 "Das Update killt den Kalender") [1614819](https://support.mozilla.org/questions/1614819 "il calendario non funziona") [1614962](https://support.mozilla.org/questions/1614962 "159.0 - Calendar is blanked post-update, & my Advanced Settings screens don't ma") [1615035](https://support.mozilla.org/questions/1615035 "How do I connect to a Microsoft 365 calendar with the new 159 version of Thunder") +4 |
@@ -116,7 +114,7 @@ Cause alone:
 </details>
 
 <details markdown="1">
-<summary>Cause-level spikes (mail host, protocol, antivirus, feature), 5 rows</summary>
+<summary>Cause-level spikes (mail host, protocol, antivirus, feature), 6 rows</summary>
 
 | Grain | Rise | When | Cause | Questions | Served | Baseline | Example questions |
 |:--|--:|:--|:--|--:|:--|--:|:--|
@@ -125,11 +123,12 @@ Cause alone:
 | weekly | 4.0× | 2026-10-26 | feat:calendar | 16 | 62% answered, 14.1h | 4.0 | [1614162](https://support.mozilla.org/questions/1614162 "Subscribed (internet) calendars disappear") [1614410](https://support.mozilla.org/questions/1614410 "Calendar sidebar - missing data for series") [1614493](https://support.mozilla.org/questions/1614493 "Calendar Event Automatically Created from Email") [1614652](https://support.mozilla.org/questions/1614652 "How do I stop notifications from one calendar?") [1614718](https://support.mozilla.org/questions/1614718 "How do I turn off the sound for event notifications in the calendar?") [1614764](https://support.mozilla.org/questions/1614764 "My calendar stopped working (will not load my calendars), cannot change day , mo") +10 |
 | daily | 3.6× | 2026-11-10 | m:gmail | 9 | 67% answered, 3.6h | 2.5 | [1617048](https://support.mozilla.org/questions/1617048 "How can I change to new email provider but keep all my folders?") [1617070](https://support.mozilla.org/questions/1617070 "Outlook.com IMAP OAuth2 fails with ＂User is authenticated but not connected＂") [1617146](https://support.mozilla.org/questions/1617146 "I have one email that will not allow other emails to forward to it (inbox doesn'") [1617152](https://support.mozilla.org/questions/1617152 "Thunderbird cannot send emails from multiple accounts – SMTP timeouts and OAuth2") [1617168](https://support.mozilla.org/questions/1617168 "email scomparse") [1617219](https://support.mozilla.org/questions/1617219 "missing emails") +3 |
 | weekly | 3.5× | 2026-11-02 | m:spectrum | 7 | 86% answered, 2.4h | 2.0 | [1616136](https://support.mozilla.org/questions/1616136 "Intermittent server refusals on Spectrum") [1616162](https://support.mozilla.org/questions/1616162 "How do I change email servers?") [1616242](https://support.mozilla.org/questions/1616242 "Issue is with spectrum server mail.twc.com   error message sending and rec e mai") [1616383](https://support.mozilla.org/questions/1616383 "Not able to send mail") [1616508](https://support.mozilla.org/questions/1616508 "Keeps asking for passwords") [1616527](https://support.mozilla.org/questions/1616527 "Issues with spectrum email") +1 |
+| monthly | 3.2× | 2026-11 | m:thundermail | 8 | 75% answered, 8.9h | 2.5 | [1615316](https://support.mozilla.org/questions/1615316 "Folders disappear") [1616030](https://support.mozilla.org/questions/1616030 "How to add an additional e-dress to my Thundermail account.") [1616772](https://support.mozilla.org/questions/1616772 "Thunderbird / Thundermail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618778](https://support.mozilla.org/questions/1618778 "I installed Thunderbird without Thundermail account. Now I'm locked out of my em") [1620206](https://support.mozilla.org/questions/1620206 "Cannot add new Thundermail account to established Thunderbird installation") +2 |
 
 </details>
 
 <details markdown="1">
-<summary>Release-adoption version and operating-system spikes (not incidents), 33 rows</summary>
+<summary>Release-adoption version and operating-system spikes (not incidents), 35 rows</summary>
 
 Version and operating system are filters, not causes. A rise in the bare count of one version is release adoption, not a regression. The rows are here for manual checking only.
 
@@ -153,10 +152,11 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | daily | 10.7× | 2026-11-24 | tb_version_major | 160 | 16 [1619713](https://support.mozilla.org/questions/1619713 "is there a limit to number of sub-folders allowed in thunderbird") [1619724](https://support.mozilla.org/questions/1619724 "Thunderbirdで、2026年11月4日以降、Yahoo!メールは送受信できず、ぷららメールも受信はできるものの送信できない状態が、2台のPCで続いていま") | 1.5 |
 | daily | new | 2026-11-26 | tb_version_major | 161 | 12 [1620085](https://support.mozilla.org/questions/1620085 "color labels") [1620091](https://support.mozilla.org/questions/1620091 "On 11/18/26 Bluebird locked me out - what happened?") | 0.0 |
 | daily | new | 2026-11-27 | tb_version_major | 161 | 11 [1620283](https://support.mozilla.org/questions/1620283 "When I delete an e-mail, it opens the next e-mail, how to stop") [1620311](https://support.mozilla.org/questions/1620311 "PDF attachments from Thunderbird fail DKIM at Microsoft; the same PDFs pass from") | 0.0 |
-| monthly | new | 2026-11 | tb_version_major | 158 | 15 [1615305](https://support.mozilla.org/questions/1615305 "Alert from added account: failure due to backend error") [1615599](https://support.mozilla.org/questions/1615599 "Persistent Microsoft 365 / GoDaddy SMTP authentication failure in Thunderbird de") | 0.0 |
+| daily | new | 2026-11-30 | tb_version_major | 161 | 11 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
+| monthly | new | 2026-11 | tb_version_major | 158 | 16 [1615305](https://support.mozilla.org/questions/1615305 "Alert from added account: failure due to backend error") [1615599](https://support.mozilla.org/questions/1615599 "Persistent Microsoft 365 / GoDaddy SMTP authentication failure in Thunderbird de") | 0.0 |
 | monthly | new | 2026-11 | tb_version_major | 159 | 158 [1615309](https://support.mozilla.org/questions/1615309 "When I create an event in the Thunderbird calendar and enter text in the “Detail") [1615314](https://support.mozilla.org/questions/1615314 "I got a mail from Roundcube Webmail who asks me to upgrade. Shoul I upgrade?") | 0.0 |
-| monthly | new | 2026-11 | tb_version_major | 160 | 156 [1617328](https://support.mozilla.org/questions/1617328 "Hotmail account: OAuth2 sign-in succeeds but IMAP/POP always fails with ＂Authent") [1617336](https://support.mozilla.org/questions/1617336 "Retention policy ＂delete all but the most recent x messages＂ deletes messages on") | 0.0 |
-| monthly | new | 2026-11 | tb_version_major | 161 | 44 [1617525](https://support.mozilla.org/questions/1617525 "What do I put in for the host name when getting a new email address") [1619136](https://support.mozilla.org/questions/1619136 "I get an timeout message when trying to send emails.") | 0.0 |
+| monthly | new | 2026-11 | tb_version_major | 160 | 158 [1617328](https://support.mozilla.org/questions/1617328 "Hotmail account: OAuth2 sign-in succeeds but IMAP/POP always fails with ＂Authent") [1617336](https://support.mozilla.org/questions/1617336 "Retention policy ＂delete all but the most recent x messages＂ deletes messages on") | 0.0 |
+| monthly | new | 2026-11 | tb_version_major | 161 | 53 [1617525](https://support.mozilla.org/questions/1617525 "What do I put in for the host name when getting a new email address") [1619136](https://support.mozilla.org/questions/1619136 "I get an timeout message when trying to send emails.") | 0.0 |
 | weekly | new | 2026-10-26 | tb_version_major | 158 | 24 [1614162](https://support.mozilla.org/questions/1614162 "Subscribed (internet) calendars disappear") [1614179](https://support.mozilla.org/questions/1614179 "[URGENT] Request to Force Stop Email Loop & Clear Server Queue - [redacted]@lead") | 0.0 |
 | weekly | new | 2026-10-26 | tb_version_major | 159 | 60 [1614545](https://support.mozilla.org/questions/1614545 "Address book hangs when I click on any entry in it") [1614661](https://support.mozilla.org/questions/1614661 "Warum ＂keine Nachrichten＂ bevor die E-Mails aufklappen?") | 0.0 |
 | weekly | new | 2026-11-02 | tb_version_major | 159 | 88 [1615502](https://support.mozilla.org/questions/1615502 "Unable to create a new email Folder") [1615510](https://support.mozilla.org/questions/1615510 "Wie kann die Schriftfarbe in Thunderbird/Terminkalender/Neuer Termin/Beschreibun") | 0.0 |
@@ -168,6 +168,7 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | weekly | 4.7× | 2026-11-16 | tb_version_major | 149 | 7 [1618601](https://support.mozilla.org/questions/1618601 "No emails received or sent") [1618652](https://support.mozilla.org/questions/1618652 "ho un account mail che usavo con outlook, ora voglio inserirlo in thunderbird ma") | 1.5 |
 | weekly | new | 2026-11-23 | tb_version_major | 161 | 40 [1619886](https://support.mozilla.org/questions/1619886 "Keep having to sign into gmail accounts since OAuth started last week. Passwords") [1619978](https://support.mozilla.org/questions/1619978 "Wir erhalten laufend : Wed, 25 Nov 2026 13:09:56 +0100 Mail Delivery System <mai") | 0.0 |
 | weekly | 70.0× | 2026-11-23 | tb_version_major | 160 | 35 [1619535](https://support.mozilla.org/questions/1619535 "Unread count discrepancy") [1619545](https://support.mozilla.org/questions/1619545 "all mails deleted") | 0.5 |
+| weekly | new | 2026-11-30 | tb_version_major | 161 | 11 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
 
 </details>
 
@@ -178,11 +179,11 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v153 | 187 | `▂▃▃▄▄▄▄▄▅▆▇▅▄▅▇▅▅▆█▃▂▂▆▇▄▅▂▃▄▂` |
+| v153 | 189 | `▂▃▃▄▄▄▄▄▅▆▇▅▄▅▇▅▅▆█▃▂▂▆▇▄▅▂▃▄▃` |
 | v159 | 158 | `▆█▆▃▆▆▄▅▇▆▃▂▂▁▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁` |
-| v160 | 156 | `▁▁▁▁▁▁▁▁▁▂▃▃▆▃▃█▅▃▄▃▃▄▅▆▁▂▂▁▁▁` |
-| v161 | 44 | `▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▁▁▂▄█▇▅▃▂` |
-| v140 | 33 | `▂▅▂▂▁▂▁▁▂▄▇█▄▁▁▁▂▁▁▂▁▂▇▂▂▂▁▂▂▁` |
+| v160 | 158 | `▁▁▁▁▁▁▁▁▁▂▃▃▆▃▃█▅▃▄▃▃▄▅▆▁▂▂▁▁▂` |
+| v161 | 53 | `▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▁▁▂▄█▇▅▃▇` |
+| v140 | 34 | `▂▅▂▂▁▂▁▁▂▄▇█▄▁▁▁▂▁▁▂▁▂▇▂▂▂▁▂▂▂` |
 | v115 | 19 | `▃▃▁▁▆▃▁▁▃▁▁▁▃▃▁▁▃▃▁▃▃▁▆▆█▁▁▁▁▁` |
 
 The mail hosts named most often were:
@@ -190,11 +191,11 @@ The mail hosts named most often were:
 | Value | Questions | Count per day |
 |:--|--:|:--|
 | m:gmail | 85 | `▃▃▃▃▆▃▁▁▃█▅▆▄▂▃▆▃▃▃▃▃▃▃▄▃▂▃▁▂▁` |
-| m:microsoftemail | 51 | `▃▃▃▁▃▂▂▁▃▆▂▃▃▃▃▅▃▂█▃▂▁▆▂▁▁▆▂▂▁` |
+| m:microsoftemail | 53 | `▃▃▃▁▃▂▂▁▃▆▂▃▃▃▃▅▃▂█▃▂▁▆▂▁▁▆▂▂▃` |
 | m:spectrum | 29 | `▁▁▁▁▅▅▆▁▅▅▁▁▃█▃█▅▃▃▅▃▁▁▁▁▁▃▁▁▁` |
 | m:yahooemail | 28 | `▁▃▃▁▃▁▁█▃▃▃▃▅▃▁▃▅▃▁▃▃▁▅▃▁▁▃▅▃▃` |
+| m:thundermail | 8 | `█▁▁█▁▁▁▁█▁▁▁▁▁█▁▁█▁▁▁▁▁▁▁██▁▁█` |
 | m:comcast | 8 | `▃▁▁▁▁▃▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁█▃▃▁▁▁▁▁▁` |
-| m:thundermail | 7 | `█▁▁█▁▁▁▁█▁▁▁▁▁█▁▁█▁▁▁▁▁▁▁██▁▁▁` |
 
 The Thunderbird features named most often were:
 
@@ -202,8 +203,8 @@ The Thunderbird features named most often were:
 |:--|--:|:--|
 | feat:calendar | 24 | `█▅▄▁▂▁▂▂▁▁▂▂▂▁▁▁▁▁▄▂▁▁▂▁▂▁▄▁▂▁` |
 | feat:import_export | 21 | `▁▃▃▁▁▁▁▃█▁▆▆▃▁▃▃▁▃▃▆▁▁▁▃▃▃▁▁▃▁` |
-| feat:junk | 14 | `▁██▁█▅▁▁█▁▁▁█▁▁▅▁▁▁▁▁▁▅▁▁▅▁▁▁▁` |
-| feat:search | 11 | `█▁█▁▁▁▁▁▁▁▁██▁▁██▁▁██▁█▁▁▁▁██▁` |
+| feat:junk | 15 | `▁██▁█▅▁▁█▁▁▁█▁▁▅▁▁▁▁▁▁▅▁▁▅▁▁▁▅` |
+| feat:search | 12 | `█▁█▁▁▁▁▁▁▁▁██▁▁██▁▁██▁█▁▁▁▁███` |
 | feat:addressbook | 11 | `▁▅█▁█▅▅▁▅▁▅▁▁▁▁▁▁▅▁▁▁▁▁▁▁▅▁▁▁▁` |
 | feat:attachments | 11 | `▁▁▁▁▁▅▁▁▁▁▁▁▁▁▅▁▅▁▁█▁▅▅▅▅▁█▁▁▁` |
 
@@ -211,8 +212,8 @@ The protocols named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| proto:imap | 81 | `▂▃▆▄▄█▂▁▃▅▄▆▄▅▆▆▄▁▃▄▅▂▄▄▄▃▃▂▁▂` |
-| proto:smtp | 50 | `▆▅▃▃▃█▁▁▆█▃▁▆██▅▁▅▆▃▃▁▃▃▁▆█▁▁▃` |
+| proto:imap | 82 | `▂▃▆▄▄█▂▁▃▅▄▆▄▅▆▆▄▁▃▄▅▂▄▄▄▃▃▂▁▃` |
+| proto:smtp | 51 | `▆▅▃▃▃█▁▁▆█▃▁▆██▅▁▅▆▃▃▁▃▃▁▆█▁▁▅` |
 | proto:pop | 41 | `▁▃█▆▁█▃▃▁█▃█▆█▆▁▆▆▆▃▆▁▆▃▁▁█▃▁▁` |
 | proto:oauth | 18 | `▃▃▁▁▆▃▁▃▁█▃▁▃▃▃▁▃▃▃▁▁▁▁▃▁▁▁▁▁▃` |
 | proto:caldav | 4 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁█▁▁▁▁█▁▁█▁▁▁▁▁▁▁` |
@@ -222,7 +223,7 @@ The antivirus products named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| av:defender | 5 | `█▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁█▁▁▁▁▁▁█▁▁▁█▁` |
+| av:defender | 6 | `█▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁█▁▁▁▁▁▁█▁▁▁██` |
 | av:bitdefender | 5 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁█▁▁▁▁▁▁▁▅▅▁▁▁▁` |
 | av:mcafee | 2 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | av:eset | 2 | `▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁` |
@@ -233,9 +234,9 @@ The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:windows | 628 | `▅█▇▆▆▆▅▄▇▇▇▆▇▅▆█▆▆▆▅▃▃▇▇▅▇▅▃▃▂` |
-| os:linux | 65 | `▄▂▄▅█▄▄█▇▁▇▅▅▂▄▂▇▅▇▁▂▁▄▅▂█▁▂▂▁` |
-| os:macos | 63 | `█▁▁▅▁▃▁▃██▆▅█▅███▆█▅▃▁█▅▃▆▁▃▆▁` |
+| os:windows | 645 | `▅█▇▆▆▆▅▄▇▇▇▆▇▅▆█▆▆▆▅▃▃▇▇▅▇▅▃▃▅` |
+| os:linux | 68 | `▄▂▄▅█▄▄█▇▁▇▅▅▂▄▂▇▅▇▁▂▁▄▅▂█▁▂▂▅` |
+| os:macos | 64 | `█▁▁▅▁▃▁▃██▆▅█▅███▆█▅▃▁█▅▃▆▁▃▆▃` |
 | os:android | 9 | `▁▁▁▁▁▁▁▁▁█▁▅▁▅▅▁▅▁▁▁▁▅▁▁▅▁▁▁▅▁` |
 | os:other | 3 | `▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁█▁█▁▁▁▁▁▁` |
 
