@@ -41,7 +41,7 @@ Version-agnostic (a provider outage spans versions), vs a trailing-month baselin
 
 | Cause | Qs | Served | vs baseline | Rise | Example questions |
 |:--|--:|:--|--:|:--|:--|
-| m:thundermail | 8 | 75% ans · 8.9h | 2.5 | 3.2× | [1615316](https://support.mozilla.org/questions/1615316 "Folders disappear") [1616030](https://support.mozilla.org/questions/1616030 "How to add an additional e-dress to my Thundermail account.") [1616772](https://support.mozilla.org/questions/1616772 "Thunderbird / Thundermail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618778](https://support.mozilla.org/questions/1618778 "I installed Thunderbird without Thundermail account. Now I'm locked out of my em") +3 |
+| m:thundermail | 8 | 75% ans · 8.9h | 2.5 | 3.2× | [1615316](https://support.mozilla.org/questions/1615316 "Folders disappear (bug2087454)") [1616030](https://support.mozilla.org/questions/1616030 "How to add an additional e-dress to my Thundermail account.") [1616772](https://support.mozilla.org/questions/1616772 "Thunderbird / Thundermail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618778](https://support.mozilla.org/questions/1618778 "I installed Thunderbird without Thundermail account. Now I'm locked out of my em") +3 |
 
 ## What moved
 
@@ -98,4 +98,4 @@ _None — every cause cluster in November 2026 has appeared in a prior month._
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · November 2026 vs October 2026._
 
-_Last updated: 2026-12-01 08:07 UTC_
+_Last updated: 2026-12-01 20:06 UTC_
