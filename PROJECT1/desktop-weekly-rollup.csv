@@ -95,6 +95,7 @@ period,dim,value,count
 2026-10-26,feature,feat:addons,1
 2026-11-16,feature,feat:addons,1
 2026-11-23,feature,feat:addons,1
+2026-11-30,feature,feat:addons,1
 2026-06-08,feature,feat:addressbook,7
 2026-06-15,feature,feat:addressbook,4
 2026-06-22,feature,feat:addressbook,7
@@ -120,6 +121,7 @@ period,dim,value,count
 2026-11-09,feature,feat:addressbook,2
 2026-11-16,feature,feat:addressbook,1
 2026-11-23,feature,feat:addressbook,1
+2026-11-30,feature,feat:addressbook,1
 2026-06-08,feature,feat:attachments,3
 2026-06-15,feature,feat:attachments,5
 2026-06-22,feature,feat:attachments,1
@@ -144,7 +146,7 @@ period,dim,value,count
 2026-11-09,feature,feat:attachments,1
 2026-11-16,feature,feat:attachments,4
 2026-11-23,feature,feat:attachments,5
-2026-11-30,feature,feat:attachments,2
+2026-11-30,feature,feat:attachments,3
 2026-06-08,feature,feat:calendar,4
 2026-06-15,feature,feat:calendar,8
 2026-06-22,feature,feat:calendar,8
@@ -220,7 +222,7 @@ period,dim,value,count
 2026-11-09,feature,feat:import_export,9
 2026-11-16,feature,feat:import_export,5
 2026-11-23,feature,feat:import_export,4
-2026-11-30,feature,feat:import_export,1
+2026-11-30,feature,feat:import_export,3
 2026-06-08,feature,feat:junk,6
 2026-06-15,feature,feat:junk,4
 2026-06-22,feature,feat:junk,5
@@ -471,6 +473,7 @@ period,dim,value,count
 2026-09-07,mail_provider,m:earthlink,2
 2026-09-21,mail_provider,m:earthlink,3
 2026-10-19,mail_provider,m:earthlink,1
+2026-11-30,mail_provider,m:earthlink,1
 2026-06-15,mail_provider,m:fastmail,1
 2026-07-13,mail_provider,m:fastmail,1
 2026-11-02,mail_provider,m:fastmail,1
@@ -842,7 +845,7 @@ period,dim,value,count
 2026-11-09,os,os:linux,17
 2026-11-16,os,os:linux,13
 2026-11-23,os,os:linux,13
-2026-11-30,os,os:linux,3
+2026-11-30,os,os:linux,4
 2026-06-08,os,os:macos,14
 2026-06-15,os,os:macos,8
 2026-06-22,os,os:macos,15
@@ -868,7 +871,7 @@ period,dim,value,count
 2026-11-09,os,os:macos,23
 2026-11-16,os,os:macos,18
 2026-11-23,os,os:macos,14
-2026-11-30,os,os:macos,3
+2026-11-30,os,os:macos,4
 2026-06-08,os,os:other,3
 2026-06-15,os,os:other,2
 2026-06-22,os,os:other,3
@@ -915,7 +918,7 @@ period,dim,value,count
 2026-11-09,os,os:windows,171
 2026-11-16,os,os:windows,136
 2026-11-23,os,os:windows,140
-2026-11-30,os,os:windows,39
+2026-11-30,os,os:windows,49
 2026-06-22,protocol,proto:caldav,1
 2026-07-06,protocol,proto:caldav,1
 2026-07-20,protocol,proto:caldav,2
@@ -1025,7 +1028,7 @@ period,dim,value,count
 2026-11-09,protocol,proto:pop,14
 2026-11-16,protocol,proto:pop,9
 2026-11-23,protocol,proto:pop,7
-2026-11-30,protocol,proto:pop,1
+2026-11-30,protocol,proto:pop,2
 2026-06-08,protocol,proto:smtp,8
 2026-06-15,protocol,proto:smtp,5
 2026-06-22,protocol,proto:smtp,3
@@ -1051,7 +1054,7 @@ period,dim,value,count
 2026-11-09,protocol,proto:smtp,19
 2026-11-16,protocol,proto:smtp,9
 2026-11-23,protocol,proto:smtp,9
-2026-11-30,protocol,proto:smtp,3
+2026-11-30,protocol,proto:smtp,4
 2026-06-29,tb_version_major,102,1
 2026-07-13,tb_version_major,102,3
 2026-08-31,tb_version_major,102,1
@@ -1208,7 +1211,7 @@ period,dim,value,count
 2026-11-09,tb_version_major,150,1
 2026-11-16,tb_version_major,150,3
 2026-11-23,tb_version_major,150,5
-2026-11-30,tb_version_major,150,4
+2026-11-30,tb_version_major,150,5
 2026-06-08,tb_version_major,151,87
 2026-06-15,tb_version_major,151,27
 2026-06-22,tb_version_major,151,7
@@ -1255,7 +1258,7 @@ period,dim,value,count
 2026-11-09,tb_version_major,153,59
 2026-11-16,tb_version_major,153,44
 2026-11-23,tb_version_major,153,45
-2026-11-30,tb_version_major,153,11
+2026-11-30,tb_version_major,153,17
 2026-07-27,tb_version_major,154,2
 2026-08-03,tb_version_major,154,1
 2026-08-17,tb_version_major,154,63
@@ -1309,6 +1312,7 @@ period,dim,value,count
 2026-11-09,tb_version_major,159,47
 2026-11-16,tb_version_major,159,8
 2026-11-23,tb_version_major,159,1
+2026-11-30,tb_version_major,159,1
 2026-10-19,tb_version_major,160,1
 2026-10-26,tb_version_major,160,1
 2026-11-09,tb_version_major,160,45
@@ -1318,7 +1322,7 @@ period,dim,value,count
 2026-11-09,tb_version_major,161,1
 2026-11-16,tb_version_major,161,1
 2026-11-23,tb_version_major,161,40
-2026-11-30,tb_version_major,161,18
+2026-11-30,tb_version_major,161,20
 2026-11-30,tb_version_major,162,1
 2026-11-23,tb_version_major,163,1
 2026-08-24,tb_version_major,170,1
@@ -1348,4 +1352,4 @@ period,dim,value,count
 2026-11-09,total,all,217
 2026-11-16,total,all,175
 2026-11-23,total,all,172
-2026-11-30,total,all,46
+2026-11-30,total,all,58
