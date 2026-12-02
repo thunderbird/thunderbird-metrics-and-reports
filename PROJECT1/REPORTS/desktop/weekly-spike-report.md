@@ -5,11 +5,11 @@ title: WEEKLY: Thunderbird Desktop — Support Spike Report
 
 # WEEKLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2026-06-08 … 2026-11-30 · **weekly** grain · trailing 26 weeks · 5083 questions · no AI (regex + traditional stats)_
+_Generated 2026-06-08 … 2026-11-30 · **weekly** grain · trailing 26 weeks · 5092 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 5083 questions, 195.5/week avg
-- **Answered (non-creator):** 3988/5083 (78%)
-- **First-answer time (median):** 2.9h (p25 0.9h / p75 10.7h)
+- **Volume:** 5092 questions, 195.8/week avg
+- **Answered (non-creator):** 4007/5092 (79%)
+- **First-answer time (median):** 3.0h (p25 0.9h / p75 10.8h)
 - **Total volume trend:** `▅▄▅▅▅▄▅▅▆▅▆▆▇▆▆▆▆█▆▆▅▅▆▅▅▂`
 
 > ⏱ **Reading spike timing:** a spike dates when users **piled in** — a *lagging* signal, usually days after an incident's onset and often near its resolution (e.g. the Jun 2023 Libero outage began ~Jun 14; the questions spiked Jun 19). Treat these as pain-cluster / triage signals, **not** real-time incident detection.
@@ -24,7 +24,7 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 | Signal | Lift | When | Version × Cause | Qs | Served | Example questions | Trend |
 |:--|---:|:--|:--|--:|:--|:--|:--|
 | 🆕 new | **56.3×** | 2026-10-05 | v115 × m:att | 5 | 100% ans · 113.3h | [1609983](https://support.mozilla.org/questions/1609983 "I cannot bring mail from AT&T  into my Thunderbird app on my home computer, what") [1610152](https://support.mozilla.org/questions/1610152 "Certificate revoked for inbound.att.net?  What do we do?") [1610310](https://support.mozilla.org/questions/1610310 "New Messages go only to Local Folder; Account Inbox is bypassed and has no F5 fu") [1610321](https://support.mozilla.org/questions/1610321 "I can't recieve emails but can send the certification is revoked for inbound.att") [1610518](https://support.mozilla.org/questions/1610518 "suddenly can't retrieve ATT Yahoo emails with Thunderbird after trying every sug") · [explore ↗](explorer.html#grain=weekly&version=115&cause=m:att&period=2026-10-05) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▂▁▁▁▁` |
-| 🆕 new | **37.4×** | 2026-09-21 | v153 × m:alice_it | 8 | 100% ans · 2.1h | [1606403](https://support.mozilla.org/questions/1606403 "non ricevo posta su pino.[RIMOSSO]@alice.it, sono con starlink, nè riesco a invi") [1606888](https://support.mozilla.org/questions/1606888 "non mi funziona la mail alice.it") [1606928](https://support.mozilla.org/questions/1606928 "non ricevo le mail di Alicemail") [1606938](https://support.mozilla.org/questions/1606938 "Alice mail") [1607000](https://support.mozilla.org/questions/1607000 "non scarico messaggi") [1607026](https://support.mozilla.org/questions/1607026 "Non riesco a scaricare posta alice su thunderbid, mi da errore di collegamento..") +2 · [explore ↗](explorer.html#grain=weekly&version=153&cause=m:alice_it&period=2026-09-21) | `▁▁▁▁▁▁▁▁▂▁▁▁▁▁▂█▁▁▂▁▁▁▂▁▁▁` |
+| 🆕 new | **37.5×** | 2026-09-21 | v153 × m:alice_it | 8 | 100% ans · 2.1h | [1606403](https://support.mozilla.org/questions/1606403 "non ricevo posta su pino.[RIMOSSO]@alice.it, sono con starlink, nè riesco a invi") [1606888](https://support.mozilla.org/questions/1606888 "non mi funziona la mail alice.it") [1606928](https://support.mozilla.org/questions/1606928 "non ricevo le mail di Alicemail") [1606938](https://support.mozilla.org/questions/1606938 "Alice mail") [1607000](https://support.mozilla.org/questions/1607000 "non scarico messaggi") [1607026](https://support.mozilla.org/questions/1607026 "Non riesco a scaricare posta alice su thunderbid, mi da errore di collegamento..") +2 · [explore ↗](explorer.html#grain=weekly&version=153&cause=m:alice_it&period=2026-09-21) | `▁▁▁▁▁▁▁▁▂▁▁▁▁▁▂█▁▁▂▁▁▁▂▁▁▁` |
 | 🆕 new | **30.0×** | 2026-10-05 | v140 × m:att | 4 | 75% ans · 2.7h | [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") [1610259](https://support.mozilla.org/questions/1610259 "Why Thunderbird on Linux will no longer connect to att.net email with POP3.") [1610309](https://support.mozilla.org/questions/1610309 "AOL setup on MX Linux... fails authentication SOLVED by mailnews.oauth.usePrivat") · [explore ↗](explorer.html#grain=weekly&version=140&cause=m:att&period=2026-10-05) | `▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁█▁▃▁▁▁▁▁▁` |
 | 🆕 new | **14.6×** | 2026-09-21 | v156 × m:alice_it | 6 | 100% ans · 0.5h | [1606677](https://support.mozilla.org/questions/1606677 "Uso Thunderbird e non ricevo più la posta dal server in.alice.it") [1606766](https://support.mozilla.org/questions/1606766 "problemi all'accesso e ricezione delle mail con @alice") [1606943](https://support.mozilla.org/questions/1606943 "Non riesco più a scaricare la posta in arrivo.") [1607001](https://support.mozilla.org/questions/1607001 "da alcuni giorni non scarica la posta da alice.it") [1607008](https://support.mozilla.org/questions/1607008 "sul server di alice non ricevo la posta, posso inviare ma in arrivo connessione ") [1607177](https://support.mozilla.org/questions/1607177 "Non è possibile connettersi al server in.alice.it; la connessione è stata rifiut") · [explore ↗](explorer.html#grain=weekly&version=156&cause=m:alice_it&period=2026-09-21) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁` |
 | 🆕 new | **13.2×** | 2026-09-07 | v155 × m:virginmedia | 4 | ⚠️ 25% ans · 5.2h | [1602682](https://support.mozilla.org/questions/1602682 "Login to server pop3.virginmedia.com with username ******* failed") [1602701](https://support.mozilla.org/questions/1602701 "read emails for dryborough@ntlworld.com") [1602752](https://support.mozilla.org/questions/1602752 "Thunderbird says no new messages") [1603241](https://support.mozilla.org/questions/1603241 "lost all  virgin media and gmail account settings") · [explore ↗](explorer.html#grain=weekly&version=155&cause=m:virginmedia&period=2026-09-07) | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -97,7 +97,7 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1193 | `▁▁▁▁▁▁▃▅██▆▃▃▃▃▄▄▆▄▃▃▃▄▃▃▂` |
+| v153 | 1194 | `▁▁▁▁▁▁▃▅██▆▃▃▃▃▄▄▆▄▃▃▃▄▃▃▂` |
 | v140 | 505 | `▇▆██▇▇█▆▄▃▃▃▄▃▂▃▂▃▂▃▂▂▃▁▂▁` |
 | v152 | 379 | `▁▅██▇▆▄▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v157 | 269 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄█▄▁▁▁▁▁▁▁` |
@@ -108,7 +108,7 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| m:gmail | 441 | `▃▄▄▆▅▄▅▄▅▄▆▄▅▆▄▄▄▆▆▇▄▅█▆▄▂` |
+| m:gmail | 443 | `▃▄▄▆▅▄▅▄▅▄▆▄▅▆▄▄▄▆▆▇▄▅█▆▄▂` |
 | m:microsoftemail | 305 | `▄▃▄▅▄▃▃▃▅▅▄▄▄▅█▅█▅▄▅▅▃▅▅▄▂` |
 | m:yahooemail | 247 | `▄▂▃▅▃▂▃▅▆▇▄▃▅█▆▅▆▇▃▅▄▃▃▃▃▁` |
 | m:spectrum | 114 | `▇▂▁▁▂▁▁▁▂▂▆█▅▄▂▃▂▂▂▂▁▄▆▆▁▁` |
@@ -131,7 +131,7 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 | Value | Total | Trend |
 |:--|--:|:--|
 | proto:imap | 406 | `▄▃▄▅▅▄▅▄▅▆▅▆▇▆▆▄▆▅▆▇▅▇█▆▅▂` |
-| proto:pop | 270 | `▅▂▃▆▅▅▃▅▇▆▄▄▅▇▆█▆▆▆▇▄▅▆▅▄▂` |
+| proto:pop | 271 | `▅▂▃▆▅▅▃▅▇▆▄▄▅▇▆█▆▆▆▇▄▅▆▅▄▂` |
 | proto:smtp | 238 | `▄▃▂▃▅▃▅▃▄▄▅▆▆▅▇▅▅▃▃▄▆▄█▄▄▂` |
 | proto:oauth | 126 | `▂▅▂▂▅▃▄▃▃▅▃▅▆▄▄▄▅▆▅▄█▄▅▃▂▂` |
 | proto:caldav | 20 | `▁▁▃▁▃▁▆▁▁▁▁▃▃▁▃▃▆██▁▁▃▃▃▃▁` |
@@ -152,8 +152,8 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 4136 | `▅▄▄▄▄▄▅▄▅▅▆▆▇▆▆▆▆█▅▅▅▅▅▅▅▂` |
-| os:linux | 418 | `▄▃▆▅▂▄▅▆█▇▄▅▅▅▃▄▇▆▅▅▆▆▅▄▄▂` |
+| os:windows | 4144 | `▅▄▄▄▄▄▅▄▅▅▆▆▇▆▆▆▆█▅▅▅▅▅▅▅▂` |
+| os:linux | 419 | `▄▃▆▅▂▄▅▆█▇▄▅▅▅▃▄▇▆▅▅▆▆▅▄▄▂` |
 | os:macos | 339 | `▅▃▆▄▅▄▃▃▇▆▄▄▄▆▅▆▅▆▇▆▆▂█▆▅▂` |
 | os:other | 45 | `▅▃▅█▂▃▃▃▅▁▁▃▅▂▂▃▃▅▃▃▁▁▂▂▂▁` |
 | os:android | 43 | `▄▂▁▅▇▁▂▂▅▄▅▂▄▁▄▂▂▄▂▇▁▁█▄▄▁` |
@@ -173,4 +173,4 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 _Notes: spikes detected at **weekly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-weekly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-weekly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-weekly-rollup.csv`._
 
-_Last updated: 2026-12-02 04:40 UTC_
+_Last updated: 2026-12-02 16:42 UTC_
