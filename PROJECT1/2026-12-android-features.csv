@@ -1,0 +1,2 @@
+id,created,created_date,locale,topic,tags,creator,title,question_url,os,os_raw,macos_release,tb_version,tb_version_major,mail_provider,feature,protocol,av,num_answers,is_answered,first_answer_hours,is_solved,solved_by
+1621145,2026-12-01T19:45:09.348452Z,2026-12-01,en-US,email-and-messaging,android;email-and-messaging;thunderbird-android;,Thomas.inne,Conversation style messages on android,https://support.mozilla.org/questions/1621145,os:android,Android,,260b4,,,,,,0,false,,False,
