@@ -14,7 +14,7 @@ Disclaimer: the SUMO forum gets too few Thunderbird for Android questions to giv
 | # | Issue | October 2026 | November 2026 | Severity | Resolved | Known status |
 |--:|:--|--:|--:|--:|--:|:--|
 | [1](#issue-1) | [HTML message body not rendered or blank on Android](#issue-1), new this month | 0 | 3 | 3.0 | 33% (below 50%) | — |
-| [2](#issue-2) | [Outlook.com SMTP client authentication disabled blocks sending](#issue-2), new this month | 0 | 2 | 5.0 | 50% | — |
+| [2](#issue-2) | [Outlook.com SMTP client authentication disabled blocks sending](#issue-2), new this month | 0 | 2 | 5.0 | 50% | Reviewer: Android should consider supporting Microsoft Graph soon, as Desktop does, for fewer Microsoft email questions. |
 | [3](#issue-3) | [IMAP/SMTP certificate validation error on Android account](#issue-3), new this month | 0 | 2 | 4.5 | 50% | — |
 | [4](#issue-4) | [Users lack credentials/primary password reset confusion](#issue-4), new this month | 0 | 2 | 2.0 | 100% | — |
 
@@ -80,6 +80,7 @@ The order comes from a Python score. It weights new clusters, badly served clust
 |:--|--:|--:|:--|:--|:--|--:|
 | Outlook.com SMTP client authentication disabled blocks sending (account-login) | 0 | 2 | ▲ +2 | 5.0 (2) | 50% | 0% |
 
+- Reviewer note: Roland Tanglao: Thunderbird for Android should consider supporting Microsoft Graph, Microsoft's interface for mail, calendar and contacts, as soon as possible. Thunderbird Desktop already supports Graph. In the long run, Graph support in both products can mean fewer support questions about Microsoft email, on Desktop and on Android.
 - Why it matters: Microsoft is turning off basic password authentication for Outlook.com, and affected users cannot send mail at all, giving this cluster a top severity score of 5.
 - What to look at: Engineering should consider checking that the Outlook.com account setup path forces OAuth2 for SMTP and that existing accounts get a clear prompt to re-authenticate instead of a generic send failure.
 - Example questions: [1617928](https://support.mozilla.org/questions/1617928 "A few weeks ago I started not being able to send email from the Thunderbird app ") [1618469](https://support.mozilla.org/questions/1618469 "outlook.com e-mail address smtp server error in Thunderbird on Android")
@@ -120,20 +121,20 @@ Issues with 3 or more questions and no SUMO Spike Detector spike. No spiking tag
 |:--|--:|--:|:--|
 | ui-ux | 12 | 9 | ▼ -3 (-25%) |
 | account-login | 7 | 8 | ▲ +1 |
-| send-receive | 9 | 5 | ▼ -4 |
 | settings-config | 6 | 5 | ▼ -1 |
+| send-receive | 9 | 5 | ▼ -4 |
 | sync-oauth | 4 | 4 | ▬ 0 |
-| other | 5 | 3 | ▼ -2 |
 | encryption-security | 1 | 3 | ▲ +2 |
-| search-folders | 3 | 2 | ▼ -1 |
-| addons-extensions | 0 | 2 | ▲ +2 |
+| other | 5 | 3 | ▼ -2 |
 | spam-filters | 2 | 2 | ▬ 0 |
+| addons-extensions | 0 | 2 | ▲ +2 |
+| search-folders | 3 | 2 | ▼ -1 |
 | migration-import | 3 | 1 | ▼ -2 |
 | performance-crash | 1 | 0 | ▼ -1 |
 | attachments | 3 | 0 | ▼ -3 |
 
 ---
 
-This is a prototype. Claude claude-opus-5 wrote the labels for each question, and this run of the report cost $0.14. The page covers November 2026 against October 2026. Facts the corpus cannot know, such as a shipped fix, come from `LLM_INSIGHTS/known-status.csv` and appear as Known status.
+This is a prototype. Claude claude-opus-5 wrote the labels for each question, and this run reused the cached LLM output and cost $0.00 (the full cost is in `LLM_INSIGHTS/COSTS.md`). The page covers November 2026 against October 2026. Facts the corpus cannot know, such as a shipped fix, come from `LLM_INSIGHTS/known-status.csv` and appear as Known status.
 
-Last updated: 2026-12-03 03:51 UTC
+Last updated: 2026-12-03 05:18 UTC
