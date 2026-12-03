@@ -178,7 +178,7 @@ The order comes from a Python score. It weights new clusters, badly served clust
 |:--|--:|--:|:--|:--|:--|--:|
 | Global search / Search Messages dialog broken (TB160 add-on conflict) (search-folders) | 4 | 13 | ▲ +9 | 3.1 (5) | 54% | 0% |
 
-- Known status: Fixed for Thunderbird 162 (Bugzilla [2093282](https://bugzilla.mozilla.org/show_bug.cgi?id=2093282)), in beta 162.0b3 on 2026-12-01 but in no release yet. Thunderbird 160 and 161 are affected, and ESR 153 is not. The Search Messages dialog breaks when an add-on adds a column to the message list, for example Show InOut, CardBook or QNote. The bug cites [1617896](https://support.mozilla.org/questions/1617896).
+- Known status: Fixed for Thunderbird 162 (Bugzilla [2093282](https://bugzilla.mozilla.org/show_bug.cgi?id=2093282)), in beta 162.0b3 on 2026-12-01 but in no release yet. It is expected in Thunderbird 162.0 on about 2026-12-08, the release date of Firefox 162. Thunderbird 160 and 161 are affected, and ESR 153 is not. The Search Messages dialog breaks when an add-on adds a column to the message list, for example Show InOut, CardBook or QNote. The bug cites [1617896](https://support.mozilla.org/questions/1617896).
 - Why it matters: Spectrum connection and SMTP outage reports more than doubled to 12, matching the pattern in rank 3.
 - What to look at: Engineering should consider looking at this cluster alongside rank 3 and opening contact with the Spectrum mail operations team.
 - Example questions: [1617427](https://support.mozilla.org/questions/1617427 "filtro non funzionante, mail mancanti e blocchi") [1617896](https://support.mozilla.org/questions/1617896 "Search Messages function seems to be broken on TB 160.0 (Meadow)") [1619548](https://support.mozilla.org/questions/1619548 "After update I am facing issue with search. it malfunctioning and not working.") [1620419](https://support.mozilla.org/questions/1620419 "Find message no longer works properly") [1620562](https://support.mozilla.org/questions/1620562 "TB will no longer search messages") +1
@@ -234,12 +234,12 @@ Issues with 10 or more questions and no SUMO Spike Detector spike. No spiking ta
 | sync-oauth | 50 | 39 | ▼ -11 (-22%) |
 | calendar-tasks | 37 | 26 | ▼ -11 (-30%) |
 | spam-filters | 28 | 14 | ▼ -14 (-50%) |
-| attachments | 190 | 12 | ▼ -178 (-94%) |
-| encryption-security | 31 | 12 | ▼ -19 (-61%) |
 | addons-extensions | 20 | 12 | ▼ -8 (-40%) |
+| encryption-security | 31 | 12 | ▼ -19 (-61%) |
+| attachments | 190 | 12 | ▼ -178 (-94%) |
 
 ---
 
-This is a prototype. Claude claude-opus-5 wrote the labels for each question, and this run of the report cost $0.00. The page covers November 2026 against October 2026. Facts the corpus cannot know, such as a shipped fix, come from `LLM_INSIGHTS/known-status.csv` and appear as Known status.
+This is a prototype. Claude claude-opus-5 wrote the labels for each question, and this run reused the cached LLM output and cost $0.00 (the full cost is in `LLM_INSIGHTS/COSTS.md`). The page covers November 2026 against October 2026. Facts the corpus cannot know, such as a shipped fix, come from `LLM_INSIGHTS/known-status.csv` and appear as Known status.
 
-Last updated: 2026-12-03 03:52 UTC
+Last updated: 2026-12-03 04:03 UTC
