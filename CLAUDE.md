@@ -618,6 +618,16 @@ revisiting the script and its algorithm.
 This project uses `uv`. Run scripts with `uv run scripts/<name>.py`; CI installs
 `requirements.txt` (pandas, matplotlib, anthropic).
 
+## One-off checks
+
+`scripts/quad9_check.py` checks if Quad9 DNS resolves Spectrum's mail server
+`mail.twc.com` again. Since about 2026-11-03, Quad9 returns SERVFAIL for the
+`twc.com` and `rr.com` zones, so Spectrum users on Quad9 cannot connect. Run
+`uv run scripts/quad9_check.py`. It prints one line per name and resolver,
+and exits 1 while Quad9 still fails. Issue #101 tracks the recheck, and #102
+holds a draft email to Quad9 support. When Quad9 is fixed, add the date to the
+Spectrum reviewer note in `LLM_INSIGHTS/reviewer-notes.csv`.
+
 ## Deprecated scripts
 
 `scripts/` also contains older **exploratory analysis scripts that are obsolete
