@@ -1,0 +1,66 @@
+{
+ "headline": "Volume fell by a fifth, but POP3 and Gmail users still leave without a working fix.",
+ "narrative_md": "Support questions dropped from 1030 in October to 801 in November. One category caused most of that fall. Attachment questions went from 190 to 12. No new issue clusters appeared this month. Send and receive questions still grew, from 160 to 176.\n\nThe worst user pain sits in three places. POP3 stalls and duplicate downloads resolved only 21 percent of the time. Resolved means the user reported a working fix. Gmail problems that need log files resolved 30 percent of the time, with 35 percent never answered. Missing messages in folders resolved 44 percent, with 33 percent never answered. These three leave users stuck.\n\nThe fastest growth points at one provider. Undiagnosable mail problems tied to Spectrum went from 1 to 15 questions, at mean severity 4.6 out of 5. A separate Spectrum connection and SMTP outage cluster doubled to 12. A server-side change at Spectrum, Charter and Time Warner Cable is the likely cause. Engineering should consider looking at this pair together.\n\nThis signal comes from a language model reading free-text support posts. Treat it as a triage pointer, not as proof.",
+ "issues": [
+  {
+   "rank": 1,
+   "why": "Generic reports of no new mail arriving nearly doubled, from 19 to 35, at mean severity 4.0.",
+   "action": "Engineering should consider looking at recent changes to IMAP and POP folder polling in the current release."
+  },
+  {
+   "rank": 2,
+   "why": "Account setup fails for 34 users who enter correct credentials, and 18 percent of those posts get no reply.",
+   "action": "Engineering should consider looking at autoconfig server lookup and OAuth sign-in handling inside the new Account Hub setup screen."
+  },
+  {
+   "rank": 3,
+   "why": "Spectrum mail problems that need log files jumped from 1 to 15, at the highest mean severity of 4.6.",
+   "action": "Engineering should consider looking at connection logs from Spectrum users, checking server certificates and authentication methods against last month."
+  },
+  {
+   "rank": 4,
+   "why": "Gmail users are served worst by reply rate, with 35 percent of questions unanswered and only 30 percent resolved.",
+   "action": "Engineering should consider looking at OAuth token refresh failures and at shipping a one-click log collector for Gmail accounts."
+  },
+  {
+   "rank": 5,
+   "why": "POP3 download stalls resolved only 21 percent of the time, the lowest figure in the list, and doubled to 14 questions.",
+   "action": "Engineering should consider looking at UIDL tracking for leave-on-server accounts and at socket timeout and retry behaviour."
+  },
+  {
+   "rank": 6,
+   "why": "Users lost sight of mail in folders in 18 cases, and a third of those questions drew no answer.",
+   "action": "Engineering should consider looking at IMAP folder cache files and the global message index for corruption after update."
+  },
+  {
+   "rank": 7,
+   "why": "Forgotten password requests rose to 24, but 79 percent resolve and severity stays low at 2.7.",
+   "action": "Engineering should consider looking at clearer in-product wording about master password recovery, and otherwise rank this below the other items."
+  },
+  {
+   "rank": 8,
+   "why": "Fifteen users started in an empty profile after an update, losing accounts and mail, at mean severity 4.6.",
+   "action": "Engineering should consider looking at how the updater reads profiles.ini and picks the profile directory across install paths."
+  },
+  {
+   "rank": 9,
+   "why": "SMTP relay rejections hold flat at 22 questions with 68 percent resolved, so the load is handled.",
+   "action": "Engineering should consider looking at mapping server rejection codes to plain error text, which will cut repeat posts."
+  },
+  {
+   "rank": 10,
+   "why": "Launch failures from a lingering background process rose from 5 to 13, and 23 percent went unanswered.",
+   "action": "Engineering should consider looking at the shutdown path that leaves the process alive and holds the profile lock file."
+  },
+  {
+   "rank": 11,
+   "why": "Spectrum connection and SMTP outage reports more than doubled to 12, matching the pattern in rank 3.",
+   "action": "Engineering should consider looking at this cluster alongside rank 3 and opening contact with the Spectrum mail operations team."
+  },
+  {
+   "rank": 12,
+   "why": "The Search Messages dialog broke for 13 users after version 160, apparently through an add-on conflict.",
+   "action": "Engineering should consider looking at which add-on interface changed in version 160 and whether the search dialog can fail safely instead."
+  }
+ ]
+}

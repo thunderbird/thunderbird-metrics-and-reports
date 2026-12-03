@@ -1,0 +1,15 @@
+{
+ "month": "2026-11",
+ "previous": "2026-10",
+ "page": "monthly-summary-2026-11-vs-2026-10.html",
+ "owners": {},
+ "unmatched": [],
+ "no_spike": [
+  {
+   "rank": 1,
+   "label": "HTML message body not rendered or blank on Android",
+   "cur": 3,
+   "anchor": "issue-1"
+  }
+ ]
+}

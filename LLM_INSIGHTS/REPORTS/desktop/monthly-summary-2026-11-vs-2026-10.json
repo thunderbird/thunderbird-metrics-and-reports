@@ -1,0 +1,88 @@
+{
+ "month": "2026-11",
+ "previous": "2026-10",
+ "page": "monthly-summary-2026-11-vs-2026-10.html",
+ "owners": {
+  "proto:smtp": {
+   "rank": 9,
+   "label": "SMTP sending authentication/relay rejection",
+   "anchor": "p1-proto-smtp",
+   "count": 7
+  },
+  "m:gmail": {
+   "rank": 4,
+   "label": "Mail problem that cannot be diagnosed without troubleshooting tools (m:gmail)",
+   "anchor": "p1-m-gmail",
+   "count": 23
+  },
+  "m:spectrum": {
+   "rank": 3,
+   "label": "Mail problem that cannot be diagnosed without troubleshooting tools (m:spectrum)",
+   "anchor": "p1-m-spectrum",
+   "count": 16
+  },
+  "feat:import_export": {
+   "rank": 12,
+   "label": "Profile/mail migration to a new computer",
+   "anchor": "p1-feat-import-export",
+   "count": 7
+  }
+ },
+ "unmatched": [
+  "feat:calendar",
+  "proto:oauth",
+  "proto:imap",
+  "m:comcast",
+  "m:thundermail"
+ ],
+ "no_spike": [
+  {
+   "rank": 1,
+   "label": "Cannot receive mail / no new messages arriving (generic)",
+   "cur": 35,
+   "anchor": "issue-1"
+  },
+  {
+   "rank": 2,
+   "label": "Account setup wizard/Account Hub failures with correct credentials",
+   "cur": 34,
+   "anchor": "issue-2"
+  },
+  {
+   "rank": 5,
+   "label": "POP3 download stalls/timeouts and duplicate downloads",
+   "cur": 14,
+   "anchor": "issue-5"
+  },
+  {
+   "rank": 6,
+   "label": "Messages missing from folders / folder view empty",
+   "cur": 18,
+   "anchor": "issue-6"
+  },
+  {
+   "rank": 7,
+   "label": "Forgotten account/master password recovery",
+   "cur": 24,
+   "anchor": "issue-7"
+  },
+  {
+   "rank": 8,
+   "label": "Profile not loaded / new empty profile after update, accounts and mail missing",
+   "cur": 15,
+   "anchor": "issue-8"
+  },
+  {
+   "rank": 10,
+   "label": "Thunderbird will not launch / 'already running' lingering process",
+   "cur": 13,
+   "anchor": "issue-10"
+  },
+  {
+   "rank": 11,
+   "label": "Global search / Search Messages dialog broken (TB160 add-on conflict)",
+   "cur": 13,
+   "anchor": "issue-11"
+  }
+ ]
+}

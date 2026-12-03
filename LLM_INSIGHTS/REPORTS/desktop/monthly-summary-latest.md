@@ -1,21 +1,21 @@
 ---
 layout: base
-title: Desktop LLM Insights — October 2026
+title: Desktop LLM Insights — November 2026
 ---
 
 # Thunderbird Desktop — LLM Insights (Engineering)
 
-## October 2026 against September 2026
+## November 2026 against October 2026
 
 ## TL;DR: the five issues to look at first {#tldr}
 
-| # | Issue | September 2026 | October 2026 | Severity | Resolved | Known status |
+| # | Issue | October 2026 | November 2026 | Severity | Resolved | Known status |
 |--:|:--|--:|--:|--:|--:|:--|
-| [1](#issue-1) | [Attach button does nothing / file picker never opens (stale mail.compose.attach.dir, bug 2077526/2077590)](#issue-1), new this month | 0 | 169 | 4.0 | 62% | Fixed in Thunderbird 158.0.1, 159 and ESR 153.5.0 (Bugzilla [2077590](https://bugzilla.mozilla.org/show_bug.cgi?id=2077590), duplicate [2077526](https://bugzilla.mozilla.org/show_bug.cgi?id=2077526)). [More](#issue-1). |
-| [2](#issue-2) | [Mail problem that cannot be diagnosed without troubleshooting tools (m:gmail)](#issue-2) | 13 | 29 | 3.9 | 34% (below 50%) | A recurring problem with no fix in sight. [More](#issue-2). Reviewer: Users give too few details to diagnose. Engineering should consider self-diagnosis and repair tools, also for providers like Gmail. |
-| [3](#issue-3) | [Cannot receive new mail (generic, no error)](#issue-3) | 53 | 22 | 4.2 | 27% (below 50%) | — |
-| [4](#issue-4) | [AT&T inbound.att.net certificate revoked/untrusted blocking mail download (m:att)](#issue-4) | 1 | 15 | 4.2 | 87% | Fixed by AT&T. [More](#issue-4). |
-| [5](#issue-5) | [Generic account setup wizard failures (hostname, ports, credentials)](#issue-5) | 39 | 28 | 3.9 | 54% | — |
+| [1](#issue-1) | [Cannot receive mail / no new messages arriving (generic)](#issue-1) | 19 | 35 | 4.0 | 63% | — |
+| [2](#issue-2) | [Account setup wizard/Account Hub failures with correct credentials](#issue-2) | 24 | 34 | 3.7 | 59% | — |
+| [3](#issue-3) | [Mail problem that cannot be diagnosed without troubleshooting tools (m:spectrum)](#issue-3) | 1 | 16 | 4.6 | 69% | A recurring problem with no fix in sight. [More](#issue-3). |
+| [4](#issue-4) | [Mail problem that cannot be diagnosed without troubleshooting tools (m:gmail)](#issue-4) | 29 | 23 | 4.2 | 30% (below 50%) | Same as [issue 3](#issue-3). |
+| [5](#issue-5) | [POP3 download stalls/timeouts and duplicate downloads](#issue-5) | 7 | 14 | 4.1 | 21% (below 50%) | — |
 
 Each number links to the same issue in [Issues to investigate](#issues-to-investigate) below, which carries the reason, what to look at, and the example questions.
 
@@ -41,208 +41,205 @@ Python did the counting and the ranking. Claude grouped the named problems and w
 
 ## Headline
 
-| | September 2026 | October 2026 | Change |
+| | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 977 | 1030 | ▲ +53 (+5%) |
-| Distinct issue clusters | 166 | 168 | ▲ +2 |
-| New issue clusters this month | — | 1 | |
+| Support questions (load) | 1030 | 801 | ▼ -229 (-22%) |
+| Distinct issue clusters | 138 | 138 | ▬ 0 |
+| New issue clusters this month | — | 0 | |
 
-A new Attach button failure drove 169 reports in one month, while Outlook.com sign-in stayed the worst-served pain at 12 percent resolved.
+Volume fell by a fifth, but POP3 and Gmail users still leave without a working fix.
 
-One new problem explains almost all of this month's growth. Support questions rose from 977 to 1030. The attachments category jumped from 29 to 190. Behind that sits a single new cluster: the Attach button does nothing and the file picker never opens. It accounts for 169 questions, with an average severity of 4.0 out of 5. The suspected cause is a stale value in the mail.compose.attach.dir setting, which stores the last folder used for attachments. Bugs [2077526](https://bugzilla.mozilla.org/show_bug.cgi?id=2077526) and [2077590](https://bugzilla.mozilla.org/show_bug.cgi?id=2077590) track it.
+Support questions dropped from 1030 in October to 801 in November. One category caused most of that fall. Attachment questions went from 190 to 12. No new issue clusters appeared this month. Send and receive questions still grew, from 160 to 176.
 
-Volume is not the only signal. Two older clusters serve users badly. Microsoft and Outlook.com OAuth2 failures (OAuth2 is a sign-in method that uses tokens instead of a password) resolve only 12 percent of the time. Half of those questions get no answer at all. Generic "cannot receive new mail" reports resolve 27 percent of the time, with 41 percent unanswered. Both carry high severity. Helpers appear to lack the information needed to diagnose them.
+The worst user pain sits in three places. POP3 stalls and duplicate downloads resolved only 21 percent of the time. Resolved means the user reported a working fix. Gmail problems that need log files resolved 30 percent of the time, with 35 percent never answered. Missing messages in folders resolved 44 percent, with 33 percent never answered. These three leave users stuck.
 
-Some areas improved. Send and receive questions fell from 233 to 160. Account and login fell from 165 to 135. The AT&T certificate problem grew but resolves at 87 percent, so helpers have a working answer. Startup hangs and broken calendar add-ons also resolve well.
+The fastest growth points at one provider. Undiagnosable mail problems tied to Spectrum went from 1 to 15 questions, at mean severity 4.6 out of 5. A separate Spectrum connection and SMTP outage cluster doubled to 12. A server-side change at Spectrum, Charter and Time Warner Cable is the likely cause. Engineering should consider looking at this pair together.
 
-This signal comes from a language model reading free-text support questions. Treat it as a triage pointer, not proof.
+This signal comes from a language model reading free-text support posts. Treat it as a triage pointer, not as proof.
 
 ## Issues to investigate {#issues-to-investigate}
 
 The order comes from a Python score. It weights new clusters, badly served clusters, severity and volume, in that order. Resolved means the question has an accepted solution, or a trusted contributor gave the last answer. A resolved figure under 50% is marked.
 
-<a id="p1-feat-attachments"></a>
+### 1. Cannot receive mail / no new messages arriving (generic) {#issue-1}
 
-### 1. Attach button does nothing / file picker never opens (stale mail.compose.attach.dir, bug [2077526](https://bugzilla.mozilla.org/show_bug.cgi?id=2077526)/[2077590](https://bugzilla.mozilla.org/show_bug.cgi?id=2077590)), new this month {#issue-1}
-
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Attach button does nothing / file picker never opens (stale mail.compose.attach.dir, bug [2077526](https://bugzilla.mozilla.org/show_bug.cgi?id=2077526)/[2077590](https://bugzilla.mozilla.org/show_bug.cgi?id=2077590)) (attachments) | 0 | 169 | ▲ +169 | 4.0 (161) | 62% | 5% |
+| Cannot receive mail / no new messages arriving (generic) (send-receive) | 19 | 35 | ▲ +16 (+84%) | 4.0 (26) | 63% | 11% |
 
-- Known status: Fixed in Thunderbird 158.0.1, 159 and ESR 153.5.0 (Bugzilla [2077590](https://bugzilla.mozilla.org/show_bug.cgi?id=2077590), duplicate [2077526](https://bugzilla.mozilla.org/show_bug.cgi?id=2077526)). Before the fix, the workaround was to reset mail.compose.attach.dir in the Config Editor. Reports peaked at 20 to 25 a day from 2026-10-06 to 2026-10-09, and only three arrived in the last two weeks of October.
-- SUMO Spike Detector signal: `feat:attachments`, daily spike on 2026-10-09: 12 questions where earlier periods had none. 91 of this issue's 169 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=daily&cause=feat:attachments&period=2026-10-09)
-- Why it matters: This cluster is new, it produced 169 questions in one month, and 161 of them scored severity 4 or higher.
-- What to look at: Engineering should consider looking at how mail.compose.attach.dir is read at compose time, and adding a fallback when the stored folder no longer exists.
-- Example questions: [1610213](https://support.mozilla.org/questions/1610213 "Thunderbird is onbruikbaar geworden") [1610928](https://support.mozilla.org/questions/1610928 "Attaching files no longer works in the current version of Thunderbird—what shoul") [1610829](https://support.mozilla.org/questions/1610829 "impossibile inserire allegati") [1610832](https://support.mozilla.org/questions/1610832 "No attachment possible") [1610834](https://support.mozilla.org/questions/1610834 "Keien Aänge weren geöffnet") +1
+- Why it matters: Generic reports of no new mail arriving nearly doubled, from 19 to 35, at mean severity 4.0.
+- What to look at: Engineering should consider looking at recent changes to IMAP and POP folder polling in the current release.
+- Example questions: [1615420](https://support.mozilla.org/questions/1615420 "I do not receive mails since 2 days") [1619594](https://support.mozilla.org/questions/1619594 "I cannot get Thunderbird to download email on my windows 10 laptop.") [1617595](https://support.mozilla.org/questions/1617595 "My Thunderbird email is not updating the inbox and it is not delivering any conf") [1619132](https://support.mozilla.org/questions/1619132 "Im Posteingamg sind alle E-mails weg, es kommen auch keine neuen E-mails mrhr an") [1617116](https://support.mozilla.org/questions/1617116 "A timeout in the connection to the server means that I can neither receive nor s") +1
+
+### 2. Account setup wizard/Account Hub failures with correct credentials {#issue-2}
+
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+|:--|--:|--:|:--|:--|:--|--:|
+| Account setup wizard/Account Hub failures with correct credentials (account-login) | 24 | 34 | ▲ +10 (+42%) | 3.7 (24) | 59% | 18% |
+
+- Why it matters: Account setup fails for 34 users who enter correct credentials, and 18 percent of those posts get no reply.
+- What to look at: Engineering should consider looking at autoconfig server lookup and OAuth sign-in handling inside the new Account Hub setup screen.
+- Example questions: [1617543](https://support.mozilla.org/questions/1617543 "How to remedy dysfunctional domain name accounts in Thunderbird") [1617717](https://support.mozilla.org/questions/1617717 "I cannot send (or receive) email.  Password will not work for connecting to cent") [1615487](https://support.mozilla.org/questions/1615487 "nereagujete při přihlášení na mé heslo emailu") [1618456](https://support.mozilla.org/questions/1618456 "thunderbird mail works on my mobile and laptop but I can't get it to work on a n") [1620348](https://support.mozilla.org/questions/1620348 "How to stop Tbird imapping and start it popping only?") +1
+
+<a id="p1-m-spectrum"></a>
+
+### 3. Mail problem that cannot be diagnosed without troubleshooting tools (m:spectrum) {#issue-3}
+
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+|:--|--:|--:|:--|:--|:--|--:|
+| Mail problem that cannot be diagnosed without troubleshooting tools (m:spectrum) (send-receive) | 1 | 16 | ▲ +15 | 4.6 (15) | 69% | 6% |
+
+- Known status: A recurring problem with no fix in sight. These users give too few details to find the cause, which can be antivirus, the network, an add-on, POP3, a Thunderbird bug or the provider. Thunderbird has no self-diagnosis or repair tools that would collect those details for them.
+- SUMO Spike Detector signal: `m:spectrum`, weekly spike in the week of 2026-11-16: 11 questions against a baseline of 2.0. 16 of this issue's 16 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=weekly&cause=m:spectrum&period=2026-11-16)
+- Why it matters: Spectrum mail problems that need log files jumped from 1 to 15, at the highest mean severity of 4.6.
+- What to look at: Engineering should consider looking at connection logs from Spectrum users, checking server certificates and authentication methods against last month.
+- Example questions: [1616383](https://support.mozilla.org/questions/1616383 "Not able to send mail") [1616559](https://support.mozilla.org/questions/1616559 "ACCESS TO INCOMING SERVER FAILED") [1617962](https://support.mozilla.org/questions/1617962 "Cannot send email from T-bird; get an outgoing server port error. This is a rece") [1618112](https://support.mozilla.org/questions/1618112 "Can't send emails since about Nov 1") [1618127](https://support.mozilla.org/questions/1618127 "Thunderbird --- connection to server mail.twc.com was reset") +1
 
 <a id="p1-m-gmail"></a>
 
-### 2. Mail problem that cannot be diagnosed without troubleshooting tools (m:gmail) {#issue-2}
+### 4. Mail problem that cannot be diagnosed without troubleshooting tools (m:gmail) {#issue-4}
 
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Mail problem that cannot be diagnosed without troubleshooting tools (m:gmail) (send-receive) | 13 | 29 | ▲ +16 (+123%) | 3.9 (21) | 34% (below 50%) | 28% |
+| Mail problem that cannot be diagnosed without troubleshooting tools (m:gmail) (send-receive) | 29 | 23 | ▼ -6 (-21%) | 4.2 (18) | 30% (below 50%) | 35% |
 
-- Known status: A recurring problem with no fix in sight. These users give too few details to find the cause, which can be antivirus, the network, an add-on, POP3, a Thunderbird bug or the provider. Thunderbird has no self-diagnosis or repair tools that would collect those details for them.
-- Reviewer note: Roland Tanglao: There wasn't enough troubleshooting details provided by Thunderbird Desktop users to diagnose. Problem cause could have been anti-virus, network issues, add-ons, an issue specific to POP3, a Thunderbird bug, etc. Some ideas for engineering to consider: adding self diagnostic and repair facilities to Thunderbird, perhaps even specific troubleshooting features for popular providers like gmail.
-- SUMO Spike Detector signal: `m:gmail`, daily spike on 2026-10-21: 11 questions against a baseline of 2.0. 29 of this issue's 29 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=daily&cause=m:gmail&period=2026-10-21)
-- Why it matters: Gmail users report a mail problem that no one can diagnose, and only 34 percent of these questions reach a resolution.
-- What to look at: Engineering should consider adding a one-click diagnostic export that captures protocol logs and account settings for Gmail accounts.
-- Example questions: [1609137](https://support.mozilla.org/questions/1609137 "Accesso server smtp.gmail.com con nome utente pasquale.cristillo@gmail.com non r") [1613725](https://support.mozilla.org/questions/1613725 "da ieri Mozzilla Thunderbird non riceve più posta al mio indirizzo mail [RIMOSSO") [1613451](https://support.mozilla.org/questions/1613451 "Thunderbird is asking for a password") [1610604](https://support.mozilla.org/questions/1610604 "My gmail account has stopped synchronising with Thunderbird") [1613215](https://support.mozilla.org/questions/1613215 "Can't Receive Emails") +1
+- Known status: Same as [issue 3](#issue-3).
+- SUMO Spike Detector signal: `v153 × m:gmail`, daily spike on 2026-11-10: 5 questions, 6.0 times the expected 0.8. 23 of this issue's 23 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=daily&version=153&cause=m:gmail&period=2026-11-10)
+- Why it matters: Gmail users are served worst by reply rate, with 35 percent of questions unanswered and only 30 percent resolved.
+- What to look at: Engineering should consider looking at OAuth token refresh failures and at shipping a one-click log collector for Gmail accounts.
+- Example questions: [1620705](https://support.mozilla.org/questions/1620705 "Folders disappeared after your update") [1619509](https://support.mozilla.org/questions/1619509 "Non riesco più a scaricare le mail su gmail") [1620362](https://support.mozilla.org/questions/1620362 "Yesterday all my gmail accounts (POP) on thunderbird hang and timeout when tryin") [1617168](https://support.mozilla.org/questions/1617168 "email scomparse") [1617219](https://support.mozilla.org/questions/1617219 "missing emails") +1
 
-### 3. Cannot receive new mail (generic, no error) {#issue-3}
+### 5. POP3 download stalls/timeouts and duplicate downloads {#issue-5}
 
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Cannot receive new mail (generic, no error) (send-receive) | 53 | 22 | ▼ -31 (-58%) | 4.2 (19) | 27% (below 50%) | 41% |
+| POP3 download stalls/timeouts and duplicate downloads (send-receive) | 7 | 14 | ▲ +7 | 4.1 (12) | 21% (below 50%) | 14% |
 
-- Why it matters: Mail simply stops arriving with no error shown, 41 percent of reports get no reply, and only 27 percent resolve.
-- What to look at: Engineering should consider surfacing fetch failures in the interface instead of failing silently, so users can report an actual error code.
-- Example questions: [1609063](https://support.mozilla.org/questions/1609063 "I am no longer getting emails on my thunderbird account") [1609960](https://support.mozilla.org/questions/1609960 "Get Messages button quit working") [1610435](https://support.mozilla.org/questions/1610435 "Get Messages not working in the latest version 157.1") [1610234](https://support.mozilla.org/questions/1610234 "i can't receive inbound") [1610324](https://support.mozilla.org/questions/1610324 "Emails in my inbox have disappeared on my Surface Pro.  I can still see them on ") +1
+- Why it matters: POP3 download stalls resolved only 21 percent of the time, the lowest figure in the list, and doubled to 14 questions.
+- What to look at: Engineering should consider looking at UIDL tracking for leave-on-server accounts and at socket timeout and retry behaviour.
+- Example questions: [1616323](https://support.mozilla.org/questions/1616323 "Kan geen mail dturen/ontvangen, programma zegt ``herinitialiseren`` (ook de pop ") [1616770](https://support.mozilla.org/questions/1616770 "PCのSSDを新たに変更し、ThunderbirdをDL、インストールしたが、「サーバーの認証エラー」でメールができない") [1618748](https://support.mozilla.org/questions/1618748 "Juno email - can send but cannot receive emails") [1618913](https://support.mozilla.org/questions/1618913 "Certain emails cause pop download to fail. (bug2080830)") [1619635](https://support.mozilla.org/questions/1619635 "Connection at my thunderbird mail box") +1
 
-<a id="p1-m-att"></a>
+### 6. Messages missing from folders / folder view empty {#issue-6}
 
-### 4. AT&T inbound.att.net certificate revoked/untrusted blocking mail download (m:att) {#issue-4}
-
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| AT&T inbound.att.net certificate revoked/untrusted blocking mail download (m:att) (encryption-security) | 1 | 15 | ▲ +14 | 4.2 (14) | 87% | 13% |
+| Messages missing from folders / folder view empty (search-folders) | 11 | 18 | ▲ +7 (+64%) | 3.7 (10) | 44% (below 50%) | 33% |
 
-- Known status: Fixed by AT&T. DigiCert revoked the POP certificate for inbound.att.net on 2026-10-05, and some error messages called it expired. Only POP failed: IMAP and SMTP were not affected. AT&T served a new certificate from 2026-10-06, and the last certificate question arrived on 2026-10-08. Antivirus such as Norton, AVG and Avast showed the error but did not cause it. See the [incident page](https://thunderbird.github.io/thunderbird-metrics-and-reports/PROJECT1/validation/incident-att-2026-10.html) and [issue 85](https://github.com/thunderbird/thunderbird-metrics-and-reports/issues/85).
-- SUMO Spike Detector signal: `m:att`, daily spike on 2026-10-06: 11 questions where earlier periods had none. 15 of this issue's 15 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=daily&cause=m:att&period=2026-10-06)
-- Why it matters: A revoked certificate on inbound.att.net blocked mail downloads for AT&T users, though helpers resolved 87 percent of cases.
-- What to look at: Engineering should consider a clearer certificate error dialog that names the server and the reason, and tracking provider certificate changes.
-- Example questions: [1610297](https://support.mozilla.org/questions/1610297 "Unable to receive messages due to certificate problem") [1610321](https://support.mozilla.org/questions/1610321 "I can't recieve emails but can send the certification is revoked for inbound.att") [1610322](https://support.mozilla.org/questions/1610322 "No E-mail because of ＂The certificate for inbound.att.net:995 does not come from") [1610523](https://support.mozilla.org/questions/1610523 "Thunderbird could not connect to server inbound.att.net. The connection was refu") [1610002](https://support.mozilla.org/questions/1610002 "'Digicert Global G2' revoked Oct 5, 2026") +1
+- Why it matters: Users lost sight of mail in folders in 18 cases, and a third of those questions drew no answer.
+- What to look at: Engineering should consider looking at IMAP folder cache files and the global message index for corruption after update.
+- Example questions: [1615480](https://support.mozilla.org/questions/1615480 "where are my incoming mails from tiscali?") [1619170](https://support.mozilla.org/questions/1619170 "Emails missing in display but can be found on search") [1616097](https://support.mozilla.org/questions/1616097 "Thunderbird ha perso le mie cartelle di posta elettronica") [1616112](https://support.mozilla.org/questions/1616112 "missing local foolders") [1617841](https://support.mozilla.org/questions/1617841 "Emails have disappeared!") +1
 
-### 5. Generic account setup wizard failures (hostname, ports, credentials) {#issue-5}
+### 7. Forgotten account/master password recovery {#issue-7}
 
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Generic account setup wizard failures (hostname, ports, credentials) (account-login) | 39 | 28 | ▼ -11 (-28%) | 3.9 (22) | 54% | 25% |
+| Forgotten account/master password recovery (account-login) | 13 | 24 | ▲ +11 (+85%) | 2.7 (6) | 79% | 8% |
 
-- Why it matters: Setup wizard failures over hostname, ports and credentials still produce 28 questions, and a quarter get no answer.
-- What to look at: Engineering should consider logging which autoconfiguration step failed and showing that step to the user in the wizard.
-- Example questions: [1615005](https://support.mozilla.org/questions/1615005 "My e-mail stopped working a week ago. I get to ＂connecting to IMAP but then get ") [1608967](https://support.mozilla.org/questions/1608967 "I lost the ability to sync thunderbird to shaw rmail6") [1614795](https://support.mozilla.org/questions/1614795 "nmeldung auf dem Server secureimap.t-online.de fehlgeschlagen＂") [1610662](https://support.mozilla.org/questions/1610662 "HO INSTALLATO WINDOWS 11 non ricevo la posta mi chiede la password e non vene ac") [1614068](https://support.mozilla.org/questions/1614068 "I am unable to download my emails from Greenby") +1
+- Why it matters: Forgotten password requests rose to 24, but 79 percent resolve and severity stays low at 2.7.
+- What to look at: Engineering should consider looking at clearer in-product wording about master password recovery, and otherwise rank this below the other items.
+- Example questions: [1615408](https://support.mozilla.org/questions/1615408 "I need a Mozilla Thunderbird password") [1620783](https://support.mozilla.org/questions/1620783 "lost my thunderbird and password does not work") [1620178](https://support.mozilla.org/questions/1620178 "Urgent – Thunderbird keeps requesting Primary Password") [1615945](https://support.mozilla.org/questions/1615945 "mot de passe non reconnu") [1619873](https://support.mozilla.org/questions/1619873 "Thunderbird works at home, but not at work.") +1
 
-### 6. Profile migration to new computer loses mail/address books {#issue-6}
+### 8. Profile not loaded / new empty profile after update, accounts and mail missing {#issue-8}
 
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Profile migration to new computer loses mail/address books (migration-import) | 35 | 31 | ▼ -4 (-11%) | 3.6 (18) | 68% | 6% |
+| Profile not loaded / new empty profile after update, accounts and mail missing (migration-import) | 9 | 15 | ▲ +6 | 4.6 (15) | 73% | 7% |
 
-- Why it matters: Users move to a new computer and lose mail and address books, which is unrecoverable data loss from the user point of view.
-- What to look at: Engineering should consider a guided profile export and import flow that verifies the copy before the old machine is retired.
-- Example questions: [1609108](https://support.mozilla.org/questions/1609108 "HELP PLEASE. Need to recover 2 yrs of emails after fresh install of Ubuntu") [1611383](https://support.mozilla.org/questions/1611383 "How can I restore missing Local Folders and emails after Thunderbird re-install?") [1612938](https://support.mozilla.org/questions/1612938 "Thunderbird update destroyed my email organization") [1612793](https://support.mozilla.org/questions/1612793 "Meine Festplatte ging kaputt. Auf der neuen Festplatte können meine in den dorti") [1609531](https://support.mozilla.org/questions/1609531 "Lost my emails on upgrade to 153.4.0 esr") +1
+- Why it matters: Fifteen users started in an empty profile after an update, losing accounts and mail, at mean severity 4.6.
+- What to look at: Engineering should consider looking at how the updater reads profiles.ini and picks the profile directory across install paths.
+- Example questions: [1615841](https://support.mozilla.org/questions/1615841 "Thunderbird resets and redownloads all my emails everytime I open the program") [1616090](https://support.mozilla.org/questions/1616090 "se me ha perdido el perfil de thunderbird") [1617705](https://support.mozilla.org/questions/1617705 "Na de update van Thunderbird vandaag zijn al mijn gegevens verdwenen") [1618996](https://support.mozilla.org/questions/1618996 "Closed the computer last night and all was well, this morning everything is gone") [1619044](https://support.mozilla.org/questions/1619044 "Downgraded from Thunderbird 160 (64-bit) release to 153.7.0esr (64-bit). Backed ") +1
 
-### 7. Junk filter not catching spam / legitimate mail marked as junk {#issue-7}
+<a id="p1-proto-smtp"></a>
 
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+### 9. SMTP sending authentication/relay rejection {#issue-9}
+
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Junk filter not catching spam / legitimate mail marked as junk (spam-filters) | 8 | 19 | ▲ +11 | 2.4 (2) | 58% | 16% |
+| SMTP sending authentication/relay rejection (send-receive) | 21 | 22 | ▲ +1 (+5%) | 4.0 (18) | 68% | 5% |
 
-- Why it matters: Junk filter complaints more than doubled, from 8 to 19, although severity stays low at 2.4.
-- What to look at: Engineering should consider checking whether a recent change reset junk training data or altered the adaptive filter thresholds.
-- Example questions: [1610731](https://support.mozilla.org/questions/1610731 "Piratage de mon compte Thunderbird") [1613576](https://support.mozilla.org/questions/1613576 "Still want to see ALL messages sent my TB -- including spam / junk (the worst of") [1614990](https://support.mozilla.org/questions/1614990 "My spam has disappeared") [1614669](https://support.mozilla.org/questions/1614669 "How can I whitelist email senders using message filters?") [1614077](https://support.mozilla.org/questions/1614077 "Something is blocking one of my contacts from appearing in my firefox mail:    a") +1
+- SUMO Spike Detector signal: `v153 × proto:smtp`, daily spike on 2026-11-15: 4 questions, 7.1 times the expected 0.6. 7 of this issue's 22 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=daily&version=153&cause=proto:smtp&period=2026-11-15)
+- Why it matters: SMTP relay rejections hold flat at 22 questions with 68 percent resolved, so the load is handled.
+- What to look at: Engineering should consider looking at mapping server rejection codes to plain error text, which will cut repeat posts.
+- Example questions: [1615428](https://support.mozilla.org/questions/1615428 "Kan geen email verzenden, wel ontvangen") [1616331](https://support.mozilla.org/questions/1616331 "Cannot send outgoing mail, cannot connect to outgoing server.") [1619491](https://support.mozilla.org/questions/1619491 "waarom kan ik geen mails meer versturen") [1615751](https://support.mozilla.org/questions/1615751 "non riesco più ad inviare ne ricevere posta, non è un problema di linea") [1617945](https://support.mozilla.org/questions/1617945 "OTENET (Greece) POP3 account receives mail fine, but outgoing smtp.otenet.gr fai") +1
 
-<a id="p1-proto-oauth"></a>
+### 10. Thunderbird will not launch / 'already running' lingering process {#issue-10}
 
-### 8. Microsoft/Outlook.com OAuth2 authentication failures (IMAP/SMTP) {#issue-8}
-
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Microsoft/Outlook.com OAuth2 authentication failures (IMAP/SMTP) (sync-oauth) | 16 | 16 | ▬ 0 (+0%) | 4.3 (15) | 12% (below 50%) | 50% |
+| Thunderbird will not launch / 'already running' lingering process (performance-crash) | 5 | 13 | ▲ +8 | 4.4 (13) | 77% | 23% |
 
-- SUMO Spike Detector signal: `v158 × proto:oauth`, weekly spike in the week of 2026-10-26: 5 questions, 7.0 times the expected 0.7. 9 of this issue's 16 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=weekly&version=158&cause=proto:oauth&period=2026-10-26)
-- Why it matters: This is the worst-served cluster in the data, with 12 percent resolved, 50 percent unanswered and severity 4.3.
-- What to look at: Engineering should consider reproducing Outlook.com OAuth2 token refresh against current Microsoft endpoints and publishing a known-good configuration.
-- Example questions: [1612144](https://support.mozilla.org/questions/1612144 "Popup non si aprono dopo aggiornamento windows di 2gg fa, non si riesce ad utili") [1612885](https://support.mozilla.org/questions/1612885 "Thunderbird 158 fails OAuth2 authentication when adding a new Outlook.com accoun") [1613480](https://support.mozilla.org/questions/1613480 "Thunderbird IMAP (OAuth 2.0) - Microsoft Hesaplarında ＂User is authenticated but") [1614222](https://support.mozilla.org/questions/1614222 "Outlook.de receives mail but cannot send with OAuth2: “SmtpClientAuthentication ") [1614513](https://support.mozilla.org/questions/1614513 "Thunderbird 158.1 receives emails from my new Outlook.com account but cannot sen") +1
+- Why it matters: Launch failures from a lingering background process rose from 5 to 13, and 23 percent went unanswered.
+- What to look at: Engineering should consider looking at the shutdown path that leaves the process alive and holds the profile lock file.
+- Example questions: [1615338](https://support.mozilla.org/questions/1615338 "Mozilla thunderbird reageert niet bij opstarten") [1617573](https://support.mozilla.org/questions/1617573 "Cannot reinstall Thunderbird") [1617600](https://support.mozilla.org/questions/1617600 "I had an update on my pc how getmessage: : couldn't load XPCOM.＂ WORKS ON MY MOB") [1618519](https://support.mozilla.org/questions/1618519 "When I click on the Thunderbird icon on my computer, a notice comes up that says") [1619057](https://support.mozilla.org/questions/1619057 "How can I fix ＂race condition detected＂?") +1
 
-### 9. Thunderbird hangs/freezes at startup (session.json, loading messages, profile lock) {#issue-9}
+### 11. Global search / Search Messages dialog broken (TB160 add-on conflict) {#issue-11}
 
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Thunderbird hangs/freezes at startup (session.json, loading messages, profile lock) (performance-crash) | 30 | 25 | ▼ -5 (-17%) | 4.2 (21) | 80% | 8% |
+| Global search / Search Messages dialog broken (TB160 add-on conflict) (search-folders) | 4 | 13 | ▲ +9 | 3.1 (5) | 54% | 0% |
 
-- Why it matters: Startup hangs tied to session.json, message loading and profile locks remain high severity but resolve at 80 percent.
-- What to look at: Engineering should consider making a corrupt session.json recoverable at startup rather than requiring manual file deletion.
-- Example questions: [1612463](https://support.mozilla.org/questions/1612463 "Unable to load Thunderbird") [1612917](https://support.mozilla.org/questions/1612917 "After the update to version 158  it opens and shortly afterwards freezes.") [1610394](https://support.mozilla.org/questions/1610394 "Thunderbird fails to start after update on Ubuntu") [1614055](https://support.mozilla.org/questions/1614055 "Hello, ik heb problemen met thunderbird op windows 11 . Bij het opstarten krijg ") [1613838](https://support.mozilla.org/questions/1613838 "Thunderbird non risponde dopo l'installazione") +1
+- Known status: Fixed for Thunderbird 162 (Bugzilla [2093282](https://bugzilla.mozilla.org/show_bug.cgi?id=2093282)), in beta 162.0b3 on 2026-12-01 but in no release yet. Thunderbird 160 and 161 are affected, and ESR 153 is not. The Search Messages dialog breaks when an add-on adds a column to the message list, for example Show InOut, CardBook or QNote. The bug cites [1617896](https://support.mozilla.org/questions/1617896).
+- Why it matters: Spectrum connection and SMTP outage reports more than doubled to 12, matching the pattern in rank 3.
+- What to look at: Engineering should consider looking at this cluster alongside rank 3 and opening contact with the Spectrum mail operations team.
+- Example questions: [1617427](https://support.mozilla.org/questions/1617427 "filtro non funzionante, mail mancanti e blocchi") [1617896](https://support.mozilla.org/questions/1617896 "Search Messages function seems to be broken on TB 160.0 (Meadow)") [1619548](https://support.mozilla.org/questions/1619548 "After update I am facing issue with search. it malfunctioning and not working.") [1620419](https://support.mozilla.org/questions/1620419 "Find message no longer works properly") [1620562](https://support.mozilla.org/questions/1620562 "TB will no longer search messages") +1
 
-<a id="p1-feat-calendar"></a>
+<a id="p1-feat-import-export"></a>
 
-### 10. Calendar add-ons (CardBook, Provider for Google Calendar, TbSync) broken by TB updates {#issue-10}
+### 12. Profile/mail migration to a new computer {#issue-12}
 
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
+| Cluster | October 2026 | November 2026 | Change | Sev (≥4) | Resolved | Unanswered |
 |:--|--:|--:|:--|:--|:--|--:|
-| Calendar add-ons (CardBook, Provider for Google Calendar, TbSync) broken by TB updates (addons-extensions) | 5 | 14 | ▲ +9 | 3.6 (10) | 86% | 0% |
+| Profile/mail migration to a new computer (migration-import) | 21 | 26 | ▲ +5 (+24%) | 3.0 (7) | 88% | 0% |
 
-- SUMO Spike Detector signal: `v159 × feat:calendar`, weekly spike in the week of 2026-10-26: 10 questions, 5.2 times the expected 1.9. 7 of this issue's 14 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=weekly&version=159&cause=feat:calendar&period=2026-10-26)
-- Why it matters: CardBook, Provider for Google Calendar and TbSync broke after Thunderbird updates, nearly tripling reports from 5 to 14.
-- What to look at: Engineering should consider testing these three add-ons against release candidates and warning users before an update disables them.
-- Example questions: [1610169](https://support.mozilla.org/questions/1610169 "Calendari disattivati") [1608944](https://support.mozilla.org/questions/1608944 "Thunderbird 157 breaks google calendar add-on") [1608983](https://support.mozilla.org/questions/1608983 "Google Calendar & Tasks suddenly fail in Thunderbird 157 64bit") [1609292](https://support.mozilla.org/questions/1609292 "thunderbird 157 update deactivated all my calendars") [1614739](https://support.mozilla.org/questions/1614739 "PLEASE STOP RELEASING UNTESTED UPDATES") +1
-
-### 11. Out-of-office, return receipts and reply prefix configuration {#issue-11}
-
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
-|:--|--:|--:|:--|:--|:--|--:|
-| Out-of-office, return receipts and reply prefix configuration (ui-ux) | 16 | 23 | ▲ +7 (+44%) | 2.2 (1) | 70% | 22% |
-
-- Why it matters: Questions about out-of-office replies, return receipts and reply prefixes grew to 23, and 22 percent get no answer.
-- What to look at: Engineering should consider whether these settings are hard to find, and grouping them in one place in the settings interface.
-- Example questions: [1613475](https://support.mozilla.org/questions/1613475 "my emails won't open") [1608951](https://support.mozilla.org/questions/1608951 "default actions http/s not working unless use open in Browser as a link..") [1609795](https://support.mozilla.org/questions/1609795 "Thunderbird  send copy to a folder") [1614685](https://support.mozilla.org/questions/1614685 "Beérkezett üzenetre kattintva nem az üzenet nyílik meg egy új ablakban, hanem eg") [1610415](https://support.mozilla.org/questions/1610415 "Annoying unsilencable dialogs for internet connection problems") +1
-
-### 12. Folders missing/disappeared from folder pane after update {#issue-12}
-
-| Cluster | September 2026 | October 2026 | Change | Sev (≥4) | Resolved | Unanswered |
-|:--|--:|--:|:--|:--|:--|--:|
-| Folders missing/disappeared from folder pane after update (search-folders) | 13 | 14 | ▲ +1 (+8%) | 4.4 (12) | 43% (below 50%) | 29% |
-
-- Why it matters: Folders vanish from the folder pane after an update, severity averages 4.4, and only 43 percent of reports resolve.
-- What to look at: Engineering should consider checking whether update-time folder database rebuilds drop subscriptions or orphan local folder entries.
-- Example questions: [1609211](https://support.mozilla.org/questions/1609211 "Пропажа отправленных сообщений") [1609927](https://support.mozilla.org/questions/1609927 "i have lost all my emails") [1610432](https://support.mozilla.org/questions/1610432 "Disparition de sous-dossiers (.sbd) après un glisser-déposer vers un compte IMAP") [1611881](https://support.mozilla.org/questions/1611881 "FOLDERS in my thunderbox email have disappeared how do i recover them") [1611890](https://support.mozilla.org/questions/1611890 "Loss of all my filed emails") +1
+- SUMO Spike Detector signal: `v159 × feat:import_export`, weekly spike in the week of 2026-11-09: 4 questions, 3.3 times the expected 1.2. 7 of this issue's 26 questions carry the tag. [explore ↗](../../../PROJECT1/REPORTS/desktop/explorer.html#grain=weekly&version=159&cause=feat:import_export&period=2026-11-09)
+- Why it matters: The Search Messages dialog broke for 13 users after version 160, apparently through an add-on conflict.
+- What to look at: Engineering should consider looking at which add-on interface changed in version 160 and whether the search dialog can fail safely instead.
+- Example questions: [1617385](https://support.mozilla.org/questions/1617385 "Why my email have disappear?") [1615534](https://support.mozilla.org/questions/1615534 "Lost adressbook") [1620729](https://support.mozilla.org/questions/1620729 "Unsuccessful in transfer the account to a new computer") [1616089](https://support.mozilla.org/questions/1616089 "I just transferred Thunderbird to new laptop. emails are still there but not con") [1619610](https://support.mozilla.org/questions/1619610 "Récupération archives") +1
 
 ## Seen by one side only {#seen-by-one-side-only}
 
-The SUMO Spike Detector is a separate tool with no AI. It flags a spike when a mail host, antivirus, protocol or feature tag rises well above its usual level. Where a spike and an issue on this page share questions, the issue carries a SUMO Spike Detector signal line. The [SUMO Spike Detector executive summary for October 2026](../../../PROJECT1/REPORTS/desktop/2026-10-exec-summary.html) has the numbers.
+The SUMO Spike Detector is a separate tool with no AI. It flags a spike when a mail host, antivirus, protocol or feature tag rises well above its usual level. Where a spike and an issue on this page share questions, the issue carries a SUMO Spike Detector signal line. The [SUMO Spike Detector executive summary for November 2026](../../../PROJECT1/REPORTS/desktop/2026-11-exec-summary.html) has the numbers.
 
 Spikes from the SUMO Spike Detector that have no issue on this page. Their questions are too few, or they spread over clusters below the featured list:
 
-- `m:shaw`, weekly spike in the week of 2026-09-28: 9 questions against a baseline of 0.5
-- `v158 × proto:pop`, daily spike on 2026-10-24: 4 questions, 7.8 times the expected 0.5
-- `v158 × m:thundermail`, monthly spike in October 2026: 5 questions, 7.8 times the expected 0.6
-- `v158 × feat:addressbook`, weekly spike in the week of 2026-10-12: 6 questions, 5.8 times the expected 1.0
-- `v156 × feat:import_export`, weekly spike in the week of 2026-09-28: 5 questions, 3.1 times the expected 1.6
+- `v159 × feat:calendar`, daily spike on 2026-11-01: 4 questions, 9.0 times the expected 0.4
+- `v158 × proto:oauth`, weekly spike in the week of 2026-10-26: 5 questions, 7.1 times the expected 0.7
+- `v160 × proto:imap`, daily spike on 2026-11-21: 4 questions, 6.5 times the expected 0.6
+- `v160 × m:comcast`, weekly spike in the week of 2026-11-16: 4 questions, 3.7 times the expected 1.1
+- `m:thundermail`, monthly spike in November 2026: 8 questions against a baseline of 2.5
 
 Issues with 10 or more questions and no SUMO Spike Detector spike. No spiking tag covers a quarter of their questions, so the SUMO Spike Detector does not flag them:
 
-- [Issue 3](#issue-3), Cannot receive new mail (generic, no error), 22 questions
-- [Issue 5](#issue-5), Generic account setup wizard failures (hostname, ports, credentials), 28 questions
-- [Issue 6](#issue-6), Profile migration to new computer loses mail/address books, 31 questions
-- [Issue 7](#issue-7), Junk filter not catching spam / legitimate mail marked as junk, 19 questions
-- [Issue 9](#issue-9), Thunderbird hangs/freezes at startup (session.json, loading messages, profile lock), 25 questions
-- [Issue 11](#issue-11), Out-of-office, return receipts and reply prefix configuration, 23 questions
-- [Issue 12](#issue-12), Folders missing/disappeared from folder pane after update, 14 questions
+- [Issue 1](#issue-1), Cannot receive mail / no new messages arriving (generic), 35 questions
+- [Issue 2](#issue-2), Account setup wizard/Account Hub failures with correct credentials, 34 questions
+- [Issue 5](#issue-5), POP3 download stalls/timeouts and duplicate downloads, 14 questions
+- [Issue 6](#issue-6), Messages missing from folders / folder view empty, 18 questions
+- [Issue 7](#issue-7), Forgotten account/master password recovery, 24 questions
+- [Issue 8](#issue-8), Profile not loaded / new empty profile after update, accounts and mail missing, 15 questions
+- [Issue 10](#issue-10), Thunderbird will not launch / 'already running' lingering process, 13 questions
+- [Issue 11](#issue-11), Global search / Search Messages dialog broken (TB160 add-on conflict), 13 questions
 
 ## Category mix, month over month
 
-| Category | September 2026 | October 2026 | Change |
+| Category | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| attachments | 29 | 190 | ▲ +161 (+555%) |
-| send-receive | 233 | 160 | ▼ -73 (-31%) |
-| account-login | 165 | 135 | ▼ -30 (-18%) |
-| ui-ux | 92 | 111 | ▲ +19 (+21%) |
-| settings-config | 91 | 70 | ▼ -21 (-23%) |
-| search-folders | 50 | 55 | ▲ +5 (+10%) |
-| other | 50 | 54 | ▲ +4 (+8%) |
-| sync-oauth | 51 | 50 | ▼ -1 (-2%) |
-| performance-crash | 54 | 46 | ▼ -8 (-15%) |
-| migration-import | 56 | 43 | ▼ -13 (-23%) |
-| calendar-tasks | 22 | 37 | ▲ +15 (+68%) |
-| encryption-security | 25 | 31 | ▲ +6 (+24%) |
-| spam-filters | 39 | 28 | ▼ -11 (-28%) |
-| addons-extensions | 20 | 20 | ▬ 0 (+0%) |
+| send-receive | 160 | 176 | ▲ +16 (+10%) |
+| account-login | 135 | 133 | ▼ -2 (-1%) |
+| ui-ux | 111 | 95 | ▼ -16 (-14%) |
+| search-folders | 55 | 64 | ▲ +9 (+16%) |
+| other | 54 | 61 | ▲ +7 (+13%) |
+| migration-import | 43 | 58 | ▲ +15 (+35%) |
+| settings-config | 70 | 55 | ▼ -15 (-21%) |
+| performance-crash | 46 | 44 | ▼ -2 (-4%) |
+| sync-oauth | 50 | 39 | ▼ -11 (-22%) |
+| calendar-tasks | 37 | 26 | ▼ -11 (-30%) |
+| spam-filters | 28 | 14 | ▼ -14 (-50%) |
+| attachments | 190 | 12 | ▼ -178 (-94%) |
+| encryption-security | 31 | 12 | ▼ -19 (-61%) |
+| addons-extensions | 20 | 12 | ▼ -8 (-40%) |
 
 ---
 
-This is a prototype. Claude claude-opus-5 wrote the labels for each question, and this run reused the cached LLM output and cost $0.00 (the full cost is in `LLM_INSIGHTS/COSTS.md`). The page covers October 2026 against September 2026. Facts the corpus cannot know, such as a shipped fix, come from `LLM_INSIGHTS/known-status.csv` and appear as Known status.
+This is a prototype. Claude claude-opus-5 wrote the labels for each question, and this run of the report cost $0.00. The page covers November 2026 against October 2026. Facts the corpus cannot know, such as a shipped fix, come from `LLM_INSIGHTS/known-status.csv` and appear as Known status.
 
-Last updated: 2026-11-03 18:24 UTC
+Last updated: 2026-12-03 03:52 UTC

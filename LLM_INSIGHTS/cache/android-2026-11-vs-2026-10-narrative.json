@@ -1,0 +1,26 @@
+{
+ "headline": "Four new issue clusters appear in November, and blank HTML message bodies on Android go mostly unanswered",
+ "narrative_md": "Support volume fell from 56 questions in October to 44 in November. But every one of the four top issues is new this month. A cluster here means a group of support questions about the same problem. Three of the four new clusters sit in Android or account sign-in.\n\nThe worst-served pain is blank or unrendered HTML message bodies in Thunderbird for Android. Three users reported it. Two of the three got no answer at all, an unanswered rate of 67 percent. Only 33 percent reached a resolution. Mean severity is 3 out of 5. Nobody on support seems to have a fix to offer.\n\nAccount sign-in problems carry the highest severity. Outlook.com SMTP authentication failures scored a mean severity of 5 out of 5. SMTP is the protocol Thunderbird uses to send mail. Certificate validation errors on Android scored 4.5. Both clusters block sending or receiving outright. The account-login category grew from 7 questions to 8, while ui-ux fell from 12 to 9 and send-receive fell from 9 to 5.\n\nThis signal comes from a language model reading free-text support questions. Treat it as a triage pointer, not as proof of a defect.",
+ "issues": [
+  {
+   "rank": 1,
+   "why": "Two of three users who reported blank HTML message bodies on Android received no answer, the worst support outcome in the set.",
+   "action": "Engineering should consider looking at the Android message view rendering path, including remote content blocking, dark mode style injection, and WebView behaviour on recent Android versions."
+  },
+  {
+   "rank": 2,
+   "why": "Microsoft is turning off basic password authentication for Outlook.com, and affected users cannot send mail at all, giving this cluster a top severity score of 5.",
+   "action": "Engineering should consider checking that the Outlook.com account setup path forces OAuth2 for SMTP and that existing accounts get a clear prompt to re-authenticate instead of a generic send failure."
+  },
+  {
+   "rank": 3,
+   "why": "Certificate validation errors stop Android accounts from connecting, half the reports went unanswered, and mean severity is 4.5.",
+   "action": "Engineering should consider reviewing how the Android client handles incomplete certificate chains and self-signed server certificates, and whether the error message names the actual cause."
+  },
+  {
+   "rank": 4,
+   "why": "Users confuse the primary password that protects stored credentials with their mail account password, though support resolved all of these cases.",
+   "action": "Engineering should consider rewording the primary password prompt and reset flow so it states which password it wants."
+  }
+ ]
+}

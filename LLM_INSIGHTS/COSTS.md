@@ -222,6 +222,22 @@ Roland asked that provider questions with too few details to diagnose get their 
 
 On the same day, a rebuild of the older android pages ran the pass on July and August 2026 as well, for about $0.02. It moved no questions.
 
+## November 2026 run (2026-12-03, #100)
+
+Roland ran this month by hand, because the `ANTHROPIC_API_KEY` secret for the automatic run (#91) is not set yet.
+
+| Stage | Questions | Cost |
+|:--|--:|--:|
+| Classify desktop 2026-11 | 800 | $5.3008 |
+| Classify desktop 2026-11, missing only | 1 | about $0.01 |
+| Desktop clustering, diagnosability pass and narrative | | $0.9670 |
+| Desktop rebuild after two known-status rows | | $0.0047 |
+| Classify android 2026-11 | 44 | $0.2902 |
+| Android clustering, diagnosability pass and narrative | | $0.1406 |
+| **Total** | | **about $6.71** |
+
+Every November question of both products has a label. The run printed the exact cost of the missing-only step, but the log line was not kept, so the figure is an estimate. The estimate on #100 was $6.07, with $8.52 as the high figure. Three desktop causes were spiking in November (`m:gmail`, `m:spectrum`, `m:thundermail`). No spiking cause was left without a cluster. No android cause was spiking.
+
 ## Notes
 - All figures are well under the $50/run circuit-breaker.
 - Cost scales with the enriched text size; if it ever grows, re-baseline the unit rate with the Bucket-0 preview: `uv run scripts/llm_insights_cost.py <month> <month> <product>`.
