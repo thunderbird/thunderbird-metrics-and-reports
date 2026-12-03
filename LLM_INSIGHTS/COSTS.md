@@ -232,9 +232,10 @@ Roland ran this month by hand, because the `ANTHROPIC_API_KEY` secret for the au
 | Classify desktop 2026-11, missing only | 1 | about $0.01 |
 | Desktop clustering, diagnosability pass and narrative | | $0.9670 |
 | Desktop rebuild after two known-status rows | | $0.0047 |
+| Desktop narrative again, because the issue order changed | | $0.0763 |
 | Classify android 2026-11 | 44 | $0.2902 |
 | Android clustering, diagnosability pass and narrative | | $0.1406 |
-| **Total** | | **about $6.71** |
+| **Total** | | **about $6.79** |
 
 Every November question of both products has a label. The run printed the exact cost of the missing-only step, but the log line was not kept, so the figure is an estimate. The estimate on #100 was $6.07, with $8.52 as the high figure. Three desktop causes were spiking in November (`m:gmail`, `m:spectrum`, `m:thundermail`). No spiking cause was left without a cluster. No android cause was spiking.
 

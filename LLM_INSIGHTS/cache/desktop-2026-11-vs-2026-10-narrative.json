@@ -1,66 +1,66 @@
 {
- "headline": "Volume fell by a fifth, but POP3 and Gmail users still leave without a working fix.",
- "narrative_md": "Support questions dropped from 1030 in October to 801 in November. One category caused most of that fall. Attachment questions went from 190 to 12. No new issue clusters appeared this month. Send and receive questions still grew, from 160 to 176.\n\nThe worst user pain sits in three places. POP3 stalls and duplicate downloads resolved only 21 percent of the time. Resolved means the user reported a working fix. Gmail problems that need log files resolved 30 percent of the time, with 35 percent never answered. Missing messages in folders resolved 44 percent, with 33 percent never answered. These three leave users stuck.\n\nThe fastest growth points at one provider. Undiagnosable mail problems tied to Spectrum went from 1 to 15 questions, at mean severity 4.6 out of 5. A separate Spectrum connection and SMTP outage cluster doubled to 12. A server-side change at Spectrum, Charter and Time Warner Cable is the likely cause. Engineering should consider looking at this pair together.\n\nThis signal comes from a language model reading free-text support posts. Treat it as a triage pointer, not as proof.",
+ "headline": "Mail intake is the pain point: Spectrum breakage jumped 1 to 16 and POP3 stalls resolve only 21 percent of the time",
+ "narrative_md": "Total support questions fell from 1030 in October to 801 in November. No new issue clusters appeared. The drop is driven almost entirely by attachments, which collapsed from 190 questions to 12. Send-receive moved the other way, rising from 160 to 176, and migration-import rose from 43 to 58.\n\nThe worst-served users are the ones who cannot pull their mail down. POP3 is the older protocol that downloads mail to one computer. POP3 stalls, timeouts and duplicate downloads doubled to 14 questions and resolve at 21 percent (rank 5). Gmail problems that need log files to diagnose resolve at 30 percent, and 35 percent of them get no reply at all (rank 4). Missing messages in folders sit at 44 percent resolved and 33 percent unanswered (rank 6).\n\nTwo clusters grew fast and hurt badly. Mail breakage on Spectrum, a United States internet provider, went from 1 question to 16 with a mean severity of 4.6 out of 5 (rank 3). Thunderbird refusing to launch because an old process lingers went from 5 to 13, severity 4.4 (rank 10). Empty profiles after an update also grew to 15 at severity 4.6 (rank 8). A profile holds all accounts and stored mail, so users see everything vanish.\n\nThis signal comes from a language model reading free-text support questions. Treat it as a place to start digging, not as proof of a bug.",
  "issues": [
   {
    "rank": 1,
-   "why": "Generic reports of no new mail arriving nearly doubled, from 19 to 35, at mean severity 4.0.",
-   "action": "Engineering should consider looking at recent changes to IMAP and POP folder polling in the current release."
+   "why": "Generic reports of no incoming mail grew from 19 to 35 and carry a mean severity of 4.0, the largest single cluster this month.",
+   "action": "Engineering should consider looking at whether these reports share a provider, a Thunderbird version or an IMAP connection failure mode, since the current label hides the real cause."
   },
   {
    "rank": 2,
-   "why": "Account setup fails for 34 users who enter correct credentials, and 18 percent of those posts get no reply.",
-   "action": "Engineering should consider looking at autoconfig server lookup and OAuth sign-in handling inside the new Account Hub setup screen."
+   "why": "Account setup fails for 34 users who enter correct credentials, and 18 percent of those questions get no answer.",
+   "action": "Engineering should consider looking at Account Hub autoconfiguration, meaning the step that guesses server settings, and at the error text it shows when the guess is wrong."
   },
   {
    "rank": 3,
-   "why": "Spectrum mail problems that need log files jumped from 1 to 15, at the highest mean severity of 4.6.",
-   "action": "Engineering should consider looking at connection logs from Spectrum users, checking server certificates and authentication methods against last month."
+   "why": "Spectrum mail breakage went from 1 question to 16 at severity 4.6, which points at a provider-side change that Thunderbird does not handle.",
+   "action": "Engineering should consider looking at recent Spectrum server or authentication changes and at what diagnostic output Thunderbird gives users in this case."
   },
   {
    "rank": 4,
-   "why": "Gmail users are served worst by reply rate, with 35 percent of questions unanswered and only 30 percent resolved.",
-   "action": "Engineering should consider looking at OAuth token refresh failures and at shipping a one-click log collector for Gmail accounts."
+   "why": "Gmail problems resolve only 30 percent of the time and 35 percent go unanswered, the worst answer rate in the list.",
+   "action": "Engineering should consider looking at making Gmail connection logs easy for a user to capture and attach, so helpers can diagnose without guesswork."
   },
   {
    "rank": 5,
-   "why": "POP3 download stalls resolved only 21 percent of the time, the lowest figure in the list, and doubled to 14 questions.",
-   "action": "Engineering should consider looking at UIDL tracking for leave-on-server accounts and at socket timeout and retry behaviour."
+   "why": "POP3 stalls doubled to 14 questions and resolve at 21 percent, so most of these users leave without a fix.",
+   "action": "Engineering should consider looking at POP3 timeout handling and at the message-ID tracking that normally prevents the same mail downloading twice."
   },
   {
    "rank": 6,
-   "why": "Users lost sight of mail in folders in 18 cases, and a third of those questions drew no answer.",
-   "action": "Engineering should consider looking at IMAP folder cache files and the global message index for corruption after update."
+   "why": "Eighteen users report mail missing from folders, and a third of them get no reply.",
+   "action": "Engineering should consider looking at folder index corruption and at whether an update step rebuilds those indexes incorrectly."
   },
   {
    "rank": 7,
-   "why": "Forgotten password requests rose to 24, but 79 percent resolve and severity stays low at 2.7.",
-   "action": "Engineering should consider looking at clearer in-product wording about master password recovery, and otherwise rank this below the other items."
+   "why": "Password recovery requests grew from 13 to 24, although 79 percent get resolved and severity is low at 2.7.",
+   "action": "Engineering should consider looking at whether a recent change to the master password prompt pushes more users into this state."
   },
   {
    "rank": 8,
-   "why": "Fifteen users started in an empty profile after an update, losing accounts and mail, at mean severity 4.6.",
-   "action": "Engineering should consider looking at how the updater reads profiles.ini and picks the profile directory across install paths."
+   "why": "Fifteen users lose every account and all mail after an update because Thunderbird starts a fresh empty profile, at severity 4.6.",
+   "action": "Engineering should consider looking at profile path detection after upgrades, especially on packaged installs such as Snap and Flatpak."
   },
   {
    "rank": 9,
-   "why": "SMTP relay rejections hold flat at 22 questions with 68 percent resolved, so the load is handled.",
-   "action": "Engineering should consider looking at mapping server rejection codes to plain error text, which will cut repeat posts."
+   "why": "SMTP sending rejections hold steady at 22 questions with severity 4.0, so users can read mail but not send it.",
+   "action": "Engineering should consider looking at how Thunderbird surfaces the server rejection text, since a clear reason speeds up every one of these cases."
   },
   {
    "rank": 10,
-   "why": "Launch failures from a lingering background process rose from 5 to 13, and 23 percent went unanswered.",
-   "action": "Engineering should consider looking at the shutdown path that leaves the process alive and holds the profile lock file."
+   "why": "Launch failures tripled to 13 at severity 4.4, and 23 percent of those users get no answer.",
+   "action": "Engineering should consider looking at profile lock cleanup when Thunderbird exits badly, which is the usual cause of the already running message."
   },
   {
    "rank": 11,
-   "why": "Spectrum connection and SMTP outage reports more than doubled to 12, matching the pattern in rank 3.",
-   "action": "Engineering should consider looking at this cluster alongside rank 3 and opening contact with the Spectrum mail operations team."
+   "why": "Search breakage tied to a Thunderbird 160 add-on conflict grew from 4 to 13 questions.",
+   "action": "Engineering should consider looking at which add-on APIs changed in that release and whether a broken add-on can disable search for the whole application."
   },
   {
    "rank": 12,
-   "why": "The Search Messages dialog broke for 13 users after version 160, apparently through an add-on conflict.",
-   "action": "Engineering should consider looking at which add-on interface changed in version 160 and whether the search dialog can fail safely instead."
+   "why": "Moving a profile to a new computer generates 26 questions but resolves at 88 percent with none unanswered, so the load is handled well.",
+   "action": "Engineering should consider looking at a guided export and import flow later, since documentation currently carries this volume without engineering effort."
   }
  ]
 }
