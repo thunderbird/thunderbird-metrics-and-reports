@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Desktop support spikes"
 
 # December 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-12. It covers 34 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-02 05:37 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 58 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-03 05:39 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -38,12 +38,12 @@ December 2026 is still in progress. The counts will grow.
 | version×cause (a release caused the problem) | 0 | 0 | 0 |
 | cause-level (mail host, protocol, antivirus, feature) | 0 | 0 | 0 |
 
-December 2026 holds 34 questions, about 17 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
+December 2026 holds 58 questions, about 19 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
 
 Three more numbers for context:
 
-- Volume: 34 questions. 14 of them (41%) carry a cause tag. The count per day was `█▂`, one block per day from December 1 to December 2.
-- Answers: 21 of the 34 questions (62%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.2 hours.
+- Volume: 58 questions. 25 of them (43%) carry a cause tag. The count per day was `█▇▁`, one block per day from December 1 to December 3.
+- Answers: 43 of the 58 questions (74%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.5 hours.
 - Release-adoption version spikes: 3. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
@@ -89,8 +89,8 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | Grain | Rise | When | Dimension | Value | Questions | Baseline |
 |:--|--:|:--|:--|:--|:--|--:|
 | daily | new | 2026-12-01 | tb_version_major | 161 | 9 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
-| monthly | new | 2026-12 | tb_version_major | 161 | 9 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
-| weekly | new | 2026-11-30 | tb_version_major | 161 | 20 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
+| monthly | new | 2026-12 | tb_version_major | 161 | 13 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
+| weekly | new | 2026-11-30 | tb_version_major | 161 | 24 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
 
 </details>
 
@@ -101,54 +101,56 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v153 | 14 | `█▂` |
-| v161 | 9 | `█▁` |
-| v150 | 2 | `█▁` |
-| v128 | 1 | `█▁` |
-| v159 | 1 | `▁█` |
+| v153 | 22 | `█▅▂` |
+| v161 | 13 | `█▄▁` |
+| v128 | 3 | `▅█▁` |
+| v150 | 2 | `█▁▁` |
+| v159 | 1 | `▁█▁` |
+| v140 | 1 | `▁█▁` |
 
 The mail hosts named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| m:gmail | 3 | `█▁` |
-| m:microsoftemail | 1 | `█▁` |
-| m:spectrum | 1 | `█▁` |
-| m:tonline | 1 | `█▁` |
-| m:earthlink | 1 | `▁█` |
+| m:gmail | 5 | `█▆▁` |
+| m:microsoftemail | 4 | `▃█▁` |
+| m:spectrum | 1 | `█▁▁` |
+| m:tonline | 1 | `█▁▁` |
+| m:earthlink | 1 | `▁█▁` |
+| m:skynet_be | 1 | `▁█▁` |
 
 The Thunderbird features named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| feat:attachments | 3 | `█▁` |
-| feat:import_export | 3 | `█▅` |
-| feat:spellcheck | 1 | `█▁` |
-| feat:junk | 1 | `█▁` |
-| feat:addons | 1 | `█▁` |
-| feat:addressbook | 1 | `▁█` |
+| feat:import_export | 5 | `▆█▁` |
+| feat:attachments | 3 | `█▁▁` |
+| feat:junk | 3 | `▅█▁` |
+| feat:spellcheck | 1 | `█▁▁` |
+| feat:addons | 1 | `█▁▁` |
+| feat:addressbook | 1 | `▁█▁` |
 
 The protocols named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| proto:pop | 2 | `██` |
-| proto:smtp | 2 | `██` |
-| proto:imap | 1 | `█▁` |
+| proto:pop | 4 | `▃█▁` |
+| proto:smtp | 3 | `▅█▁` |
+| proto:imap | 1 | `█▁▁` |
 
 The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:windows | 29 | `█▂` |
-| os:macos | 3 | `█▁` |
-| os:linux | 1 | `█▁` |
+| os:windows | 51 | `█▇▁` |
+| os:macos | 3 | `█▁▁` |
+| os:linux | 3 | `▅█▁` |
 
 The macOS releases named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| macos:monterey | 1 | `█▁` |
+| macos:monterey | 1 | `█▁▁` |
 
 
 </details>
