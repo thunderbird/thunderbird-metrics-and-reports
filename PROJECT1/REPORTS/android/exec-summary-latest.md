@@ -5,7 +5,7 @@ title: "2026-11 exec summary: Thunderbird Android support spikes"
 
 # November 2026: Thunderbird Android support spikes
 
-Executive summary for 2026-11. It covers 44 Thunderbird Android support questions. The tool wrote this page on 2026-12-02 07:17 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-11. It covers 44 Thunderbird Android support questions. The tool wrote this page on 2026-12-03 07:18 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -47,6 +47,14 @@ Three more numbers for context:
 - Release-adoption version spikes: 0. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All November 2026 detail](#all-november-2026-detail) below.
+
+## Seen by one side only {#seen-by-one-side-only}
+
+The [LLM Insights page for November 2026](../../../LLM_INSIGHTS/REPORTS/android/monthly-summary-2026-11-vs-2026-10.html) groups the same questions into named problems with Claude. It ran on the spike files of its own day, so a spike that fired later is missing there.
+
+Issues on the LLM page that no spike points to. No spiking tag covers a quarter of their questions, so this page cannot show them:
+
+- [HTML message body not rendered or blank on Android](../../../LLM_INSIGHTS/REPORTS/android/monthly-summary-2026-11-vs-2026-10.html#issue-1), 3 questions
 
 ## Two limits of these dates
 

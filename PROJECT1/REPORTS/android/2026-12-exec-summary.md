@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Android support spikes"
 
 # December 2026: Thunderbird Android support spikes
 
-Executive summary for 2026-12. It covers 1 Thunderbird Android support questions. The tool wrote this page on 2026-12-02 07:17 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 3 Thunderbird Android support questions. The tool wrote this page on 2026-12-03 07:18 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -38,14 +38,14 @@ December 2026 is still in progress. The counts will grow.
 | version×cause (a release caused the problem) | 0 | 0 | 0 |
 | cause-level (mail host, protocol, antivirus, feature) | 0 | 0 | 0 |
 
-December 2026 holds 1 questions, about 1 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
+December 2026 holds 3 questions, about 2 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
 
 Almost no December 2026 question carries a Thunderbird version. The version×cause detector therefore cannot fire. Read its zero as missing data, not as a clean result.
 
 Three more numbers for context:
 
-- Volume: 1 questions. 0 of them (0%) carry a cause tag. The count per day was `█`, one block per day from December 1 to December 1.
-- Answers: 0 of the 1 questions (0%) got an answer from somebody other than the person who asked.
+- Volume: 3 questions. 0 of them (0%) carry a cause tag. The count per day was `▅█`, one block per day from December 1 to December 2.
+- Answers: 0 of the 3 questions (0%) got an answer from somebody other than the person who asked.
 - Release-adoption version spikes: 0. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
@@ -97,7 +97,7 @@ The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:android | 1 | `█` |
+| os:android | 3 | `▅█` |
 
 
 </details>
