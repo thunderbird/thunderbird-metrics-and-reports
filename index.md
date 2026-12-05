@@ -92,3 +92,7 @@ resolved-rate, and clickable example questions:
 - [LLM Insights archive](LLM_INSIGHTS/REPORTS/archive.html) — every monthly report for both products, newest first
 
 _(Prototype — feedback welcome.)_
+
+## Code audits
+
+- [Codex adversarial audit of scripts and workflows, 2026-12-04](audits/2026-12-04-codex-adversarial-audit.html) — a read-only review by OpenAI Codex that questions the design and the failure modes. Finding 1, raw HTML in report pages, is fixed. The other 13 findings are open.
