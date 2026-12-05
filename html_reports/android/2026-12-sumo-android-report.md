@@ -5,18 +5,18 @@ title: Thunderbird Android Report - 2026-12
 
 # Thunderbird Android Report - 2026-12
 
-*Last updated: 2026-12-05T03:10:55.217153*
+*Last updated: 2026-12-05T04:10:56.069780*
 
 ## Summary
 
 | Date | Num Questions | Num Solved | Solved Percentage | Num Ignored | Ignored Percentage | Synthetic Solved By Random Contributors | Synthetic Solved By Random Contributors Percentage | Synthetic Solved By Trusted Contributors | Synthetic Solved By Trusted Contributors Percentage | Synthetic Solved Rate |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12 | 7 | 0 | 0 | 4 | 57 | 0 | 0 | 3 | 43 | 43 |
+| 2026-12 | 7 | 0 | 0 | 1 | 14 | 0 | 0 | 6 | 86 | 86 |
 
 ## Details
 
 | Date | Question Ids Question Creator Answered Last | Question Ids Trusted Contributor Answered Last | Question Ids Random Contributor Answered Last |
 | --- | --- | --- | --- |
-| 2026-12 |  | [1621338](https://support.mozilla.org/questions/1621338 "Non partono le mail"); [1621360](https://support.mozilla.org/questions/1621360 "Non riesco ad inviare le msil"); [1621595](https://support.mozilla.org/questions/1621595 "I need to open my Thunderbird account and I cannot open the portal") |  |
+| 2026-12 |  | [1621145](https://support.mozilla.org/questions/1621145 "Conversation style messages on android"); [1621338](https://support.mozilla.org/questions/1621338 "Non partono le mail"); [1621360](https://support.mozilla.org/questions/1621360 "Non riesco ad inviare le msil"); [1621595](https://support.mozilla.org/questions/1621595 "I need to open my Thunderbird account and I cannot open the portal"); [1621753](https://support.mozilla.org/questions/1621753 "Can I use desktop on my android phone"); [1621772](https://support.mozilla.org/questions/1621772 "Unable to send from Thunderbird on Android using roadrunner email") |  |
 
 [Back to Dashboard](/)
