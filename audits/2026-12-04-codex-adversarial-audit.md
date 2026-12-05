@@ -16,10 +16,10 @@ paid API calls. The code links point to the commit that it reviewed,
 
 | Finding | Status |
 |:--|:--|
-| 1. Report text can expose the assignment token | Fixed in [e0fe040fcd](https://github.com/thunderbird/thunderbird-metrics-and-reports/commit/e0fe040fcd). The generators escape `<` and `>` in SUMO and LLM text, and `scripts/check_raw_html.py` stops the deploy if a page carries other HTML. The token still lives in `localStorage` on the shared `thunderbird.github.io` origin. |
-| 2. Concurrent pushes drop updates | Open |
-| 3. Downstream jobs run on stale data | Open |
-| 4. Missing answer files create false triage candidates | Open |
+| 1. Report text can expose the assignment token | Fixed in [e0fe040fcd](https://github.com/thunderbird/thunderbird-metrics-and-reports/commit/e0fe040fcd). The generators escape `<` and `>` in SUMO and LLM text, and `scripts/check_raw_html.py` stops the deploy if a page carries other HTML. The token still lives in `localStorage` on the shared `thunderbird.github.io` origin, see [#105](https://github.com/thunderbird/thunderbird-metrics-and-reports/issues/105). |
+| 2. Concurrent pushes drop updates | Open, [#106](https://github.com/thunderbird/thunderbird-metrics-and-reports/issues/106) |
+| 3. Downstream jobs run on stale data | Open, [#107](https://github.com/thunderbird/thunderbird-metrics-and-reports/issues/107) |
+| 4. Missing answer files create false triage candidates | Open, [#108](https://github.com/thunderbird/thunderbird-metrics-and-reports/issues/108) |
 | 5 to 14 | Open, not triaged |
 
 ## The Codex report
