@@ -5,7 +5,7 @@ title: "2026-11 exec summary: Thunderbird Desktop support spikes"
 
 # November 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-11. It covers 801 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-05 00:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-11. It covers 802 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-05 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -40,8 +40,8 @@ In short: Calendar and OAuth. Both are in [What stands out](#what-stands-out), w
 
 Three more numbers for context:
 
-- Volume: 801 questions. 387 of them (48%) carry a cause tag. The count per day was `▆▇▇▆▆▆▅▅▇▇█▇▇▅▆█▇▆▇▅▄▄▇█▅█▅▃▃▆`, one block per day from November 1 to November 30.
-- Answers: 639 of the 801 questions (80%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.0 hours.
+- Volume: 802 questions. 387 of them (48%) carry a cause tag. The count per day was `▆▇▇▆▆▆▅▅▇▇█▇▇▅▆█▇▆▇▅▄▄▇█▅█▅▃▃▆`, one block per day from November 1 to November 30.
+- Answers: 639 of the 802 questions (80%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.0 hours.
 - Release-adoption version spikes: 35. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All November 2026 detail](#all-november-2026-detail) below.
@@ -82,7 +82,7 @@ Read the date of a spike as the day users came to the support site, not as the d
 A closed month can also change its verdict later. The tool measures each rise against the rate of that cause across all history. Questions that arrive later therefore move the expected count for a past month. Rows can cross the threshold in both directions, and the answered percentage rises as late answers land. This page regenerates every day, and each day's version is committed, so `git log -p` on this file shows how the verdict moved.
 
 <details markdown="1">
-<summary>Near misses (within about 25% of the threshold), 6 rows</summary>
+<summary>Near misses (within about 25% of the threshold), 7 rows</summary>
 
 The tool runs the same detectors a second time at 0.75 times the thresholds. The rows below came out of that second run and did not clear the real thresholds. They are not incidents. They are context, so that a quiet month is not read as a clean month.
 
@@ -93,6 +93,7 @@ Version and cause together:
 | weekly | 2.6× | 2026-11-09 | v160 × proto:smtp | 6 | 100% answered, 1.7h | [1617328](https://support.mozilla.org/questions/1617328 "Hotmail account: OAuth2 sign-in succeeds but IMAP/POP always fails with ＂Authent") [1617851](https://support.mozilla.org/questions/1617851 "I cannot get my username@msn.com to work on Thunderbirds") [1617891](https://support.mozilla.org/questions/1617891 "Impossibile configurare email Aruba su Thunderbird - errore IMAP") [1617945](https://support.mozilla.org/questions/1617945 "OTENET (Greece) POP3 account receives mail fine, but outgoing smtp.otenet.gr fai") [1618004](https://support.mozilla.org/questions/1618004 "Cant add time warner/ spectrum mail.twc.com account to thunderbird.") [1618112](https://support.mozilla.org/questions/1618112 "Can't send emails since about Nov 1") |
 | weekly | 2.6× | 2026-10-26 | v153 × feat:attachments | 4 | 75% answered, 2.4h | [1614267](https://support.mozilla.org/questions/1614267 "Problema invio allegati") [1614411](https://support.mozilla.org/questions/1614411 "Why are Symbolic links in thunderbird attachments replaced with target?") [1614932](https://support.mozilla.org/questions/1614932 "Ifound an email using search but the contents are empty How can I see contents/a") [1614975](https://support.mozilla.org/questions/1614975 "Adding attachments") |
 | monthly | 2.5× | 2026-11 | v153 × m:spectrum | 10 | 100% answered, 0.7h | [1616162](https://support.mozilla.org/questions/1616162 "How do I change email servers?") [1616527](https://support.mozilla.org/questions/1616527 "Issues with spectrum email") [1616852](https://support.mozilla.org/questions/1616852 "Can't send emails due to an error for the outgoing server") [1617262](https://support.mozilla.org/questions/1617262 "Why is it so difficult to send emails the past couple of months?") [1617296](https://support.mozilla.org/questions/1617296 "Getting this message below when sending emails, but other times it works fine.") [1618113](https://support.mozilla.org/questions/1618113 "Using Gmail as Pop account login / folder issues") +4 |
+| weekly | 2.4× | 2026-11-30 | v153 × proto:pop | 5 | 80% answered, 1.8h | [1620932](https://support.mozilla.org/questions/1620932 "Tags on emails not remaining attached") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621352](https://support.mozilla.org/questions/1621352 "what do I do about an error message that says: Sending of username did not succe") [1621766](https://support.mozilla.org/questions/1621766 "Mails cannot be retrieved (POP) from Yahoo although authentification works fine.") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") |
 | weekly | 2.3× | 2026-11-02 | v159 × feat:junk | 5 | 60% answered, 2.5h | [1615531](https://support.mozilla.org/questions/1615531 "Thunderbird does not download SPAM until I open the spam folder") [1615533](https://support.mozilla.org/questions/1615533 "Thunderbird has changed!  I now have 2 spam folders and my normal senders are go") [1615795](https://support.mozilla.org/questions/1615795 "Spam Folder") [1615828](https://support.mozilla.org/questions/1615828 "Spam folder shows there are messages but when I open it nothing is there.") [1616310](https://support.mozilla.org/questions/1616310 "De map Prullenbak (eerst Trash) wordt na een bepaalde tijd ongewenst automatisch") |
 
 Cause alone:
@@ -120,7 +121,7 @@ Cause alone:
 | daily | 6.5× | 2026-11-21 | v160 × proto:imap | 4 | 75% answered, 23.1h | spreading | [1619242](https://support.mozilla.org/questions/1619242 "Incoming emails are duplicated") [1619318](https://support.mozilla.org/questions/1619318 "problem with deleted items") [1619329](https://support.mozilla.org/questions/1619329 "Cannot setup Cogeco email in Thunderbird....error ＂cannot find server＂ all setti") [1619368](https://support.mozilla.org/questions/1619368 "Deletes and moves of e-mail messages from IMAP-inbox not synced to server") |
 | daily | 6.0× | 2026-11-10 | v153 × m:gmail | 5 | 40% answered (below 60%), 2.0h | spreading | [1617146](https://support.mozilla.org/questions/1617146 "I have one email that will not allow other emails to forward to it (inbox doesn'") [1617152](https://support.mozilla.org/questions/1617152 "Thunderbird cannot send emails from multiple accounts – SMTP timeouts and OAuth2") [1617168](https://support.mozilla.org/questions/1617168 "email scomparse") [1617219](https://support.mozilla.org/questions/1617219 "missing emails") [1617255](https://support.mozilla.org/questions/1617255 "su un PC non scarico più la posta di una casella Aruba e di una casella Gmail") |
 | weekly | 5.3× | 2026-10-26 | v159 × feat:calendar | 10 | 70% answered, 17.5h | spreading | [1614718](https://support.mozilla.org/questions/1614718 "How do I turn off the sound for event notifications in the calendar?") [1614764](https://support.mozilla.org/questions/1614764 "My calendar stopped working (will not load my calendars), cannot change day , mo") [1614798](https://support.mozilla.org/questions/1614798 "Das Update killt den Kalender") [1614819](https://support.mozilla.org/questions/1614819 "il calendario non funziona") [1614962](https://support.mozilla.org/questions/1614962 "159.0 - Calendar is blanked post-update, & my Advanced Settings screens don't ma") [1615035](https://support.mozilla.org/questions/1615035 "How do I connect to a Microsoft 365 calendar with the new 159 version of Thunder") +4 |
-| daily | 4.1× | 2026-11-15 | v153 × proto:imap | 4 | 100% answered, 1.2h | spreading | [1618159](https://support.mozilla.org/questions/1618159 "Error on login to server") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618320](https://support.mozilla.org/questions/1618320 "Reordering accounts in left pane; non-GUI method feasible?") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
+| daily | 4.2× | 2026-11-15 | v153 × proto:imap | 4 | 100% answered, 1.2h | spreading | [1618159](https://support.mozilla.org/questions/1618159 "Error on login to server") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618320](https://support.mozilla.org/questions/1618320 "Reordering accounts in left pane; non-GUI method feasible?") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
 | weekly | 4.0× | 2026-11-09 | v153 × m:spectrum | 5 | 100% answered, 0.2h | recurring | [1616852](https://support.mozilla.org/questions/1616852 "Can't send emails due to an error for the outgoing server") [1617262](https://support.mozilla.org/questions/1617262 "Why is it so difficult to send emails the past couple of months?") [1617296](https://support.mozilla.org/questions/1617296 "Getting this message below when sending emails, but other times it works fine.") [1618113](https://support.mozilla.org/questions/1618113 "Using Gmail as Pop account login / folder issues") [1618157](https://support.mozilla.org/questions/1618157 "I can receive Thunderbird message but I cannot send.") |
 | weekly | 3.7× | 2026-11-16 | v160 × m:comcast | 4 | 100% answered, 3.0h | spreading | [1618507](https://support.mozilla.org/questions/1618507 "There's no message preview in 3 row cards view") [1619426](https://support.mozilla.org/questions/1619426 "Is it possible to  get Thunderbird  email bon my phone and pc atvthe same  eithb") [1619429](https://support.mozilla.org/questions/1619429 "Sync emails  with  pc and Samsung  phone (locked duplicate)") [1619430](https://support.mozilla.org/questions/1619430 "Thunderbird    oin  pc and  Samsung phone") |
 | weekly | 3.3× | 2026-11-09 | v153 × proto:smtp | 10 | 70% answered, 0.8h | spreading | [1616745](https://support.mozilla.org/questions/1616745 "Cannot send mail, SMTP server password lost") [1616852](https://support.mozilla.org/questions/1616852 "Can't send emails due to an error for the outgoing server") [1617152](https://support.mozilla.org/questions/1617152 "Thunderbird cannot send emails from multiple accounts – SMTP timeouts and OAuth2") [1617296](https://support.mozilla.org/questions/1617296 "Getting this message below when sending emails, but other times it works fine.") [1618090](https://support.mozilla.org/questions/1618090 "Receiving a can't connect to server error trying to send email also not receivin") [1618113](https://support.mozilla.org/questions/1618113 "Using Gmail as Pop account login / folder issues") +4 |
@@ -185,7 +186,7 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | weekly | 4.7× | 2026-11-16 | tb_version_major | 149 | 7 [1618601](https://support.mozilla.org/questions/1618601 "No emails received or sent") [1618652](https://support.mozilla.org/questions/1618652 "ho un account mail che usavo con outlook, ora voglio inserirlo in thunderbird ma") | 1.5 |
 | weekly | new | 2026-11-23 | tb_version_major | 161 | 40 [1619886](https://support.mozilla.org/questions/1619886 "Keep having to sign into gmail accounts since OAuth started last week. Passwords") [1619978](https://support.mozilla.org/questions/1619978 "Wir erhalten laufend : Wed, 25 Nov 2026 13:09:56 +0100 Mail Delivery System ＜mai") | 0.0 |
 | weekly | 70.0× | 2026-11-23 | tb_version_major | 160 | 35 [1619535](https://support.mozilla.org/questions/1619535 "Unread count discrepancy") [1619545](https://support.mozilla.org/questions/1619545 "all mails deleted") | 0.5 |
-| weekly | new | 2026-11-30 | tb_version_major | 161 | 46 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
+| weekly | new | 2026-11-30 | tb_version_major | 161 | 52 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
 
 </details>
 
@@ -196,7 +197,7 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v153 | 189 | `▂▃▃▄▄▄▄▄▅▆▇▅▄▅▇▅▅▆█▃▂▂▆▇▄▅▂▃▄▃` |
+| v153 | 190 | `▂▃▃▄▄▄▄▄▅▆▇▅▄▅▇▅▅▆█▃▂▂▆▇▄▅▂▃▄▃` |
 | v159 | 158 | `▆█▆▃▆▆▄▅▇▆▃▂▂▁▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v160 | 158 | `▁▁▁▁▁▁▁▁▁▂▃▃▆▃▃█▅▃▄▃▃▄▅▆▁▂▂▁▁▂` |
 | v161 | 53 | `▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▁▁▂▄█▇▅▃▇` |
@@ -251,7 +252,7 @@ The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:windows | 645 | `▅█▇▆▆▆▅▄▇▇▇▆▇▅▆█▆▆▆▅▃▃▇▇▅▇▅▃▃▅` |
+| os:windows | 646 | `▅█▇▆▆▆▅▄▇▇▇▆▇▅▆█▆▆▆▅▃▃▇▇▅▇▅▃▃▆` |
 | os:linux | 68 | `▄▂▄▅█▄▄█▇▁▇▅▅▂▄▂▇▅▇▁▂▁▄▅▂█▁▂▂▅` |
 | os:macos | 64 | `█▁▁▅▁▃▁▃██▆▅█▅███▆█▅▃▁█▅▃▆▁▃▆▃` |
 | os:android | 9 | `▁▁▁▁▁▁▁▁▁█▁▅▁▅▅▁▅▁▁▁▁▅▁▁▅▁▁▁▅▁` |
