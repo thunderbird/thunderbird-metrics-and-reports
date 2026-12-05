@@ -5,7 +5,7 @@ title: "2026-11 exec summary: Thunderbird Desktop support spikes"
 
 # November 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-11. It covers 801 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-04 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-11. It covers 801 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-05 00:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -183,9 +183,9 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | weekly | new | 2026-11-16 | tb_version_major | 160 | 76 [1618341](https://support.mozilla.org/questions/1618341 "Some emails I send are not appearing in my sent folder") [1618349](https://support.mozilla.org/questions/1618349 "I have major issues connecting my Spectrum twc email account up with Thunderbird") | 0.0 |
 | weekly | 8.0× | 2026-11-16 | tb_version_major | 159 | 8 [1618447](https://support.mozilla.org/questions/1618447 "I am migrating emails from professional work account to personal gmail account a") [1618730](https://support.mozilla.org/questions/1618730 "I don't have the automatically download my email button clicked but it downloead") | 1.0 |
 | weekly | 4.7× | 2026-11-16 | tb_version_major | 149 | 7 [1618601](https://support.mozilla.org/questions/1618601 "No emails received or sent") [1618652](https://support.mozilla.org/questions/1618652 "ho un account mail che usavo con outlook, ora voglio inserirlo in thunderbird ma") | 1.5 |
-| weekly | new | 2026-11-23 | tb_version_major | 161 | 40 [1619886](https://support.mozilla.org/questions/1619886 "Keep having to sign into gmail accounts since OAuth started last week. Passwords") [1619978](https://support.mozilla.org/questions/1619978 "Wir erhalten laufend : Wed, 25 Nov 2026 13:09:56 +0100 Mail Delivery System <mai") | 0.0 |
+| weekly | new | 2026-11-23 | tb_version_major | 161 | 40 [1619886](https://support.mozilla.org/questions/1619886 "Keep having to sign into gmail accounts since OAuth started last week. Passwords") [1619978](https://support.mozilla.org/questions/1619978 "Wir erhalten laufend : Wed, 25 Nov 2026 13:09:56 +0100 Mail Delivery System ＜mai") | 0.0 |
 | weekly | 70.0× | 2026-11-23 | tb_version_major | 160 | 35 [1619535](https://support.mozilla.org/questions/1619535 "Unread count discrepancy") [1619545](https://support.mozilla.org/questions/1619545 "all mails deleted") | 0.5 |
-| weekly | new | 2026-11-30 | tb_version_major | 161 | 40 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
+| weekly | new | 2026-11-30 | tb_version_major | 161 | 46 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
 
 </details>
 

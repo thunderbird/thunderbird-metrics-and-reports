@@ -201,8 +201,29 @@ def link_bugs(s):
         s or "")
 
 
+def no_html(s):
+    """Map < and > to their fullwidth forms. Kramdown copies inline HTML into
+    the page as-is, so a SUMO title or an LLM string that carries a tag would
+    run as script on the site, where the triage page keeps a GitHub token in
+    localStorage (Codex audit 2026-12-04, finding 1). Apply it to EVERY string
+    that comes from SUMO or from the model; scripts/check_raw_html.py gates the
+    deploy behind it."""
+    return (s or "").replace("<", "＜").replace(">", "＞")
+
+
+def no_html_deep(v):
+    """no_html() over every string in a JSON-like value (dict keys too)."""
+    if isinstance(v, str):
+        return no_html(v)
+    if isinstance(v, dict):
+        return {no_html_deep(k): no_html_deep(x) for k, x in v.items()}
+    if isinstance(v, list):
+        return [no_html_deep(x) for x in v]
+    return v
+
+
 def md_safe(s, limit=80):
-    return (s or "").replace("|", "¦").replace('"', "＂")[:limit]
+    return no_html(s).replace("|", "¦").replace('"', "＂")[:limit]
 
 
 def delta(old, new, pct=True):
@@ -220,6 +241,9 @@ def tb(series):
 
 def load_labels(m, product="desktop"):
     df = pd.read_csv(LABELS.format(m=m, product=product), dtype=str, keep_default_na=False)
+    # Every label column is model output: no raw HTML may reach the page.
+    for c in df.columns:
+        df[c] = df[c].map(no_html)
     df["severity"] = pd.to_numeric(df["severity"], errors="coerce").fillna(0).astype(int)
     df["n_answers"] = pd.to_numeric(df["n_answers"], errors="coerce").fillna(0).astype(int)
     df["solved_b"] = tb(df["is_solved"])
@@ -1020,8 +1044,9 @@ def main():
     print(f"   [hints] {len(hints)} themes carry a Project 1 cause tag; "
           f"{len(spiking)} cause(s) spiking in {args.current}: "
           f"{', '.join(sorted(spiking)) or 'none'}")
-    theme_to_label = cached(cluster_path, args.refresh,
-                            lambda: cluster_themes(client, all_df, usage, hints))
+    theme_to_label = no_html_deep(
+        cached(cluster_path, args.refresh,
+               lambda: cluster_themes(client, all_df, usage, hints)))
     theme_to_label, moved = split_by_cause(theme_to_label, hints, spiking)
     if moved:
         print(f"   [split] {len(moved)} theme(s) pulled into a cause-specific "
@@ -1063,9 +1088,10 @@ def main():
     headline_stats = {"questions_prev": len(prev), "questions_cur": len(cur),
                       "new_clusters": int(featured["is_new"].sum())}
 
-    narr = cached(narr_path, args.refresh or args.refresh_narrative,
-                  lambda: narrate(client, args.current, args.previous, featured,
-                                  cat_mom, headline_stats, usage))
+    narr = no_html_deep(
+        cached(narr_path, args.refresh or args.refresh_narrative,
+               lambda: narrate(client, args.current, args.previous, featured,
+                               cat_mom, headline_stats, usage)))
 
     cost = actual_cost(usage)
     print(f"\n💵 ACTUAL Stage-2 cost: ${cost:.4f}  "

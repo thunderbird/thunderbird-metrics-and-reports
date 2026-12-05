@@ -706,7 +706,9 @@ def main():
               "show them:")
             W("")
             for x in side["no_spike"]:
-                W(f"- [{x['label'][:90]}]({llm_rel}/{side['page']}#{x['anchor']}), "
+                # The label is LLM output from the sidecar: no raw HTML.
+                lab = x["label"][:90].replace("<", "＜").replace(">", "＞")
+                W(f"- [{lab}]({llm_rel}/{side['page']}#{x['anchor']}), "
                   f"{x['cur']} questions")
             W("")
 

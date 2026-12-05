@@ -195,7 +195,7 @@
 | [1569277](https://support.mozilla.org/questions/1569277 "How do I put a list of many email addresses into my address book under one list ") | How do I put a list of many email addresses into my address book under one list  |  |  |
 | [1569281](https://support.mozilla.org/questions/1569281 "12 messages in ＂draft＂ folder disappeared") | 12 messages in "draft" folder disappeared |  |  |
 | [1569283](https://support.mozilla.org/questions/1569283 "increase the attachment size to 100MB?") | increase the attachment size to 100MB? |  |  |
-| [1569299](https://support.mozilla.org/questions/1569299 "certificate for imap <edited>@peternedsmith.co.uk is not valid") | certificate for imap <edited>@peternedsmith.co.uk is not valid |  |  |
+| [1569299](https://support.mozilla.org/questions/1569299 "certificate for imap ＜edited＞@peternedsmith.co.uk is not valid") | certificate for imap ＜edited＞@peternedsmith.co.uk is not valid |  |  |
 | [1569305](https://support.mozilla.org/questions/1569305 "Certificate is not valid all of a sudden") | Certificate is not valid all of a sudden |  |  |
 | [1569315](https://support.mozilla.org/questions/1569315 "Links in emails are not followed") | Links in emails are not followed |  |  |
 | [1569330](https://support.mozilla.org/questions/1569330 "Er is een fout opgetreden bij het verzenden van e-mail. De mailserver antwoordde") | Er is een fout opgetreden bij het verzenden van e-mail. De mailserver antwoordde |  |  |

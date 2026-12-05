@@ -101,8 +101,13 @@ def md_safe(s):
     pipes of following rows until it pairs with a later backtick (every row has
     two, from the sparkline). Kramdown then sees inconsistent columns and emits
     the whole table as paragraphs — silently, with no warning. This corrupted the
-    weekly page's two spike tables on 2026-08-03."""
-    return (s or "").replace("|", "¦").replace('"', "＂").replace("`", "｀")[:80]
+    weekly page's two spike tables on 2026-08-03.
+
+    < and > -> fullwidth forms: kramdown copies inline HTML into the page as-is,
+    so a title carrying a tag would run as script on the site (Codex audit
+    2026-12-04, finding 1). scripts/check_raw_html.py gates the deploy."""
+    return ((s or "").replace("|", "¦").replace('"', "＂").replace("`", "｀")
+            .replace("<", "＜").replace(">", "＞")[:80])
 
 
 def parse_period(label):

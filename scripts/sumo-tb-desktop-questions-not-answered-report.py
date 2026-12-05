@@ -81,11 +81,19 @@ def strip_html(text):
     return html.unescape(text)
 
 
+def no_html(text):
+    """Map < and > to their fullwidth forms. The markdown report is published
+    by Jekyll, and kramdown copies inline HTML into the page as-is, so a SUMO
+    title carrying a tag would run as script on the same origin as the
+    Claim/Release token (Codex audit 2026-12-04, finding 1)."""
+    return str(text).replace('<', '＜').replace('>', '＞')
+
+
 def escape_for_tooltip(text):
-    text = strip_html(text)
+    text = strip_html(text)  # unescapes entities, so &lt; comes back as <
     text = text.replace('"', '＂')
     text = text.replace('|', '¦')
-    return text
+    return no_html(text)
 
 
 def parse_metadata(meta):
@@ -178,17 +186,18 @@ def write_markdown(df, path, report_time, window_start, window_end, assignments)
         elapsed, _ = format_elapsed(q['created_utc'], report_time)
         creator = str(q['creator']) if pd.notna(q.get('creator')) else ''
         creator_link = (f'<a href="https://support.mozilla.org/en-US/user/{quote(creator, safe="")}/">'
-                        f'{creator}</a>')
+                        f'{html.escape(creator)}</a>')
 
         version, os_str = version_os(q)
-        os_display = os_str[:20]
+        version = no_html(version)
+        os_display = no_html(os_str[:20])
 
         qid = q['id']
         title = str(q['title']) if pd.notna(q.get('title')) else ''
         content = strip_html(q.get('content'))
 
         tooltip = escape_for_tooltip(content[:255])
-        link_text_raw = f'{qid}: {title[:80]}'.replace('|', '¦')
+        link_text_raw = no_html(f'{qid}: {title[:80]}'.replace('|', '¦'))
         link_text = insert_linebreaks(link_text_raw, 65)
         url = f'https://support.mozilla.org/questions/{qid}'
         q_cell = f'<a href="{url}" title="{tooltip}">{link_text}</a>'

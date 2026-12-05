@@ -58,6 +58,14 @@ jobs:
     - name: Pull latest commits before building
       run: git fetch origin && git reset --hard origin/main
 
+    # Security gate (Codex audit 2026-12-04, finding 1). Kramdown copies inline
+    # HTML into the page as-is, and the triage page keeps a write-capable GitHub
+    # token in localStorage, which every page of this origin can read. If any
+    # generated page carries a tag the generators do not emit themselves, do
+    # not deploy: the site stays on its last good build and the run goes red.
+    - name: Block raw HTML from SUMO or LLM text
+      run: uv run scripts/check_raw_html.py
+
     - name: Setup Pages
       uses: actions/configure-pages@v6
 

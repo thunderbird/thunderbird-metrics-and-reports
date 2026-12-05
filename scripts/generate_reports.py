@@ -35,6 +35,9 @@ def create_question_link(question_id, questions_map):
     tooltip = title[:80] if len(title) > 80 else title
     # Escape quotes in tooltip for markdown link syntax
     tooltip = tooltip.replace('"', '＂') #let's try U+ff02 to prevent escaping issues
+    # No raw HTML from SUMO titles may reach the page (Codex audit 2026-12-04,
+    # finding 1); scripts/check_raw_html.py gates the deploy.
+    tooltip = tooltip.replace('<', '＜').replace('>', '＞')
     return f'[{question_id}](https://support.mozilla.org/questions/{question_id} "{tooltip}")'
 
 
