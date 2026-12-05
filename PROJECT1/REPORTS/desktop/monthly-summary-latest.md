@@ -13,7 +13,7 @@ _For **engineering**: the support signals worth investigating this month vs last
 
 | | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 1030 | 801 | ▼ -229 (-22%) |
+| Support questions (load) | 1030 | 802 | ▼ -228 (-22%) |
 | Version × cause spikes flagged | 15 | 6 | ▼ -9 |
 | — of which **new** regressions | 2 | 0 | ▼ -2 |
 | Cause-level surges flagged | 3 | 1 | ▼ -2 |
@@ -32,7 +32,7 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 | ↗ spreading | 2026-11-15 | v153 × proto:smtp | 4 | 7.1× | 75% ans · 1.9h | [1618157](https://support.mozilla.org/questions/1618157 "I can receive Thunderbird message but I cannot send.") [1618242](https://support.mozilla.org/questions/1618242 "Email body is not showing in Thundirbird, but is visible in Apple Mail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
 | ↗ spreading | 2026-11-21 | v160 × proto:imap | 4 | 6.5× | 75% ans · 23.1h | [1619242](https://support.mozilla.org/questions/1619242 "Incoming emails are duplicated") [1619318](https://support.mozilla.org/questions/1619318 "problem with deleted items") [1619329](https://support.mozilla.org/questions/1619329 "Cannot setup Cogeco email in Thunderbird....error ＂cannot find server＂ all setti") [1619368](https://support.mozilla.org/questions/1619368 "Deletes and moves of e-mail messages from IMAP-inbox not synced to server") |
 | ↗ spreading | 2026-11-10 | v153 × m:gmail | 5 | 6.0× | ⚠️ 40% ans · 2.0h | [1617146](https://support.mozilla.org/questions/1617146 "I have one email that will not allow other emails to forward to it (inbox doesn'") [1617152](https://support.mozilla.org/questions/1617152 "Thunderbird cannot send emails from multiple accounts – SMTP timeouts and OAuth2") [1617168](https://support.mozilla.org/questions/1617168 "email scomparse") [1617219](https://support.mozilla.org/questions/1617219 "missing emails") [1617255](https://support.mozilla.org/questions/1617255 "su un PC non scarico più la posta di una casella Aruba e di una casella Gmail") |
-| ↗ spreading | 2026-11-15 | v153 × proto:imap | 4 | 4.1× | 100% ans · 1.2h | [1618159](https://support.mozilla.org/questions/1618159 "Error on login to server") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618320](https://support.mozilla.org/questions/1618320 "Reordering accounts in left pane; non-GUI method feasible?") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
+| ↗ spreading | 2026-11-15 | v153 × proto:imap | 4 | 4.2× | 100% ans · 1.2h | [1618159](https://support.mozilla.org/questions/1618159 "Error on login to server") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618320](https://support.mozilla.org/questions/1618320 "Reordering accounts in left pane; non-GUI method feasible?") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
 | ↗ spreading | 2026-11-05 | v159 × m:gmail | 4 | 3.1× | 75% ans · 8.4h | [1616042](https://support.mozilla.org/questions/1616042 "How do I unsync my old email account that no longer exists from Thunderbird?") [1616054](https://support.mozilla.org/questions/1616054 "About the Gmail Data Transfer to Thunderbird") [1616142](https://support.mozilla.org/questions/1616142 "Google Caldav: Microsoft meeting notices stored locally but not on Google calend") [1616165](https://support.mozilla.org/questions/1616165 "One email account will not open.") |
 
 ### Cause-level surges — provider / protocol / AV / feature (any version)
@@ -66,7 +66,7 @@ _None — every cause cluster in November 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 251 | 189 | ▼ -62 (-25%) |
+| v153 | 251 | 190 | ▼ -61 (-24%) |
 | v157 | 262 | 4 | ▼ -258 (-98%) |
 | v159 | 48 | 158 | ▲ +110 (+229%) |
 | v158 | 169 | 16 | ▼ -153 (-91%) |
@@ -77,7 +77,7 @@ _None — every cause cluster in November 2026 has appeared in a prior month._
 
 | Operating-system mix | October 2026 | November 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 848 | 645 | ▼ -203 (-24%) |
+| os:windows | 848 | 646 | ▼ -202 (-24%) |
 | os:linux | 83 | 68 | ▼ -15 (-18%) |
 | os:macos | 66 | 64 | ▼ -2 (-3%) |
 | os:android | 8 | 9 | ▲ +1 |
@@ -89,7 +89,7 @@ _None — every cause cluster in November 2026 has appeared in a prior month._
 |:--|--:|--:|:--|
 | send-and-receive-email | 246 | 194 | ▼ -52 (-21%) |
 | attachments | 183 | 12 | ▼ -171 (-93%) |
-| email-and-messaging | 88 | 80 | ▼ -8 (-9%) |
+| email-and-messaging | 88 | 81 | ▼ -7 (-8%) |
 | customization | 90 | 56 | ▼ -34 (-38%) |
 | account-management | 38 | 75 | ▲ +37 (+97%) |
 | connectivity | 39 | 58 | ▲ +19 (+49%) |
@@ -98,4 +98,4 @@ _None — every cause cluster in November 2026 has appeared in a prior month._
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · November 2026 vs October 2026._
 
-_Last updated: 2026-12-04 20:04 UTC_
+_Last updated: 2026-12-05 08:04 UTC_
