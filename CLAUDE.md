@@ -149,7 +149,7 @@ The unanswered-questions reports have an **Assignee** column. Assignments live i
   twice-daily regeneration never clobbers a manual claim.
 - The HTML report's **Claim/Release** buttons WRITE the CSV directly via the
   GitHub API using each user's own fine-grained PAT (stored in browser
-  localStorage) — no backend. Concurrency is handled with optimistic locking
+  sessionStorage, one tab only since #105) — no backend. Concurrency is handled with optimistic locking
   (GET→PUT with SHA, retry on 409). The HTML also has a live client-side
   **filter box** (matches creator/version/OS/title) and a **confirm() on
   Release**.
@@ -160,7 +160,8 @@ The unanswered-questions reports have an **Assignee** column. Assignments live i
   button can be disabled client-side for signed-in users who aren't on it
   (rather than letting their claim be silently auto-reverted). The column
   renders whatever is in the CSV regardless.
-- Because the token lives in localStorage, HTML escaping of SUMO-derived fields
+- Because the token lives in sessionStorage on the shared `thunderbird.github.io`
+  origin, HTML escaping of SUMO-derived fields
   in `write_html` is security-critical (an escaping bug = token theft).
 - **Token validation (`validateToken` in `ASSIGN_JS`):** authenticates via
   `GET /user` and, at set-time, runs `probeWrite()` — a bogus-SHA `PUT` (403 = no

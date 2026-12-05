@@ -154,7 +154,18 @@ ASSIGN_JS = """
   var allowed = (cfg.assignees || []).map(function (x) { return (x || '').toLowerCase(); });
   function isAllowed(u) { return allowed.length === 0 || allowed.indexOf((u || '').toLowerCase()) >= 0; }
 
-  function token() { return localStorage.getItem(TOKEN_KEY) || ''; }
+  // The token lives in sessionStorage: one tab only, gone when the tab closes
+  // (#105). localStorage would keep it for every page of the shared
+  // thunderbird.github.io origin, forever. A token that an older version of
+  // this page left in localStorage moves into this tab and is deleted there.
+  try {
+    var legacy = localStorage.getItem(TOKEN_KEY);
+    if (legacy) {
+      if (!sessionStorage.getItem(TOKEN_KEY)) sessionStorage.setItem(TOKEN_KEY, legacy);
+      localStorage.removeItem(TOKEN_KEY);
+    }
+  } catch (e) { /* storage blocked: nothing to migrate */ }
+  function token() { return sessionStorage.getItem(TOKEN_KEY) || ''; }
   function msg(t, isErr) { if (msgEl) { msgEl.textContent = t || ''; msgEl.style.color = isErr ? '#b00' : '#444'; } }
 
   function api(method, url, body, tok) {
@@ -348,7 +359,7 @@ ASSIGN_JS = """
     var span = btn.parentNode.querySelector('.assignee');
     if (span) {
       // Build via DOM (textContent/createElement), never innerHTML, so an
-      // assignee value can never inject markup and steal the localStorage token.
+      // assignee value can never inject markup and steal the sessionStorage token.
       span.textContent = '';
       if (assignee) {
         var a = document.createElement('a');
@@ -428,7 +439,7 @@ ASSIGN_JS = """
       me = res.login; updateAuthUI(); renderAll(); refreshStates();
       if (res.warn) msg(res.warn);
     }).catch(function (err) {
-      if (err.authFailed) localStorage.removeItem(TOKEN_KEY);
+      if (err.authFailed) sessionStorage.removeItem(TOKEN_KEY);
       me = null; updateAuthUI(); renderAll();
       msg(err.message, true);
     });
@@ -445,7 +456,7 @@ ASSIGN_JS = """
       t = t.trim();
       msg('Validating token...');
       validateToken(t, { checkWrite: true }).then(function (res) {
-        localStorage.setItem(TOKEN_KEY, t);
+        sessionStorage.setItem(TOKEN_KEY, t);
         me = res.login; updateAuthUI(); renderAll(); refreshStates();
         msg(res.warn || ('Signed in as @' + me));
       }).catch(function (err) {
@@ -453,7 +464,7 @@ ASSIGN_JS = """
       });
     });
     if (clearBtn) clearBtn.addEventListener('click', function () {
-      localStorage.removeItem(TOKEN_KEY); me = null; updateAuthUI(); renderAll();
+      sessionStorage.removeItem(TOKEN_KEY); me = null; updateAuthUI(); renderAll();
     });
     document.addEventListener('click', onClick);
     loadMe();

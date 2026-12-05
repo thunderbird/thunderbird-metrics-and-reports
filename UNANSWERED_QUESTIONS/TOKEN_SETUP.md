@@ -5,8 +5,7 @@ the assignments file in this repository on your behalf. To do that, your browser
 needs a GitHub **fine-grained personal access token (PAT)** with permission to
 write to *only this repository*.
 
-You do this **once per browser** e.g. once for Firefox release, once for Firefox Nightly, once for any other browser you use like Chrome. The token is stored in your browser's
-`localStorage` and is sent only to GitHub's API — it is never committed to the
+You create the token once. You paste it into the report **once per browser tab**: the page keeps the token in your browser's `sessionStorage`, which belongs to one tab and is deleted when you close the tab. A reload keeps it. Keep the token in your password manager, so that you can paste it again quickly. (Until 2026-12 the page kept the token in `localStorage`. The page moves such an old token into the tab and deletes it there, see [#105](https://github.com/thunderbird/thunderbird-metrics-and-reports/issues/105).) The token is sent only to GitHub's API — it is never committed to the
 repo or shared with anyone.
 
 ---
@@ -117,7 +116,7 @@ checks.)
 | Buttons stay disabled / say **Claim** but won't click | You're not signed in. Click **Set GitHub token** and add a token. |
 | **Error: … PUT 403** when clicking | The token lacks **Contents: Read and write** on this repo, or isn't scoped to this repo. Regenerate with the correct permission. |
 | **Error: … PUT 409** repeatedly | A rare write collision; just click again. (The page already retries up to 5 times automatically.) |
-| You switched browsers/machines and buttons don't work | The token lives per-browser in `localStorage`. Repeat **Part 2** on the new browser. |
+| You opened a new tab, browser or machine and buttons don't work | The token lives in one tab's `sessionStorage`. Click **Set GitHub token** and paste the token from your password manager again. |
 
 To remove your token from a browser, click **Sign out** on the report page.
 

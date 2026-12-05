@@ -24,12 +24,13 @@ question_id,assignee,assigned_at,assigned_by
 
 In the HTML report:
 
-1. Click **Set GitHub token** (one-time per browser).
+1. Click **Set GitHub token** (once per browser tab: the page forgets the
+   token when you close the tab, see #105).
    - Create a **fine-grained personal access token** scoped to **only this
      repository**, with **Contents: Read and write**, and a **short expiry**
      (e.g. 90 days): GitHub → Settings → Developer settings → Fine-grained tokens.
-   - Paste it when prompted. It is stored in your browser's `localStorage` and is
-     never committed or sent anywhere except the GitHub API.
+   - Paste it when prompted. It is stored in your browser's `sessionStorage` for
+     that tab only, and is never committed or sent anywhere except the GitHub API.
    - **See [TOKEN_SETUP.md](TOKEN_SETUP.md) for the full step-by-step guide**
      (creating the token at github.com through pasting it into the report).
 2. The report shows **Signed in as @you**.
