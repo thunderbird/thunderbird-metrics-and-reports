@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Desktop support spikes"
 
 # December 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-12. It covers 117 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-05 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 139 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-06 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -40,21 +40,19 @@ In short: Microsoft mail. [What stands out](#what-stands-out) has the detail.
 | version×cause (a release caused the problem) | 1 | 0 | 0 |
 | cause-level (mail host, protocol, antivirus, feature) | 0 | 0 | 0 |
 
-December 2026 holds 117 questions, about 29 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
+December 2026 holds 139 questions, about 23 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
 
 Three more numbers for context:
 
-- Volume: 117 questions. 51 of them (44%) carry a cause tag. The count per day was `▇▆█▆`, one block per day from December 1 to December 4.
-- Answers: 85 of the 117 questions (73%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.5 hours.
-- Release-adoption version spikes: 5. Users move to a new release, so the bare counts rise. These are not incidents.
+- Volume: 139 questions. 59 of them (42%) carry a cause tag. The count per day was `▇▆█▆▅▂`, one block per day from December 1 to December 6.
+- Answers: 105 of the 139 questions (76%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.6 hours.
+- Release-adoption version spikes: 6. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
 
 ## What stands out {#what-stands-out}
 
-1. Microsoft mail ([`m:microsoftemail`](explorer.html#grain=monthly&cause=m:microsoftemail&period=2026-12), 1 spike): 13 questions in December, under the monthly bar. It peaked on 2026-12-04 at 4.1 times expected, on Thunderbird 161.
-
-In 1 cluster, fewer than 60% of the questions got an answer: `v161 × m:microsoftemail` on 2026-12-04 (50% answered).
+1. Microsoft mail ([`m:microsoftemail`](explorer.html#grain=monthly&cause=m:microsoftemail&period=2026-12), 1 spike): 14 questions in December, under the monthly bar. It peaked on 2026-12-04 at 4.1 times expected, on Thunderbird 161.
 
 ## Two limits of these dates
 
@@ -63,7 +61,7 @@ Read the date of a spike as the day users came to the support site, not as the d
 A closed month can also change its verdict later. The tool measures each rise against the rate of that cause across all history. Questions that arrive later therefore move the expected count for a past month. Rows can cross the threshold in both directions, and the answered percentage rises as late answers land. This page regenerates every day, and each day's version is committed, so `git log -p` on this file shows how the verdict moved.
 
 <details markdown="1">
-<summary>Near misses (within about 25% of the threshold), 2 rows</summary>
+<summary>Near misses (within about 25% of the threshold), 3 rows</summary>
 
 The tool runs the same detectors a second time at 0.75 times the thresholds. The rows below came out of that second run and did not clear the real thresholds. They are not incidents. They are context, so that a quiet month is not read as a clean month.
 
@@ -71,8 +69,9 @@ Version and cause together:
 
 | Grain | Lift | When | Version × Cause | Questions | Served | Example questions |
 |:--|--:|:--|:--|--:|:--|:--|
-| monthly | 2.7× | 2026-12 | v153 × proto:pop | 5 | 80% answered, 1.8h | [1620932](https://support.mozilla.org/questions/1620932 "Tags on emails not remaining attached") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621352](https://support.mozilla.org/questions/1621352 "what do I do about an error message that says: Sending of username did not succe") [1621766](https://support.mozilla.org/questions/1621766 "Mails cannot be retrieved (POP) from Yahoo although authentification works fine.") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") |
-| weekly | 2.4× | 2026-11-30 | v153 × proto:pop | 5 | 80% answered, 1.8h | [1620932](https://support.mozilla.org/questions/1620932 "Tags on emails not remaining attached") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621352](https://support.mozilla.org/questions/1621352 "what do I do about an error message that says: Sending of username did not succe") [1621766](https://support.mozilla.org/questions/1621766 "Mails cannot be retrieved (POP) from Yahoo although authentification works fine.") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") |
+| monthly | 2.6× | 2026-12 | v153 × proto:pop | 6 | 100% answered, 5.2h | [1620932](https://support.mozilla.org/questions/1620932 "Tags on emails not remaining attached") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621352](https://support.mozilla.org/questions/1621352 "what do I do about an error message that says: Sending of username did not succe") [1621766](https://support.mozilla.org/questions/1621766 "Mails cannot be retrieved (POP) from Yahoo although authentification works fine.") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") [1621853](https://support.mozilla.org/questions/1621853 "Cannot login to Yahoo accounts") |
+| weekly | 2.4× | 2026-11-30 | v153 × proto:pop | 6 | 100% answered, 5.2h | [1620932](https://support.mozilla.org/questions/1620932 "Tags on emails not remaining attached") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621352](https://support.mozilla.org/questions/1621352 "what do I do about an error message that says: Sending of username did not succe") [1621766](https://support.mozilla.org/questions/1621766 "Mails cannot be retrieved (POP) from Yahoo although authentification works fine.") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") [1621853](https://support.mozilla.org/questions/1621853 "Cannot login to Yahoo accounts") |
+| monthly | 2.4× | 2026-12 | v153 × proto:smtp | 5 | 100% answered, 1.1h | [1620934](https://support.mozilla.org/questions/1620934 "Outgoing email is slow and doesn't always work.") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621423](https://support.mozilla.org/questions/1621423 "My ISP is Optus. My outgoing mail works okay. Change to ISP Starlink. My outgoin") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") [1621951](https://support.mozilla.org/questions/1621951 "Unable to send any messages") |
 
 
 </details>
@@ -86,7 +85,7 @@ Version and cause together:
 
 | Grain | Lift | When | Version × Cause | Questions | Served | Novelty | Example questions |
 |:--|--:|:--|:--|--:|:--|:--|:--|
-| daily | 4.1× | 2026-12-04 | v161 × m:microsoftemail | 4 | 50% answered (below 60%), 5.2h | spreading | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
+| daily | 4.1× | 2026-12-04 | v161 × m:microsoftemail | 4 | 75% answered, 7.7h | spreading | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
 
 </details>
 
@@ -98,7 +97,7 @@ None.
 </details>
 
 <details markdown="1">
-<summary>Release-adoption version and operating-system spikes (not incidents), 5 rows</summary>
+<summary>Release-adoption version and operating-system spikes (not incidents), 6 rows</summary>
 
 Version and operating system are filters, not causes. A rise in the bare count of one version is release adoption, not a regression. The rows are here for manual checking only.
 
@@ -107,8 +106,9 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | daily | new | 2026-12-01 | tb_version_major | 161 | 9 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
 | daily | new | 2026-12-03 | tb_version_major | 161 | 15 [1621500](https://support.mozilla.org/questions/1621500 "How to switch from VirginMedia to Outlook.com?") [1621530](https://support.mozilla.org/questions/1621530 "After launching an e-mail, and then I go somewhere else, that e- is gone and not") | 0.0 |
 | daily | new | 2026-12-04 | tb_version_major | 161 | 13 [1621635](https://support.mozilla.org/questions/1621635 "Cannot download new messages") [1621658](https://support.mozilla.org/questions/1621658 "Re: mobile Thunderbird, long time user's request") | 0.0 |
-| monthly | new | 2026-12 | tb_version_major | 161 | 41 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
-| weekly | new | 2026-11-30 | tb_version_major | 161 | 52 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
+| monthly | new | 2026-12 | tb_version_major | 161 | 49 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
+| weekly | new | 2026-11-30 | tb_version_major | 161 | 60 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
+| weekly | 8.0× | 2026-11-30 | tb_version_major | 160 | 8 [1620810](https://support.mozilla.org/questions/1620810 "Thunderbird and Windows Sleep") [1620817](https://support.mozilla.org/questions/1620817 "When will you enable an Auto Responder?") | 1.0 |
 
 </details>
 
@@ -119,57 +119,63 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v161 | 41 | `▅▃█▇` |
-| v153 | 33 | `█▅▆▃` |
-| v150 | 3 | `█▁▅▁` |
-| v128 | 3 | `▅█▁▁` |
-| v160 | 3 | `▁███` |
-| v140 | 2 | `▁█▁█` |
+| v161 | 49 | `▅▃█▇▄▁` |
+| v153 | 41 | `█▅▆▃▅▂` |
+| v160 | 6 | `▁▅▅▅█▅` |
+| v150 | 3 | `█▁▅▁▁▁` |
+| v128 | 3 | `▅█▁▁▁▁` |
+| v140 | 3 | `▁█▁██▁` |
 
 The mail hosts named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| m:microsoftemail | 13 | `▂▅▇█` |
-| m:gmail | 7 | `█▆▁▆` |
-| m:yahooemail | 4 | `▁▁██` |
-| m:spectrum | 3 | `█▁██` |
-| m:tonline | 2 | `█▁▁█` |
-| m:earthlink | 1 | `▁█▁▁` |
+| m:microsoftemail | 14 | `▂▅▇█▂▁` |
+| m:gmail | 8 | `█▆▁▆▃▁` |
+| m:yahooemail | 6 | `▁▁███▁` |
+| m:spectrum | 3 | `█▁██▁▁` |
+| m:tonline | 2 | `█▁▁█▁▁` |
+| m:earthlink | 1 | `▁█▁▁▁▁` |
 
 The Thunderbird features named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| feat:import_export | 7 | `▆█▃▃` |
-| feat:junk | 5 | `▅██▁` |
-| feat:attachments | 4 | `█▁▃▁` |
-| feat:addons | 2 | `█▁▁█` |
-| feat:search | 2 | `▁▁█▁` |
-| feat:spellcheck | 1 | `█▁▁▁` |
+| feat:import_export | 7 | `▆█▃▃▁▁` |
+| feat:junk | 5 | `▅██▁▁▁` |
+| feat:attachments | 4 | `█▁▃▁▁▁` |
+| feat:addons | 2 | `█▁▁█▁▁` |
+| feat:search | 2 | `▁▁█▁▁▁` |
+| feat:spellcheck | 1 | `█▁▁▁▁▁` |
 
 The protocols named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| proto:pop | 7 | `▃█▁█` |
-| proto:imap | 5 | `▃▁█▃` |
-| proto:smtp | 4 | `▅█▁▅` |
-| proto:oauth | 1 | `▁▁█▁` |
+| proto:imap | 8 | `▃▁█▃█▁` |
+| proto:pop | 8 | `▃█▁█▃▁` |
+| proto:smtp | 6 | `▅█▁▅█▁` |
+| proto:oauth | 3 | `▁▁▅▁█▁` |
+
+The antivirus products named most often were:
+
+| Value | Questions | Count per day |
+|:--|--:|:--|
+| av:avast | 1 | `▁▁▁▁█▁` |
 
 The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:windows | 95 | `▇▇█▅` |
-| os:linux | 13 | `▂▃█▆` |
-| os:macos | 7 | `█▁▃█` |
+| os:windows | 111 | `▇▇█▅▄▂` |
+| os:linux | 18 | `▂▃█▆▇▁` |
+| os:macos | 8 | `█▁▃█▃▁` |
 
 The macOS releases named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| macos:monterey | 1 | `█▁▁▁` |
+| macos:monterey | 1 | `█▁▁▁▁▁` |
 
 
 </details>
