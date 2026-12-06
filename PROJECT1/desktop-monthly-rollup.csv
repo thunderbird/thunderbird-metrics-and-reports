@@ -953,6 +953,7 @@ period,dim,value,count
 2026-05,mail_provider,m:kpn,2
 2026-06,mail_provider,m:kpn,1
 2026-11,mail_provider,m:kpn,1
+2026-12,mail_provider,m:kpn,1
 2025-01,mail_provider,m:laposte,2
 2026-02,mail_provider,m:laposte,1
 2025-01,mail_provider,m:libero,1
@@ -1572,7 +1573,7 @@ period,dim,value,count
 2026-09,os,os:windows,816
 2026-10,os,os:windows,848
 2026-11,os,os:windows,646
-2026-12,os,os:windows,111
+2026-12,os,os:windows,113
 2025-01,protocol,proto:caldav,9
 2025-02,protocol,proto:caldav,3
 2025-03,protocol,proto:caldav,3
@@ -1724,7 +1725,7 @@ period,dim,value,count
 2026-09,protocol,proto:smtp,53
 2026-10,protocol,proto:smtp,36
 2026-11,protocol,proto:smtp,51
-2026-12,protocol,proto:smtp,6
+2026-12,protocol,proto:smtp,7
 2026-02,tb_version_major,102,4
 2026-03,tb_version_major,102,1
 2026-04,tb_version_major,102,1
@@ -1869,7 +1870,7 @@ period,dim,value,count
 2026-09,tb_version_major,153,193
 2026-10,tb_version_major,153,251
 2026-11,tb_version_major,153,190
-2026-12,tb_version_major,153,41
+2026-12,tb_version_major,153,42
 2026-07,tb_version_major,154,2
 2026-08,tb_version_major,154,202
 2026-09,tb_version_major,154,42
@@ -1896,7 +1897,7 @@ period,dim,value,count
 2026-11,tb_version_major,160,158
 2026-12,tb_version_major,160,6
 2026-11,tb_version_major,161,53
-2026-12,tb_version_major,161,49
+2026-12,tb_version_major,161,50
 2026-11,tb_version_major,162,1
 2026-12,tb_version_major,162,1
 2026-11,tb_version_major,163,1
@@ -1925,4 +1926,4 @@ period,dim,value,count
 2026-09,total,all,977
 2026-10,total,all,1030
 2026-11,total,all,802
-2026-12,total,all,139
+2026-12,total,all,141

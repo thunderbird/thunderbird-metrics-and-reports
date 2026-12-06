@@ -5,10 +5,10 @@ title: QUARTERLY: Thunderbird Desktop — Support Spike Report
 
 # QUARTERLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2024-Q1 … 2026-Q4 · **quarterly** grain · trailing 12 quarters · 40302 questions · no AI (regex + traditional stats)_
+_Generated 2024-Q1 … 2026-Q4 · **quarterly** grain · trailing 12 quarters · 40304 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 40302 questions, 3358.5/quarter avg
-- **Answered (non-creator):** 30940/40302 (77%)
+- **Volume:** 40304 questions, 3358.7/quarter avg
+- **Answered (non-creator):** 30945/40304 (77%)
 - **First-answer time (median):** 3.4h (p25 0.9h / p75 12.2h)
 - **Total volume trend:** `▆▅██▇▆▇▆▅▄▅▄`
 
@@ -83,7 +83,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1222 | `▁▁▁▁▁▁▁▁▁▁█▆` |
+| v153 | 1223 | `▁▁▁▁▁▁▁▁▁▁█▆` |
 | v140 | 1140 | `▁▁▁▁▁▁▁▁▄█▅▂` |
 | v150 | 508 | `▁▁▁▁▁▁▁▁▁█▂▂` |
 | v152 | 383 | `▁▁▁▁▁▁▁▁▁▆█▁` |
@@ -117,7 +117,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | Value | Total | Trend |
 |:--|--:|:--|
 | proto:imap | 2933 | `▆▆██▇▅▆▅▅▄▅▄` |
-| proto:smtp | 1851 | `▆▆█▇▆▅▆▄▅▃▅▄` |
+| proto:smtp | 1852 | `▆▆█▇▆▅▆▄▅▃▅▄` |
 | proto:pop | 1834 | `▅▄█▇▆▅▆▅▄▄▅▄` |
 | proto:oauth | 761 | `▂▄█▅▃▃▃▃▄▃▄▃` |
 | proto:caldav | 141 | `▆▃▆█▇▆▆▄▆▄▄▆` |
@@ -138,7 +138,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 10696 | `▂▂▂▂▂▂▃▂▇▇█▆` |
+| os:windows | 10698 | `▂▂▂▂▂▂▃▂▇▇█▆` |
 | os:linux | 1835 | `▅▄▆▆▅▅▅▅█▇█▆` |
 | os:macos | 1273 | `▄▃▄▄▄▃▅▃█▇▇▆` |
 | os:other | 151 | `▁▁▁▁▁▁▁▁█▃▃▂` |
@@ -159,4 +159,4 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 _Notes: spikes detected at **monthly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-monthly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-monthly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-quarterly-rollup.csv`._
 
-_Last updated: 2026-12-06 04:32 UTC_
+_Last updated: 2026-12-06 16:36 UTC_

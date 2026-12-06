@@ -5,10 +5,10 @@ title: YEARLY: Thunderbird Desktop — Support Spike Report
 
 # YEARLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2023 … 2026 · **yearly** grain · all history · 52372 questions · no AI (regex + traditional stats)_
+_Generated 2023 … 2026 · **yearly** grain · all history · 52374 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 52372 questions, 13093.0/year avg
-- **Answered (non-creator):** 39752/52372 (76%)
+- **Volume:** 52374 questions, 13093.5/year avg
+- **Answered (non-creator):** 39757/52374 (76%)
 - **First-answer time (median):** 3.5h (p25 1.0h / p75 12.7h)
 - **Total volume trend:** `▆██▅`
 
@@ -88,7 +88,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1222 | `▁▁▁█` |
+| v153 | 1223 | `▁▁▁█` |
 | v140 | 1140 | `▁▁▁█` |
 | v150 | 508 | `▁▁▁█` |
 | v152 | 383 | `▁▁▁█` |
@@ -123,7 +123,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 |:--|--:|:--|
 | proto:imap | 3924 | `▇█▇▅` |
 | proto:pop | 2444 | `▇█▇▅` |
-| proto:smtp | 2438 | `▆█▇▅` |
+| proto:smtp | 2439 | `▆█▇▅` |
 | proto:oauth | 971 | `▅█▅▆` |
 | proto:caldav | 206 | `█▆▆▅` |
 | proto:carddav | 104 | `███▆` |
@@ -143,7 +143,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 12144 | `▂▂▃█` |
+| os:windows | 12146 | `▂▂▃█` |
 | os:linux | 2333 | `▅▆▅█` |
 | os:macos | 1580 | `▄▄▄█` |
 | os:other | 151 | `▁▁▁█` |
@@ -164,4 +164,4 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 _Notes: spikes detected at **monthly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-monthly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-monthly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-yearly-rollup.csv`._
 
-_Last updated: 2026-12-06 04:32 UTC_
+_Last updated: 2026-12-06 16:36 UTC_
