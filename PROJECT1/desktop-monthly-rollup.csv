@@ -270,7 +270,7 @@ period,dim,value,count
 2026-09,feature,feat:calendar,10
 2026-10,feature,feat:calendar,34
 2026-11,feature,feat:calendar,24
-2026-12,feature,feat:calendar,2
+2026-12,feature,feat:calendar,3
 2025-01,feature,feat:encryption,11
 2025-02,feature,feat:encryption,6
 2025-03,feature,feat:encryption,4
@@ -315,7 +315,7 @@ period,dim,value,count
 2026-09,feature,feat:filters,21
 2026-10,feature,feat:filters,8
 2026-11,feature,feat:filters,10
-2026-12,feature,feat:filters,2
+2026-12,feature,feat:filters,3
 2025-01,feature,feat:import_export,46
 2025-02,feature,feat:import_export,38
 2025-03,feature,feat:import_export,25
@@ -683,6 +683,7 @@ period,dim,value,count
 2026-07,mail_provider,m:bigpond,1
 2026-09,mail_provider,m:bigpond,3
 2026-11,mail_provider,m:bigpond,2
+2026-12,mail_provider,m:bigpond,1
 2025-01,mail_provider,m:bluewin,1
 2025-08,mail_provider,m:bluewin,1
 2025-10,mail_provider,m:bluewin,2
@@ -875,7 +876,7 @@ period,dim,value,count
 2026-09,mail_provider,m:gmail,66
 2026-10,mail_provider,m:gmail,96
 2026-11,mail_provider,m:gmail,85
-2026-12,mail_provider,m:gmail,12
+2026-12,mail_provider,m:gmail,14
 2025-01,mail_provider,m:gmx,5
 2025-02,mail_provider,m:gmx,3
 2025-03,mail_provider,m:gmx,3
@@ -1577,7 +1578,7 @@ period,dim,value,count
 2026-09,os,os:windows,816
 2026-10,os,os:windows,848
 2026-11,os,os:windows,646
-2026-12,os,os:windows,144
+2026-12,os,os:windows,154
 2025-01,protocol,proto:caldav,9
 2025-02,protocol,proto:caldav,3
 2025-03,protocol,proto:caldav,3
@@ -1657,7 +1658,7 @@ period,dim,value,count
 2026-09,protocol,proto:imap,79
 2026-10,protocol,proto:imap,82
 2026-11,protocol,proto:imap,82
-2026-12,protocol,proto:imap,13
+2026-12,protocol,proto:imap,14
 2025-01,protocol,proto:oauth,26
 2025-02,protocol,proto:oauth,12
 2025-03,protocol,proto:oauth,15
@@ -1705,7 +1706,7 @@ period,dim,value,count
 2026-09,protocol,proto:pop,62
 2026-10,protocol,proto:pop,55
 2026-11,protocol,proto:pop,41
-2026-12,protocol,proto:pop,11
+2026-12,protocol,proto:pop,12
 2025-01,protocol,proto:smtp,79
 2025-02,protocol,proto:smtp,55
 2025-03,protocol,proto:smtp,51
@@ -1874,7 +1875,7 @@ period,dim,value,count
 2026-09,tb_version_major,153,193
 2026-10,tb_version_major,153,251
 2026-11,tb_version_major,153,190
-2026-12,tb_version_major,153,53
+2026-12,tb_version_major,153,56
 2026-07,tb_version_major,154,2
 2026-08,tb_version_major,154,202
 2026-09,tb_version_major,154,42
@@ -1890,6 +1891,7 @@ period,dim,value,count
 2026-09,tb_version_major,157,3
 2026-10,tb_version_major,157,262
 2026-11,tb_version_major,157,4
+2026-12,tb_version_major,157,1
 2026-10,tb_version_major,158,169
 2026-11,tb_version_major,158,16
 2026-12,tb_version_major,158,2
@@ -1901,7 +1903,7 @@ period,dim,value,count
 2026-11,tb_version_major,160,158
 2026-12,tb_version_major,160,7
 2026-11,tb_version_major,161,53
-2026-12,tb_version_major,161,60
+2026-12,tb_version_major,161,64
 2026-11,tb_version_major,162,1
 2026-12,tb_version_major,162,1
 2026-11,tb_version_major,163,1
@@ -1930,4 +1932,4 @@ period,dim,value,count
 2026-09,total,all,977
 2026-10,total,all,1030
 2026-11,total,all,802
-2026-12,total,all,176
+2026-12,total,all,187
