@@ -5,10 +5,10 @@ title: YEARLY: Thunderbird Desktop — Support Spike Report
 
 # YEARLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2023 … 2026 · **yearly** grain · all history · 52393 questions · no AI (regex + traditional stats)_
+_Generated 2023 … 2026 · **yearly** grain · all history · 52409 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 52393 questions, 13098.2/year avg
-- **Answered (non-creator):** 39773/52393 (76%)
+- **Volume:** 52409 questions, 13102.2/year avg
+- **Answered (non-creator):** 39784/52409 (76%)
 - **First-answer time (median):** 3.5h (p25 1.0h / p75 12.7h)
 - **Total volume trend:** `▆██▅`
 
@@ -23,7 +23,7 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 
 | Signal | Lift | When | Version × Cause | Qs | Served | Example questions | Trend |
 |:--|---:|:--|:--|--:|:--|:--|:--|
-| 🆕 new | **30.1×** | 2026-10 | v115 × m:att | 5 | 100% ans · 113.3h | [1609983](https://support.mozilla.org/questions/1609983 "I cannot bring mail from AT&T  into my Thunderbird app on my home computer, what") [1610152](https://support.mozilla.org/questions/1610152 "Certificate revoked for inbound.att.net?  What do we do?") [1610310](https://support.mozilla.org/questions/1610310 "New Messages go only to Local Folder; Account Inbox is bypassed and has no F5 fu") [1610321](https://support.mozilla.org/questions/1610321 "I can't recieve emails but can send the certification is revoked for inbound.att") [1610518](https://support.mozilla.org/questions/1610518 "suddenly can't retrieve ATT Yahoo emails with Thunderbird after trying every sug") · [explore ↗](explorer.html#grain=monthly&version=115&cause=m:att&period=2026-10) | `▁▁▁█` |
+| 🆕 new | **30.2×** | 2026-10 | v115 × m:att | 5 | 100% ans · 113.3h | [1609983](https://support.mozilla.org/questions/1609983 "I cannot bring mail from AT&T  into my Thunderbird app on my home computer, what") [1610152](https://support.mozilla.org/questions/1610152 "Certificate revoked for inbound.att.net?  What do we do?") [1610310](https://support.mozilla.org/questions/1610310 "New Messages go only to Local Folder; Account Inbox is bypassed and has no F5 fu") [1610321](https://support.mozilla.org/questions/1610321 "I can't recieve emails but can send the certification is revoked for inbound.att") [1610518](https://support.mozilla.org/questions/1610518 "suddenly can't retrieve ATT Yahoo emails with Thunderbird after trying every sug") · [explore ↗](explorer.html#grain=monthly&version=115&cause=m:att&period=2026-10) | `▁▁▁█` |
 | 🆕 new | **14.4×** | 2026-08 | v154 × feat:printing | 29 | 79% ans · 4.3h | [1596686](https://support.mozilla.org/questions/1596686 "Cannot print Pdf files from within Thunderbird") [1599257](https://support.mozilla.org/questions/1599257 "Print emails") [1599261](https://support.mozilla.org/questions/1599261 "Perchè non si riesce a stampare diretta mente da Thunderbird un allegato ad un m") [1599285](https://support.mozilla.org/questions/1599285 "PDF attachments now blank when printed.  Worked great til today.") [1599333](https://support.mozilla.org/questions/1599333 "can not print attachments") [1599495](https://support.mozilla.org/questions/1599495 "Thunderbird can't print files") +23 · [explore ↗](explorer.html#grain=monthly&version=154&cause=feat:printing&period=2026-08) | `▁▁▁█` |
 | 🆕 new | **13.3×** | 2026-10 | v140 × m:att | 5 | 80% ans · 16.5h | [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") [1610259](https://support.mozilla.org/questions/1610259 "Why Thunderbird on Linux will no longer connect to att.net email with POP3.") [1610309](https://support.mozilla.org/questions/1610309 "AOL setup on MX Linux... fails authentication SOLVED by mailnews.oauth.usePrivat") [1613507](https://support.mozilla.org/questions/1613507 "USPS mail tracking e-mails hanging ATT/Yahoo (bug2080830)") · [explore ↗](explorer.html#grain=monthly&version=140&cause=m:att&period=2026-10) | `▁▁▁█` |
 | 🆕 new | **10.9×** | 2026-09 | v153 × m:alice_it | 9 | 100% ans · 3.1h | [1605600](https://support.mozilla.org/questions/1605600 "Risposta alle mail diversa da prima") [1606403](https://support.mozilla.org/questions/1606403 "non ricevo posta su pino.[RIMOSSO]@alice.it, sono con starlink, nè riesco a invi") [1606888](https://support.mozilla.org/questions/1606888 "non mi funziona la mail alice.it") [1606928](https://support.mozilla.org/questions/1606928 "non ricevo le mail di Alicemail") [1606938](https://support.mozilla.org/questions/1606938 "Alice mail") [1607000](https://support.mozilla.org/questions/1607000 "non scarico messaggi") +3 · [explore ↗](explorer.html#grain=monthly&version=153&cause=m:alice_it&period=2026-09) | `▁▁▁█` |
@@ -36,8 +36,9 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 | 🆕 new | **3.5×** | 2026-02 | v140 × feat:calendar | 10 | ⚠️ 50% ans · 5.4h | [1565213](https://support.mozilla.org/questions/1565213 "Thunderbird-created Google Calendar invites neither include an automatic Google ") [1565246](https://support.mozilla.org/questions/1565246 "Calendar event convert to message missing date and time") [1565919](https://support.mozilla.org/questions/1565919 "Problem linking existing Thunderbird calendar to Google Calendar") [1566048](https://support.mozilla.org/questions/1566048 "Filter Calendar events by Category then sort by start") [1566095](https://support.mozilla.org/questions/1566095 "Is there a way to force the calendar to keep an event reminder until I dismiss i") [1566561](https://support.mozilla.org/questions/1566561 "How do I select a specific calendar to unsubscribe?") +4 · [explore ↗](explorer.html#grain=monthly&version=140&cause=feat:calendar&period=2026-02) | `▁▁▁█` |
 | 🆕 new | **3.3×** | 2026-10 | v158 × feat:addressbook | 11 | 82% ans · 3.6h | [1611900](https://support.mozilla.org/questions/1611900 "Address Books in Desktop Thundermail in Windows 11") [1612046](https://support.mozilla.org/questions/1612046 "Synching icloud contacts and calender") [1612277](https://support.mozilla.org/questions/1612277 "Thunderbird: profielen overbrengen naar nieuwe desktop is gelukt, adresboeken zi") [1612365](https://support.mozilla.org/questions/1612365 "Update crashed program and it only loads Xfinity now...Will deleteing it and re-") [1612545](https://support.mozilla.org/questions/1612545 "Ich kann mein Adressbuch nicht mehr finden") [1612659](https://support.mozilla.org/questions/1612659 "Adresboek herstellen") +5 · [explore ↗](explorer.html#grain=monthly&version=158&cause=feat:addressbook&period=2026-10) | `▁▁▁█` |
 | 🆕 new | **3.0×** | 2026-06 | v151 × m:spectrum | 12 | 100% ans · 15.8h | [1585052](https://support.mozilla.org/questions/1585052 "get error message ＂Unable to log in at server. Probably wrong configuration, use") [1585941](https://support.mozilla.org/questions/1585941 "Unable to send email") [1586383](https://support.mozilla.org/questions/1586383 "Email Accounts are highlighted RED") [1586405](https://support.mozilla.org/questions/1586405 "The certificate for mobile.charter.net does not come from a trusted source.") [1586446](https://support.mozilla.org/questions/1586446 "Unable to receive and send emails.") [1586481](https://support.mozilla.org/questions/1586481 "Connetion error, can't recieve emails") +6 · [explore ↗](explorer.html#grain=monthly&version=151&cause=m:spectrum&period=2026-06) | `▁▁▁█` |
+| 🆕 new | **3.0×** | 2026-02 | v147 × feat:filters | 5 | 80% ans · 0.3h | [1565477](https://support.mozilla.org/questions/1565477 "Thunderbird 147.0.1 Message filters not working or writing log entries, Windows ") [1565531](https://support.mozilla.org/questions/1565531 "Kopieren meiner Filter-Einstellungen von ＂Lokale Ordner＂ zum IMAP-Konto") [1567397](https://support.mozilla.org/questions/1567397 "thunderbird message filters don't work automatically") [1567693](https://support.mozilla.org/questions/1567693 "Message Filters Broken") [1567720](https://support.mozilla.org/questions/1567720 "Why can't I permanently delete email using a filter?") · [explore ↗](explorer.html#grain=monthly&version=147&cause=feat:filters&period=2026-02) | `▁▁▁█` |
 | ↗ spreading | **4.0×** | 2026-10 | v159 × feat:calendar | 6 | 100% ans · 25.0h | [1614718](https://support.mozilla.org/questions/1614718 "How do I turn off the sound for event notifications in the calendar?") [1614764](https://support.mozilla.org/questions/1614764 "My calendar stopped working (will not load my calendars), cannot change day , mo") [1614798](https://support.mozilla.org/questions/1614798 "Das Update killt den Kalender") [1614819](https://support.mozilla.org/questions/1614819 "il calendario non funziona") [1614962](https://support.mozilla.org/questions/1614962 "159.0 - Calendar is blanked post-update, & my Advanced Settings screens don't ma") [1615035](https://support.mozilla.org/questions/1615035 "How do I connect to a Microsoft 365 calendar with the new 159 version of Thunder") · [explore ↗](explorer.html#grain=monthly&version=159&cause=feat:calendar&period=2026-10) | `▁▁▁█` |
-| ↗ spreading | **3.0×** | 2026-08 | v154 × m:spectrum | 13 | 92% ans · 4.2h | [1599683](https://support.mozilla.org/questions/1599683 "Suddenly not receiving email") [1599738](https://support.mozilla.org/questions/1599738 "Thunderbird is not receiving in coming mail from Charter") [1599818](https://support.mozilla.org/questions/1599818 "Thunderbird not connecting to charter server.  Cannot send or receive emails.") [1599874](https://support.mozilla.org/questions/1599874 "Ability to send emails using roadrunner (mail.twc.com) account") [1600052](https://support.mozilla.org/questions/1600052 "Trouble connecting to my email provider Time Warner Corporation to send emails u") [1600872](https://support.mozilla.org/questions/1600872 "I can send email but can not receive.") +7 · [explore ↗](explorer.html#grain=monthly&version=154&cause=m:spectrum&period=2026-08) | `▁▁▁█` |
+| ↗ spreading | **3.1×** | 2026-08 | v154 × m:spectrum | 13 | 92% ans · 4.2h | [1599683](https://support.mozilla.org/questions/1599683 "Suddenly not receiving email") [1599738](https://support.mozilla.org/questions/1599738 "Thunderbird is not receiving in coming mail from Charter") [1599818](https://support.mozilla.org/questions/1599818 "Thunderbird not connecting to charter server.  Cannot send or receive emails.") [1599874](https://support.mozilla.org/questions/1599874 "Ability to send emails using roadrunner (mail.twc.com) account") [1600052](https://support.mozilla.org/questions/1600052 "Trouble connecting to my email provider Time Warner Corporation to send emails u") [1600872](https://support.mozilla.org/questions/1600872 "I can send email but can not receive.") +7 · [explore ↗](explorer.html#grain=monthly&version=154&cause=m:spectrum&period=2026-08) | `▁▁▁█` |
 | ↻ recurring | **11.9×** | 2026-09 | v154 × feat:printing | 5 | 100% ans · 5.0h | [1601512](https://support.mozilla.org/questions/1601512 "Stampa fogli bianchi gli allegati delle mail") [1601528](https://support.mozilla.org/questions/1601528 "Printen van bijlage in thunderbird lukt me niet meer") [1601564](https://support.mozilla.org/questions/1601564 "Can no longer highlight text in a .pdf being previewed in Thunderbird and Printi") [1601583](https://support.mozilla.org/questions/1601583 "Kan bijlage niet meer printen in thunderbird") [1602826](https://support.mozilla.org/questions/1602826 "When printing from Thunderbird, a white sheet is produced.") · [explore ↗](explorer.html#grain=monthly&version=154&cause=feat:printing&period=2026-09) | `▁▁▁█` |
 
 ## 📮 Cause-level spikes — provider / protocol / AV / feature
@@ -74,7 +75,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | **3.2×** | 2026-08 | m:spectrum | 34 | 85% ans · 5.1h | 10.5 | [1596316](https://support.mozilla.org/questions/1596316 "Thunderbird 1 of 7  email account stopped working from the Provider Spectrum and") [1596807](https://support.mozilla.org/questions/1596807 "Receiving, deleting, and sending messages is extremely slow for 1 of 2 users on ") [1597319](https://support.mozilla.org/questions/1597319 "thunderbird not able to access mail.twc.com") [1597495](https://support.mozilla.org/questions/1597495 "NO longer have Spectrum as email provider but need to preserve emails .") [1597964](https://support.mozilla.org/questions/1597964 "Roadrunner / TWC IMAP settings") [1597972](https://support.mozilla.org/questions/1597972 "Thunderbird tells me that the spectrum servers won't accept my password") +28 · [explore ↗](explorer.html#grain=monthly&cause=m:spectrum&period=2026-08) | `▇▇▇█` |
 | **3.2×** | 2026-11 | m:thundermail | 8 | 75% ans · 8.9h | 2.5 | [1615316](https://support.mozilla.org/questions/1615316 "Folders disappear (bug2087454)") [1616030](https://support.mozilla.org/questions/1616030 "How to add an additional e-dress to my Thundermail account.") [1616772](https://support.mozilla.org/questions/1616772 "Thunderbird / Thundermail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618778](https://support.mozilla.org/questions/1618778 "I installed Thunderbird without Thundermail account. Now I'm locked out of my em") [1620206](https://support.mozilla.org/questions/1620206 "Cannot add new Thundermail account to established Thunderbird installation") +2 · [explore ↗](explorer.html#grain=monthly&cause=m:thundermail&period=2026-11) | `▁▂▂█` |
 | **3.2×** | 2025-07 | av:norton | 8 | 75% ans · 2.1h | 2.5 | [1521509](https://support.mozilla.org/questions/1521509 "problem with auto renewal with my domain registrar hostgator, adotname, and the ") [1521569](https://support.mozilla.org/questions/1521569 "not working (locked)") [1522509](https://support.mozilla.org/questions/1522509 "Unable to receive e-mails on Thunderbird, I am prompted to enter a password for ") [1523331](https://support.mozilla.org/questions/1523331 "Migrating Thunderbird 140 To A New Windows Computer. SOLVED Norton 360 was causi") [1523343](https://support.mozilla.org/questions/1523343 "Peer certification expiration") [1523519](https://support.mozilla.org/questions/1523519 "email conver to event not working.") +2 · [explore ↗](explorer.html#grain=monthly&cause=av:norton&period=2025-07) | `▄██▅` |
-| **3.2×** | 2024-07 | m:virginmedia | 8 | 75% ans · 4.9h | 2.5 | [1451235](https://support.mozilla.org/questions/1451235 "Cannot send messages") [1451251](https://support.mozilla.org/questions/1451251 "Email") [1451478](https://support.mozilla.org/questions/1451478 "Sending emails") [1451612](https://support.mozilla.org/questions/1451612 "thunderbirds does not recognise my new virgin media password, I have tried creat") [1451720](https://support.mozilla.org/questions/1451720 "Outgoing e-mails") [1452048](https://support.mozilla.org/questions/1452048 "Since Version 115.12.2 ¦ Released June 22, 2024 can receive but not send emails ") +2 · [explore ↗](explorer.html#grain=monthly&cause=m:virginmedia&period=2024-07) | `▆█▅▆` |
+| **3.2×** | 2024-07 | m:virginmedia | 8 | 75% ans · 4.9h | 2.5 | [1451235](https://support.mozilla.org/questions/1451235 "Cannot send messages") [1451251](https://support.mozilla.org/questions/1451251 "Email") [1451478](https://support.mozilla.org/questions/1451478 "Sending emails") [1451612](https://support.mozilla.org/questions/1451612 "thunderbirds does not recognise my new virgin media password, I have tried creat") [1451720](https://support.mozilla.org/questions/1451720 "Outgoing e-mails") [1452048](https://support.mozilla.org/questions/1452048 "Since Version 115.12.2 ¦ Released June 22, 2024 can receive but not send emails ") +2 · [explore ↗](explorer.html#grain=monthly&cause=m:virginmedia&period=2024-07) | `▆█▅▇` |
 | **3.1×** | 2025-01 | feat:encryption | 11 | ⚠️ 45% ans · 7.8h | 3.5 | [1483261](https://support.mozilla.org/questions/1483261 "importing PGP ke") [1484886](https://support.mozilla.org/questions/1484886 "SMIME encryption of subject line") [1485668](https://support.mozilla.org/questions/1485668 "Thunderbird empty message when forwarding if signed with S/MIME") [1485736](https://support.mozilla.org/questions/1485736 "128.6.0esr bug? attempt to edit draft with ＂store draft encrypted＂ enabled erase") [1485819](https://support.mozilla.org/questions/1485819 "Want clarificaton on Primary Password encryption") [1485930](https://support.mozilla.org/questions/1485930 "How to send encrypted emails - how to obtain the keys from signed emails") +5 · [explore ↗](explorer.html#grain=monthly&cause=feat:encryption&period=2025-01) | `█▇█▃` |
 | **3.1×** | 2024-08 | av:defender | 11 | 64% ans · 2.2h | 3.5 | [1456877](https://support.mozilla.org/questions/1456877 "Thunderibrd upgrade to 115 is sluggish.  SOLVED by creating an exception in Defe") [1457294](https://support.mozilla.org/questions/1457294 "Thunderbird 128 (Nebula) Hangs Constantly.  SOLVED caused by Microsoft Defender ") [1457557](https://support.mozilla.org/questions/1457557 "Message ＂Login to server with username failed＂ after software update") [1457806](https://support.mozilla.org/questions/1457806 "a trojan has been identified in an smtp folder how to spot and eliminate") [1457949](https://support.mozilla.org/questions/1457949 "Thunderbird slow downloading/opening email") [1458157](https://support.mozilla.org/questions/1458157 "Cannot delete IMAP Folder") +5 · [explore ↗](explorer.html#grain=monthly&cause=av:defender&period=2024-08) | `▅█▄▅` |
 | **3.1×** | 2024-05 | m:att | 14 | 71% ans · 2.5h | 4.5 | [1446408](https://support.mozilla.org/questions/1446408 "Cannot connect to att.net account on computer") [1446596](https://support.mozilla.org/questions/1446596 "Reinstall") [1446656](https://support.mozilla.org/questions/1446656 "Unable to sign into Thunderbird Email") [1447039](https://support.mozilla.org/questions/1447039 "Can't reestablish AT&T account in TB") [1447055](https://support.mozilla.org/questions/1447055 "not getting certain emails") [1447077](https://support.mozilla.org/questions/1447077 "Mozilla Thunderbird") +8 · [explore ↗](explorer.html#grain=monthly&cause=m:att&period=2024-05) | `▇██▆` |
@@ -88,8 +89,8 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1229 | `▁▁▁█` |
-| v140 | 1141 | `▁▁▁█` |
+| v153 | 1234 | `▁▁▁█` |
+| v140 | 1144 | `▁▁▁█` |
 | v150 | 510 | `▁▁▁█` |
 | v152 | 383 | `▁▁▁█` |
 | v149 | 348 | `▁▁▁█` |
@@ -99,9 +100,9 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| m:gmail | 4859 | `▆█▇▅` |
-| m:microsoftemail | 3968 | `▆█▆▅` |
-| m:yahooemail | 1557 | `▅▇▇█` |
+| m:gmail | 4863 | `▆█▇▅` |
+| m:microsoftemail | 3970 | `▆█▆▅` |
+| m:yahooemail | 1558 | `▅▇▇█` |
 | m:comcast | 644 | `▅█▇▅` |
 | m:spectrum | 611 | `▇▇▇█` |
 | m:att | 408 | `▇██▆` |
@@ -110,20 +111,20 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| feat:calendar | 1388 | `▇██▆` |
+| feat:calendar | 1390 | `▇██▆` |
 | feat:import_export | 1347 | `▇██▆` |
 | feat:addressbook | 1041 | `▇▇█▅` |
-| feat:junk | 997 | `▆▆█▆` |
-| feat:attachments | 965 | `▆█▇█` |
+| feat:junk | 998 | `▆▆█▆` |
+| feat:attachments | 966 | `▆█▇█` |
 | feat:filters | 856 | `▇█▇▅` |
 
 ### Top protocols
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| proto:imap | 3926 | `▇█▇▅` |
-| proto:pop | 2444 | `▇█▇▅` |
-| proto:smtp | 2439 | `▆█▇▅` |
+| proto:imap | 3929 | `▇█▇▅` |
+| proto:pop | 2447 | `▇█▇▅` |
+| proto:smtp | 2440 | `▆█▇▅` |
 | proto:oauth | 971 | `▅█▅▆` |
 | proto:caldav | 206 | `█▆▆▅` |
 | proto:carddav | 104 | `███▆` |
@@ -143,8 +144,8 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 12163 | `▂▂▃█` |
-| os:linux | 2333 | `▅▆▅█` |
+| os:windows | 12177 | `▂▂▃█` |
+| os:linux | 2335 | `▅▆▅█` |
 | os:macos | 1581 | `▄▄▄█` |
 | os:other | 152 | `▁▁▁█` |
 | os:android | 127 | `▁▂▂█` |
@@ -164,4 +165,4 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 _Notes: spikes detected at **monthly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-monthly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-monthly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-yearly-rollup.csv`._
 
-_Last updated: 2026-12-07 16:36 UTC_
+_Last updated: 2026-12-08 04:33 UTC_
