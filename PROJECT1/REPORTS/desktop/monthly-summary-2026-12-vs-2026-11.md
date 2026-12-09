@@ -9,14 +9,14 @@ title: Desktop Engineering Support Summary — December 2026
 
 _For **engineering**: the support signals worth investigating this month vs last — flagged incidents, moving cause clusters, and release adoption. (Community/support-ops KPIs — answered & solved rates, response time — are a separate upcoming report.) Non-AI: regex + traditional stats._
 
-> ⚠️ **December 2026 is in progress** — data through day 8 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
+> ⚠️ **December 2026 is in progress** — data through day 9 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
 
 ## Headline
 
 | | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 802 | 187 | ▼ -615 (-77%) |
-| Version × cause spikes flagged | 6 | 1 | ▼ -5 |
+| Support questions (load) | 802 | 202 | ▼ -600 (-75%) |
+| Version × cause spikes flagged | 6 | 2 | ▼ -4 |
 | — of which **new** regressions | 0 | 0 | ▬ 0 |
 | Cause-level surges flagged | 1 | 0 | ▼ -1 |
 
@@ -30,6 +30,7 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 
 | Signal | When | Version × Cause | Qs | Lift | Served | Example questions |
 |:--|:--|:--|--:|--:|:--|:--|
+| ↗ spreading | 2026-12-08 | v161 × proto:imap | 4 | 5.0× | 75% ans · 2.4h | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") |
 | ↗ spreading | 2026-12-04 | v161 × m:microsoftemail | 4 | 4.1× | 75% ans · 7.7h | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
 
 ## What moved
@@ -38,14 +39,14 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 
 | Cause clusters (provider / protocol / AV / feature) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| m:gmail | 85 | 14 | ▼ -71 (-84%) |
-| proto:imap | 82 | 14 | ▼ -68 (-83%) |
-| proto:smtp | 51 | 8 | ▼ -43 (-84%) |
-| m:microsoftemail | 53 | 17 | ▼ -36 (-68%) |
+| m:gmail | 85 | 15 | ▼ -70 (-82%) |
+| proto:imap | 82 | 16 | ▼ -66 (-80%) |
+| proto:smtp | 51 | 11 | ▼ -40 (-78%) |
+| m:microsoftemail | 53 | 19 | ▼ -34 (-64%) |
 | proto:pop | 41 | 12 | ▼ -29 (-71%) |
 | m:spectrum | 29 | 3 | ▼ -26 (-90%) |
 | feat:calendar | 24 | 3 | ▼ -21 (-88%) |
-| m:yahooemail | 28 | 8 | ▼ -20 (-71%) |
+| m:yahooemail | 28 | 9 | ▼ -19 (-68%) |
 
 ### 🆕 New cause clusters (first appearance ever)
 
@@ -55,18 +56,18 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 190 | 56 | ▼ -134 (-71%) |
+| v153 | 190 | 60 | ▼ -130 (-68%) |
 | v160 | 158 | 7 | ▼ -151 (-96%) |
 | v159 | 158 | 1 | ▼ -157 (-99%) |
-| v161 | 53 | 64 | ▲ +11 (+21%) |
-| v140 | 34 | 7 | ▼ -27 (-79%) |
-| v150 | 18 | 5 | ▼ -13 (-72%) |
+| v161 | 53 | 68 | ▲ +15 (+28%) |
+| v140 | 34 | 8 | ▼ -26 (-76%) |
+| v115 | 19 | 5 | ▼ -14 (-74%) |
 
 ### Operating-system mix
 
 | Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 646 | 154 | ▼ -492 (-76%) |
+| os:windows | 646 | 169 | ▼ -477 (-74%) |
 | os:linux | 68 | 20 | ▼ -48 (-71%) |
 | os:macos | 64 | 9 | ▼ -55 (-86%) |
 | os:android | 9 | 0 | ▼ -9 |
@@ -76,15 +77,15 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Topic mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 194 | 42 | ▼ -152 (-78%) |
+| send-and-receive-email | 194 | 44 | ▼ -150 (-77%) |
 | email-and-messaging | 81 | 18 | ▼ -63 (-78%) |
-| account-management | 75 | 15 | ▼ -60 (-80%) |
-| customization | 56 | 18 | ▼ -38 (-68%) |
+| account-management | 75 | 18 | ▼ -57 (-76%) |
+| customization | 56 | 20 | ▼ -36 (-64%) |
 | connectivity | 58 | 6 | ▼ -52 (-90%) |
-| passwords-and-sign-in | 37 | 9 | ▼ -28 (-76%) |
+| passwords-and-sign-in | 37 | 11 | ▼ -26 (-70%) |
 
 ---
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-08 20:04 UTC_
+_Last updated: 2026-12-09 08:06 UTC_
