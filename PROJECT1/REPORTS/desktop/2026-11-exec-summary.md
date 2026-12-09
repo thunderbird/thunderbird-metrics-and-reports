@@ -5,7 +5,7 @@ title: "2026-11 exec summary: Thunderbird Desktop support spikes"
 
 # November 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-11. It covers 802 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-08 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-11. It covers 802 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-09 05:34 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -48,7 +48,7 @@ Every spike row, with its example questions, is in [All November 2026 detail](#a
 
 ## What stands out {#what-stands-out}
 
-1. Calendar ([`feat:calendar`](explorer.html#grain=monthly&cause=feat:calendar&period=2026-11), 3 spikes): 24 questions in November, under the monthly bar. It peaked on 2026-11-01 at 9.2 times expected, on Thunderbird 159.
+1. Calendar ([`feat:calendar`](explorer.html#grain=monthly&cause=feat:calendar&period=2026-11), 3 spikes): 24 questions in November, under the monthly bar. It peaked on 2026-11-01 at 9.1 times expected, on Thunderbird 159.
 2. OAuth ([`proto:oauth`](explorer.html#grain=monthly&cause=proto:oauth&period=2026-11), 2 spikes): 18 questions in November, under the monthly bar. It peaked in the week of 2026-10-26 at 7.1 times expected, on Thunderbird 158.
 3. SMTP ([`proto:smtp`](explorer.html#grain=monthly&cause=proto:smtp&period=2026-11), 2 spikes): 51 questions in November, under the monthly bar. It peaked on 2026-11-15 at 7.1 times expected, on Thunderbird 153. On the LLM page: [issue 9](../../../LLM_INSIGHTS/REPORTS/desktop/monthly-summary-2026-11-vs-2026-10.html#p1-proto-smtp).
 4. IMAP ([`proto:imap`](explorer.html#grain=monthly&cause=proto:imap&period=2026-11), 2 spikes): 82 questions in November, under the monthly bar. It peaked on 2026-11-21 at 6.5 times expected, on Thunderbird 160.
@@ -115,7 +115,7 @@ Cause alone:
 
 | Grain | Lift | When | Version × Cause | Questions | Served | Novelty | Example questions |
 |:--|--:|:--|:--|--:|:--|:--|:--|
-| daily | 9.2× | 2026-11-01 | v159 × feat:calendar | 4 | 25% answered (below 60%), 0.5h | spreading | [1615309](https://support.mozilla.org/questions/1615309 "When I create an event in the Thunderbird calendar and enter text in the “Detail") [1615363](https://support.mozilla.org/questions/1615363 "TB 159 - Graph Calendar not automatically detected on account setup") [1615397](https://support.mozilla.org/questions/1615397 "Make Calendar Notification Window AlwaysOnTop") [1615399](https://support.mozilla.org/questions/1615399 "＂Thunderbird＂ access to Calendar functions are NOT FUNCTIONING at all. Thanks fo") |
+| daily | 9.1× | 2026-11-01 | v159 × feat:calendar | 4 | 25% answered (below 60%), 0.5h | spreading | [1615309](https://support.mozilla.org/questions/1615309 "When I create an event in the Thunderbird calendar and enter text in the “Detail") [1615363](https://support.mozilla.org/questions/1615363 "TB 159 - Graph Calendar not automatically detected on account setup") [1615397](https://support.mozilla.org/questions/1615397 "Make Calendar Notification Window AlwaysOnTop") [1615399](https://support.mozilla.org/questions/1615399 "＂Thunderbird＂ access to Calendar functions are NOT FUNCTIONING at all. Thanks fo") |
 | daily | 7.1× | 2026-11-15 | v153 × proto:smtp | 4 | 75% answered, 1.9h | spreading | [1618157](https://support.mozilla.org/questions/1618157 "I can receive Thunderbird message but I cannot send.") [1618242](https://support.mozilla.org/questions/1618242 "Email body is not showing in Thundirbird, but is visible in Apple Mail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
 | weekly | 7.1× | 2026-10-26 | v158 × proto:oauth | 5 | 0% answered (below 60%) | spreading | [1614222](https://support.mozilla.org/questions/1614222 "Outlook.de receives mail but cannot send with OAuth2: “SmtpClientAuthentication ") [1614358](https://support.mozilla.org/questions/1614358 "Thunderbird has stopped downloading emails from Yahoo") [1614376](https://support.mozilla.org/questions/1614376 "Outlook email account can receive mail but loses authentication and stop sending") [1614513](https://support.mozilla.org/questions/1614513 "Thunderbird 158.1 receives emails from my new Outlook.com account but cannot sen") [1614656](https://support.mozilla.org/questions/1614656 "Authentication Failure (outlook)") |
 | daily | 6.5× | 2026-11-21 | v160 × proto:imap | 4 | 75% answered, 23.1h | spreading | [1619242](https://support.mozilla.org/questions/1619242 "Incoming emails are duplicated") [1619318](https://support.mozilla.org/questions/1619318 "problem with deleted items") [1619329](https://support.mozilla.org/questions/1619329 "Cannot setup Cogeco email in Thunderbird....error ＂cannot find server＂ all setti") [1619368](https://support.mozilla.org/questions/1619368 "Deletes and moves of e-mail messages from IMAP-inbox not synced to server") |
