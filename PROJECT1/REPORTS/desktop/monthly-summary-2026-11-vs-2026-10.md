@@ -54,8 +54,8 @@ Version-agnostic (a provider outage spans versions), vs a trailing-month baselin
 | m:att | 28 | 5 | ▼ -23 (-82%) |
 | m:spectrum | 8 | 29 | ▲ +21 |
 | proto:smtp | 36 | 51 | ▲ +15 (+42%) |
-| proto:pop | 55 | 41 | ▼ -14 (-25%) |
 | proto:oauth | 32 | 18 | ▼ -14 (-44%) |
+| proto:pop | 55 | 41 | ▼ -14 (-25%) |
 | feat:addressbook | 23 | 11 | ▼ -12 (-52%) |
 
 ### 🆕 New cause clusters (first appearance ever)
@@ -98,4 +98,4 @@ _None — every cause cluster in November 2026 has appeared in a prior month._
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · November 2026 vs October 2026._
 
-_Last updated: 2026-12-10 08:06 UTC_
+_Last updated: 2026-12-10 20:06 UTC_
