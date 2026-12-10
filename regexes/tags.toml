@@ -1,0 +1,571 @@
+# Tag patterns shared by the SUMO reports and other repos (issue #112).
+#
+# This file is the single source of truth. After you edit it, run
+#   uv run scripts/build_tags_json.py
+# to rebuild regexes/1/tags.json, which the support blog fetches in the browser.
+#
+# Rules for every pattern:
+#   - Matching is case-insensitive. Readers must pass the `i` flag (Python
+#     re.IGNORECASE, JavaScript RegExp "i"). Do not write (?i) inside a pattern.
+#   - Write each pattern as a single-quoted literal string, so that a backslash
+#     needs no escaping. A pattern cannot contain a single quote; use `.` instead.
+#   - Use only syntax that Python and JavaScript both support.
+#   - A tag name is a short prefix and a word, for example "m:gmail".
+#   - A question or post can carry many tags. A tag matches when its pattern
+#     matches the text anywhere.
+#   - A dimension with title_only = true matches the title alone, never the body.
+#
+# Raise `version` when a change can break a reader (a renamed or removed tag, a
+# new syntax). The major number is also the folder name of the JSON copy.
+
+version = 1
+
+
+# ==========================================================================
+# DIMENSION: mail_provider
+# ==========================================================================
+# --- MAIL PROVIDERS — every email host in ONE dimension (webmail + ISP-mail).
+# Sources: the original Ruby buckets (ISP-brand folds stripped into their own
+# brand tags), Thunderbird's ISPDB (corpus-present entries), and named regionals.
+# Word-/dot-anchored to limit false positives (validated on the corpus).
+
+[mail_provider]
+title_only = false
+
+# --- global webmail ---
+# Thundermail = Thunderbird's own email service (tb.pro), LAUNCHED 2026-05-01
+# — so pre-May-2026 mentions are "when will it be available?" anticipation, not
+# real usage; treat post-2026-05 hits as actual support. TIGHT pattern only:
+# "thundermail" / tb.pro. Do NOT match "thunderbird mail" (the app's generic
+# name) or "thunderbird pro" (collides with "thunderbird profile/program") —
+# both are heavy false positives in this corpus.
+[[mail_provider.patterns]]
+tag = "m:thundermail"
+pattern = 'thundermail|\btb\.pro\b'
+
+[[mail_provider.patterns]]
+tag = "m:gmail"
+pattern = 'gmail|google ?mail'
+
+[[mail_provider.patterns]]
+tag = "m:microsoftemail"
+pattern = 'live(\.|-)*com|\bmsn\b|ms365|outlook|office ?365|hotmail|livemail|passport|microsoft ?365|o365|ms 365|microsoft ?mail|ms ?exchange|microsoft ?exchange|godaddy'
+
+# AOL is Yahoo-hosted
+[[mail_provider.patterns]]
+tag = "m:yahooemail"
+pattern = 'yahoo|\baol\b'
+
+[[mail_provider.patterns]]
+tag = "m:icloud"
+pattern = 'icloud|\bme\.com\b|\bmac\.com\b|@apple\.com'
+
+[[mail_provider.patterns]]
+tag = "m:protonmail"
+pattern = 'protonmail|proton\.me|pm\.me'
+
+[[mail_provider.patterns]]
+tag = "m:fastmail"
+pattern = 'fastmail\.fm|fastmail'
+
+[[mail_provider.patterns]]
+tag = "m:gmx"
+pattern = '\bgmx\b'
+
+[[mail_provider.patterns]]
+tag = "m:webde"
+pattern = '\bweb\.de\b'
+
+# NOT gmail.com/hotmail.com (\b guards)
+[[mail_provider.patterns]]
+tag = "m:mailcom"
+pattern = '\bmail\.com\b'
+
+[[mail_provider.patterns]]
+tag = "m:zoho"
+pattern = '\bzoho\b'
+
+[[mail_provider.patterns]]
+tag = "m:yandex"
+pattern = 'yandex'
+
+[[mail_provider.patterns]]
+tag = "m:mailru"
+pattern = 'mail\.ru'
+
+[[mail_provider.patterns]]
+tag = "m:tutanota"
+pattern = 'tutanota|\btuta\b|tuta\.(?:com|io)'
+
+[[mail_provider.patterns]]
+tag = "m:posteo"
+pattern = 'posteo'
+
+[[mail_provider.patterns]]
+tag = "m:mailfence"
+pattern = 'mailfence'
+
+[[mail_provider.patterns]]
+tag = "m:onecom"
+pattern = '\bone\.com\b'
+
+[[mail_provider.patterns]]
+tag = "m:ovh"
+pattern = '\bovh\b'
+
+[[mail_provider.patterns]]
+tag = "m:gandi"
+pattern = '\bgandi\b'
+
+# --- US ISP-provided email ---
+[[mail_provider.patterns]]
+tag = "m:comcast"
+pattern = 'comcast|xfinity'
+
+[[mail_provider.patterns]]
+tag = "m:att"
+pattern = 'at&t|\batt\b|att\.net|ameritech|bellsouth|sbcglobal|pacbell|\bswbell\b|\bsnet\b|prodigy|nvbell|currently\.com'
+
+[[mail_provider.patterns]]
+tag = "m:verizon"
+pattern = 'verizon|fios'
+
+[[mail_provider.patterns]]
+tag = "m:spectrum"
+pattern = 'spectrum|charter|time ?warner|\btwc\b|roadrunner|\brr\.com\b'
+
+[[mail_provider.patterns]]
+tag = "m:cox"
+pattern = '\bcox\b'
+
+[[mail_provider.patterns]]
+tag = "m:centurylink"
+pattern = 'centurylink|lumen|\bqwest\b|centurytel'
+
+[[mail_provider.patterns]]
+tag = "m:earthlink"
+pattern = 'earthlink'
+
+[[mail_provider.patterns]]
+tag = "m:frontier"
+pattern = 'frontier'
+
+[[mail_provider.patterns]]
+tag = "m:windstream"
+pattern = 'windstream'
+
+[[mail_provider.patterns]]
+tag = "m:mediacom"
+pattern = 'mediacom'
+
+[[mail_provider.patterns]]
+tag = "m:optimum"
+pattern = 'optimum|altice|optonline'
+
+# --- Canada ---
+[[mail_provider.patterns]]
+tag = "m:telus"
+pattern = 'telus'
+
+[[mail_provider.patterns]]
+tag = "m:bell"
+pattern = '\bbell\b|sympatico|bell\.net'
+
+[[mail_provider.patterns]]
+tag = "m:rogers"
+pattern = 'rogers'
+
+[[mail_provider.patterns]]
+tag = "m:shaw"
+pattern = '\bshaw\b'
+
+# --- UK / IE ---
+[[mail_provider.patterns]]
+tag = "m:btinternet"
+pattern = 'btinternet|\bbt\b'
+
+[[mail_provider.patterns]]
+tag = "m:virginmedia"
+pattern = 'virgin ?media|ntlworld|blueyonder'
+
+[[mail_provider.patterns]]
+tag = "m:sky"
+pattern = '\bsky\.com\b|sky ?broadband'
+
+# --- France ---
+[[mail_provider.patterns]]
+tag = "m:orange"
+pattern = '\borange\b|wanadoo'
+
+[[mail_provider.patterns]]
+tag = "m:free_fr"
+pattern = '\bfree\.fr\b'
+
+[[mail_provider.patterns]]
+tag = "m:sfr"
+pattern = '\bsfr\b|sfr\.fr|neuf\.fr'
+
+[[mail_provider.patterns]]
+tag = "m:laposte"
+pattern = 'laposte'
+
+# --- Germany / Austria / Switzerland ---
+[[mail_provider.patterns]]
+tag = "m:tonline"
+pattern = 't-online|telekom'
+
+[[mail_provider.patterns]]
+tag = "m:ionos"
+pattern = '\bionos\b|1and1|1&1|1und1'
+
+[[mail_provider.patterns]]
+tag = "m:strato"
+pattern = '\bstrato\b'
+
+[[mail_provider.patterns]]
+tag = "m:freenet"
+pattern = 'freenet'
+
+[[mail_provider.patterns]]
+tag = "m:vodafone"
+pattern = 'vodafone'
+
+[[mail_provider.patterns]]
+tag = "m:bluewin"
+pattern = 'bluewin|swisscom'
+
+# --- Italy ---
+[[mail_provider.patterns]]
+tag = "m:libero"
+pattern = '\blibero\b'
+
+[[mail_provider.patterns]]
+tag = "m:tiscali"
+pattern = 'tiscali'
+
+[[mail_provider.patterns]]
+tag = "m:virgilio"
+pattern = '\bvirgilio\b|\btim\.it\b|\btin\.it\b'
+
+[[mail_provider.patterns]]
+tag = "m:alice_it"
+pattern = '\balice\.it\b'
+
+[[mail_provider.patterns]]
+tag = "m:fastweb"
+pattern = 'fastweb'
+
+# --- Netherlands / Belgium ---
+[[mail_provider.patterns]]
+tag = "m:ziggo"
+pattern = 'ziggo'
+
+[[mail_provider.patterns]]
+tag = "m:kpn"
+pattern = '\bkpn\b|kpnmail'
+
+[[mail_provider.patterns]]
+tag = "m:skynet_be"
+pattern = 'skynet\.be|\bproximus\b'
+
+# --- Central / Eastern Europe ---
+[[mail_provider.patterns]]
+tag = "m:seznam"
+pattern = '\bseznam\b|\bszn\.cz\b'
+
+[[mail_provider.patterns]]
+tag = "m:wppl"
+pattern = '\bwp\.pl\b'
+
+[[mail_provider.patterns]]
+tag = "m:onet"
+pattern = '\bonet\.pl\b|\bop\.pl\b'
+
+# --- Australia / New Zealand ---
+[[mail_provider.patterns]]
+tag = "m:bigpond"
+pattern = 'bigpond|telstra'
+
+[[mail_provider.patterns]]
+tag = "m:xtra_nz"
+pattern = '\bxtra\b'
+
+# ==========================================================================
+# DIMENSION: protocol
+# ==========================================================================
+# --- PROTOCOLS / email-specific terms — NET-NEW (user named JMAP/SMTP/IMAP/POP)
+# POP is noisy (\bpop3?\b still matches the word "pop"); flagged at checkpoint.
+
+[protocol]
+title_only = false
+
+[[protocol.patterns]]
+tag = "proto:jmap"
+pattern = '\bjmap\b'
+
+[[protocol.patterns]]
+tag = "proto:imap"
+pattern = '\bimap\b'
+
+[[protocol.patterns]]
+tag = "proto:smtp"
+pattern = '\bsmtp\b'
+
+# exclude 'pop up'/'pop-up'
+[[protocol.patterns]]
+tag = "proto:pop"
+pattern = '\bpop3\b|\bpop\b(?![\s-]*up)'
+
+[[protocol.patterns]]
+tag = "proto:oauth"
+pattern = '\boauth2?\b'
+
+[[protocol.patterns]]
+tag = "proto:ews"
+pattern = '\bews\b|exchange web services'
+
+[[protocol.patterns]]
+tag = "proto:carddav"
+pattern = 'carddav'
+
+[[protocol.patterns]]
+tag = "proto:caldav"
+pattern = 'caldav'
+
+# ==========================================================================
+# DIMENSION: av
+# ==========================================================================
+# --- ANTIVIRUS — expanded from the Wikipedia antivirus category + corpus (#70).
+# Ambiguous tokens anchored (g-data avoids "big data"; panda/360 need a qualifier;
+# eset/avg/k7/vipre word-boundaried) to avoid false positives.
+
+[av]
+title_only = false
+
+[[av.patterns]]
+tag = "av:kaspersky"
+pattern = 'kaspersky'
+
+[[av.patterns]]
+tag = "av:bitdefender"
+pattern = 'bitdefender|gravityzone'
+
+[[av.patterns]]
+tag = "av:avast"
+pattern = 'avast|\bavg\b'
+
+[[av.patterns]]
+tag = "av:avira"
+pattern = 'avira'
+
+[[av.patterns]]
+tag = "av:zonealarm"
+pattern = 'zonealarm|zone alarm|checkpoint|check point|check-point'
+
+[[av.patterns]]
+tag = "av:comodo"
+pattern = 'comodo'
+
+[[av.patterns]]
+tag = "av:eset"
+pattern = '\beset\b|nod32'
+
+[[av.patterns]]
+tag = "av:fsecure"
+pattern = 'fsecure|f-secure|f secure'
+
+[[av.patterns]]
+tag = "av:malwarebytes"
+pattern = 'malwarebytes'
+
+[[av.patterns]]
+tag = "av:mcafee"
+pattern = 'mcafee'
+
+[[av.patterns]]
+tag = "av:norton"
+pattern = 'norton|symantec'
+
+[[av.patterns]]
+tag = "av:sophos"
+pattern = 'sophos'
+
+[[av.patterns]]
+tag = "av:trendmicro"
+pattern = 'trend ?micro|titanium'
+
+[[av.patterns]]
+tag = "av:defender"
+pattern = '\bdefender\b|security essentials'
+
+# NET-NEW (issue #70)
+[[av.patterns]]
+tag = "av:gdata"
+pattern = '\bg[ -]?data\b'
+
+[[av.patterns]]
+tag = "av:surfshark"
+pattern = 'surfshark'
+
+[[av.patterns]]
+tag = "av:webroot"
+pattern = 'webroot'
+
+[[av.patterns]]
+tag = "av:emsisoft"
+pattern = 'emsisoft'
+
+[[av.patterns]]
+tag = "av:drweb"
+pattern = 'dr\.?web'
+
+[[av.patterns]]
+tag = "av:totalav"
+pattern = 'total ?av\b|totalav'
+
+[[av.patterns]]
+tag = "av:pcmatic"
+pattern = 'pc ?-?matic'
+
+[[av.patterns]]
+tag = "av:k7"
+pattern = '\bk7\b'
+
+[[av.patterns]]
+tag = "av:vipre"
+pattern = '\bvipre\b'
+
+[[av.patterns]]
+tag = "av:quickheal"
+pattern = 'quick ?heal'
+
+[[av.patterns]]
+tag = "av:clamav"
+pattern = 'clamx?av|clamwin|clamtk'
+
+[[av.patterns]]
+tag = "av:qihoo360"
+pattern = '\bqihoo\b|360 ?(?:total ?security|safe|antivirus)'
+
+[[av.patterns]]
+tag = "av:iobit"
+pattern = 'iobit'
+
+[[av.patterns]]
+tag = "av:intego"
+pattern = '\bintego\b'
+
+[[av.patterns]]
+tag = "av:mackeeper"
+pattern = 'mackeeper'
+
+[[av.patterns]]
+tag = "av:kingsoft"
+pattern = 'kingsoft'
+
+[[av.patterns]]
+tag = "av:cylance"
+pattern = 'cylance'
+
+[[av.patterns]]
+tag = "av:panda"
+pattern = 'panda ?(?:dome|cloud|security|antivirus|free)'
+
+# ==========================================================================
+# DIMENSION: feature
+# ==========================================================================
+# (ISP_PATTERNS retired — issue #70: ISP-provided email folded into mail_provider
+# above; a separate isp cause dimension double-reported the same brand.)
+# --- FEATURE AREAS — NET-NEW cause dimension (issue #76). Which part of
+# Thunderbird the question is ABOUT: printing, calendar, address book, …
+#
+# WHY THIS IS A CAUSE: the other cause dims are all EXTERNAL (a mail host, a
+# protocol, an AV vendor). A release regression in a feature area is just as much
+# a root cause, and version×feature is the strongest actionable signal there is —
+# "v154 breaks printing" is one bug report. Without this dimension such a spike
+# has nowhere to cluster: in the August 2026 v154 blank-printing regression, 41 of
+# the 50 questions on 08-31 carried no cause tag at all and the cluster scattered
+# across providers, so no threshold at any grain could have caught it (#76).
+#
+# *** TITLE-ONLY (see TITLE_ONLY_DIMENSIONS below) — the load-bearing decision. ***
+# Every other dimension matches title+content. For feature areas, content
+# matching is unusable, measured on the corpus:
+#   1. "Please find the attached screenshot" — SUMO users routinely attach images
+#      to their questions, so matching content tags 237 questions feat:attachments
+#      where the title tags 82; the extra 155 are overwhelmingly incidental.
+#   2. Thunderbird's own **Troubleshooting Information** blob, which users paste
+#      wholesale, contains a literal "Printing / Modified print settings" section
+#      — so every paste false-matches feat:printing whatever the subject.
+#   3. Ambient vocabulary: "according to a search engine", "I have been searching
+#      daily for a solution", a profile listing that happens to contain
+#      "extensions".
+# A brand name in the body is EVIDENCE ("my gmail account won't connect"); a
+# feature word in the body is just vocabulary. The title is what the user says the
+# question is ABOUT. Title-only still gives ample signal (it is how the August
+# cluster was found) at 0.24–2.7% of the corpus per tag — the same order as the
+# provider tags.
+#
+# Multilingual on purpose: ~16% of the corpus is non-English and the printing
+# cluster alone showed up in English, Italian, Dutch, Czech, German, French,
+# Spanish and Portuguese.
+#
+# feat:folders was EVALUATED AND REJECTED: it matches 8.4% of ALL titles, and the
+# matches are usually incidental context ("emails ending up in the Junk folder"),
+# not the subject. Too generic to be a cause.
+
+[feature]
+title_only = true
+
+# (?<!finger) stops "fingerprint"; -out covers "printout".
+[[feature.patterns]]
+tag = "feat:printing"
+pattern = '(?<!finger)\bprint(s|ed|ing|er|ers|out|outs)?\b|afdrukk|\bstampa(re|nte|te)?\b|\bstampe\b|printen|\bdruck(en|t|er)?\b|\bimprim(er|ir|ant|e)\b|vytisk|\btisk\b|impress[ãa]o'
+
+[[feature.patterns]]
+tag = "feat:calendar"
+pattern = '\bcalendar(s)?\b|calendario|\bkalender\b|calendrier|\bagenda\b|\blightning\b|\.ics\b|\bical\b'
+
+[[feature.patterns]]
+tag = "feat:addressbook"
+pattern = 'address ?-?book|addressbook|\bcontacts\b|\bcontatti\b|\brubrica\b|adressbuch|adresboek|carnet d.adresses|libreta de direcciones|\bkontakte\b'
+
+[[feature.patterns]]
+tag = "feat:attachments"
+pattern = 'attach(ment|ments|ed|ing)?\b|\ballegat(o|i)\b|\banlage\b|\banhang\b|bijlage|pi[èe]ce[s]? jointe|\badjunto\b|p[řr][íi]loha'
+
+[[feature.patterns]]
+tag = "feat:search"
+pattern = '\bsearch(ing|es)?\b|\bricerca\b|\bsuche\b|\bzoeken\b|\brecherche\b|\bbuscar\b'
+
+[[feature.patterns]]
+tag = "feat:filters"
+pattern = '\bfilter(s|ing|ed)?\b|\bfiltro(s)?\b|\bfiltri\b|\bfiltre(s)?\b|filteren'
+
+# \bimport\b deliberately does NOT match "important"/"importante" (\b guard).
+[[feature.patterns]]
+tag = "feat:import_export"
+pattern = '\bimport(ing|ed|s)?\b|\bexport(ing|ed|s)?\b|\bbackup(s)?\b|\bmigrat(e|ion|ing)\b|\bimportare\b|\bexportar\b'
+
+[[feature.patterns]]
+tag = "feat:addons"
+pattern = 'add-?on(s)?\b|\bextension(s)?\b|\bplugin(s)?\b|\bthem(e|es)\b|\bcomponente aggiuntivo\b'
+
+[[feature.patterns]]
+tag = "feat:encryption"
+pattern = 'openpgp|\bpgp\b|s/?mime\b|\bgpg\b|encrypt(ed|ion)?\b|verschl[üu]ssel|crittograf|\bchiffr'
+
+[[feature.patterns]]
+tag = "feat:spellcheck"
+pattern = 'spell ?-?check|spelling|dictionar(y|ies)|ortograf|spellingcontrole|w[öo]rterbuch'
+
+[[feature.patterns]]
+tag = "feat:notifications"
+pattern = 'notification(s)?\b|notifica(zione|zioni)?\b|benachrichtigung|\bmelding(en)?\b'
+
+[[feature.patterns]]
+tag = "feat:junk"
+pattern = '\bjunk\b|\bspam\b|\bphishing\b|posta indesiderata|ongewenst'
+
+[[feature.patterns]]
+tag = "feat:signature"
+pattern = 'signature(s)?\b|\bfirma\b|unterschrift|ondertekening'

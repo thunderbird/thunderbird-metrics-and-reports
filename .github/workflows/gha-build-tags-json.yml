@@ -1,0 +1,49 @@
+name: gha-build-tags-json
+
+# Rebuilds regexes/1/tags.json from regexes/tags.toml (issue #112) and runs the
+# tag tests. The support blog fetches the JSON from GitHub Pages.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'regexes/tags.toml'
+      - 'scripts/build_tags_json.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-tags-json
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v5
+      with:
+        token: ${{ secrets.GITHUB_TOKEN }}
+    - name: Install uv
+      uses: astral-sh/setup-uv@v7
+      with:
+        python-version: '3.14'
+    - name: Build the JSON
+      run: uv run scripts/build_tags_json.py
+    - name: Run the tag tests
+      run: uv run python -m unittest discover tests
+    - name: Commit the JSON
+      run: |
+        git config --global user.name 'github-actions[bot]'
+        git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+        git add regexes/
+        git commit -m "Rebuild regexes/1/tags.json from tags.toml" || { echo "Nothing to commit"; exit 0; }
+        # Pushed with GITHUB_TOKEN, which does not re-trigger workflows -> no loop.
+        for i in $(seq 1 5); do
+          if git pull --rebase origin main && git push; then
+            echo "Pushed on attempt $i"; exit 0
+          fi
+          git rebase --abort 2>/dev/null || true
+          sleep $((RANDOM % 5 + 2))
+        done
+        echo "ERROR: failed to push the JSON after retries"; exit 1

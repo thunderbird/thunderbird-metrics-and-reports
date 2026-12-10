@@ -196,7 +196,7 @@ future Project 1 work as **sub-issues of #65**. Auto-regenerated twice daily
 detector + report grains, and commits `PROJECT1/`. It reads the aaq-scraper
 per-day files directly (NOT `CONCATENATED_FILES/`), so it's independent of the
 monthly-concat pipeline; the hourly website workflow publishes the `.md` reports.
-All outputs go under `PROJECT1/`. **After editing `project1_regexes.py`**, the
+All outputs go under `PROJECT1/`. **After editing `regexes/tags.toml` or `project1_regexes.py`**, the
 cached feature tables are stale — regexes are applied at extraction time — so run
 this workflow via **`workflow_dispatch` with `full_backfill: true`** to re-extract
 ALL history (the scheduled runs only re-tag prev+current month, which would leave
@@ -427,9 +427,29 @@ not time-specific). NOTE the same incident also lights up `feat:attachments`
 ("print **attachments**"): intended multi-tag behaviour, but read the two rows as
 one incident.
 
-`scripts/project1_regexes.py` holds the detection dictionaries — ported from
+**The tag patterns live in `regexes/tags.toml` (#112).** The mail provider (`m:`),
+antivirus (`av:`), protocol (`proto:`) and feature (`feat:`) patterns, and the comments
+that explain them, are in that TOML file, one table per dimension with `title_only`
+set on `feature`. `scripts/project1_regexes.py` loads it with `tomllib` and keeps only
+the macOS release and OS fallback patterns. **Edit the TOML, never the Python.** After
+an edit, `uv run scripts/build_tags_json.py` rebuilds `regexes/1/tags.json`, which
+GitHub Pages serves at
+`https://thunderbird.github.io/thunderbird-metrics-and-reports/regexes/1/tags.json`
+for other repos (the support blog auto-tags posts with it, thunderbird-support-blog#66).
+`gha-build-tags-json.yml` does the rebuild on every push that touches the TOML.
+Each JSON entry has `pattern` (Python) and `pattern_js`: Python's `\b` counts accented
+letters as word characters and JavaScript's does not, so `pattern_js` spells the boundary
+with Unicode classes and needs the `iu` flags (`js_flags`). Without it, JavaScript
+matched `m:att` inside the Turkish word "attığım". Python and JavaScript agree on all
+20,086 texts of the 2026 desktop corpus. Keep patterns free of `(?i)` and other
+Python-only syntax, and free of single quotes (TOML literal strings). The major number
+in the JSON path is the `version` in the TOML: raise it only for a change that breaks
+readers. Run `uv run python -m unittest discover tests` after any change.
+
+`scripts/project1_regexes.py` holds the macOS release and OS fallback dictionaries and
+loads the rest. The dictionaries were ported from
 `thunderbird/github-action-thunderbird-aaq/regexes.rb` (the `os:`/`av:`/`m:` tag
-convention), a net-new `proto:` dimension, an expanded `mail_provider` covering
+convention), plus a net-new `proto:` dimension, an expanded `mail_provider` covering
 webmail + ISP-provided email (~59 brands, sourced from Thunderbird's ISPDB +
 regionals; **the separate `isp:` cause dimension was retired — see #70 / Locked
 decisions**), an expanded `av` (~32 vendors from the Wikipedia antivirus

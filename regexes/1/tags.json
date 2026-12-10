@@ -1,0 +1,592 @@
+{
+ "version": 1,
+ "case_insensitive": true,
+ "js_flags": "iu",
+ "dimensions": {
+  "mail_provider": {
+   "title_only": false,
+   "patterns": [
+    {
+     "tag": "m:thundermail",
+     "pattern": "thundermail|\\btb\\.pro\\b",
+     "pattern_js": "thundermail|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))tb\\.pro(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:gmail",
+     "pattern": "gmail|google ?mail",
+     "pattern_js": "gmail|google ?mail"
+    },
+    {
+     "tag": "m:microsoftemail",
+     "pattern": "live(\\.|-)*com|\\bmsn\\b|ms365|outlook|office ?365|hotmail|livemail|passport|microsoft ?365|o365|ms 365|microsoft ?mail|ms ?exchange|microsoft ?exchange|godaddy",
+     "pattern_js": "live(\\.|-)*com|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))msn(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|ms365|outlook|office ?365|hotmail|livemail|passport|microsoft ?365|o365|ms 365|microsoft ?mail|ms ?exchange|microsoft ?exchange|godaddy"
+    },
+    {
+     "tag": "m:yahooemail",
+     "pattern": "yahoo|\\baol\\b",
+     "pattern_js": "yahoo|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))aol(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:icloud",
+     "pattern": "icloud|\\bme\\.com\\b|\\bmac\\.com\\b|@apple\\.com",
+     "pattern_js": "icloud|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))me\\.com(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))mac\\.com(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|@apple\\.com"
+    },
+    {
+     "tag": "m:protonmail",
+     "pattern": "protonmail|proton\\.me|pm\\.me",
+     "pattern_js": "protonmail|proton\\.me|pm\\.me"
+    },
+    {
+     "tag": "m:fastmail",
+     "pattern": "fastmail\\.fm|fastmail",
+     "pattern_js": "fastmail\\.fm|fastmail"
+    },
+    {
+     "tag": "m:gmx",
+     "pattern": "\\bgmx\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))gmx(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:webde",
+     "pattern": "\\bweb\\.de\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))web\\.de(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:mailcom",
+     "pattern": "\\bmail\\.com\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))mail\\.com(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:zoho",
+     "pattern": "\\bzoho\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))zoho(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:yandex",
+     "pattern": "yandex",
+     "pattern_js": "yandex"
+    },
+    {
+     "tag": "m:mailru",
+     "pattern": "mail\\.ru",
+     "pattern_js": "mail\\.ru"
+    },
+    {
+     "tag": "m:tutanota",
+     "pattern": "tutanota|\\btuta\\b|tuta\\.(?:com|io)",
+     "pattern_js": "tutanota|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))tuta(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|tuta\\.(?:com|io)"
+    },
+    {
+     "tag": "m:posteo",
+     "pattern": "posteo",
+     "pattern_js": "posteo"
+    },
+    {
+     "tag": "m:mailfence",
+     "pattern": "mailfence",
+     "pattern_js": "mailfence"
+    },
+    {
+     "tag": "m:onecom",
+     "pattern": "\\bone\\.com\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))one\\.com(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:ovh",
+     "pattern": "\\bovh\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))ovh(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:gandi",
+     "pattern": "\\bgandi\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))gandi(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:comcast",
+     "pattern": "comcast|xfinity",
+     "pattern_js": "comcast|xfinity"
+    },
+    {
+     "tag": "m:att",
+     "pattern": "at&t|\\batt\\b|att\\.net|ameritech|bellsouth|sbcglobal|pacbell|\\bswbell\\b|\\bsnet\\b|prodigy|nvbell|currently\\.com",
+     "pattern_js": "at&t|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))att(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|att\\.net|ameritech|bellsouth|sbcglobal|pacbell|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))swbell(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))snet(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|prodigy|nvbell|currently\\.com"
+    },
+    {
+     "tag": "m:verizon",
+     "pattern": "verizon|fios",
+     "pattern_js": "verizon|fios"
+    },
+    {
+     "tag": "m:spectrum",
+     "pattern": "spectrum|charter|time ?warner|\\btwc\\b|roadrunner|\\brr\\.com\\b",
+     "pattern_js": "spectrum|charter|time ?warner|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))twc(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|roadrunner|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))rr\\.com(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:cox",
+     "pattern": "\\bcox\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))cox(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:centurylink",
+     "pattern": "centurylink|lumen|\\bqwest\\b|centurytel",
+     "pattern_js": "centurylink|lumen|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))qwest(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|centurytel"
+    },
+    {
+     "tag": "m:earthlink",
+     "pattern": "earthlink",
+     "pattern_js": "earthlink"
+    },
+    {
+     "tag": "m:frontier",
+     "pattern": "frontier",
+     "pattern_js": "frontier"
+    },
+    {
+     "tag": "m:windstream",
+     "pattern": "windstream",
+     "pattern_js": "windstream"
+    },
+    {
+     "tag": "m:mediacom",
+     "pattern": "mediacom",
+     "pattern_js": "mediacom"
+    },
+    {
+     "tag": "m:optimum",
+     "pattern": "optimum|altice|optonline",
+     "pattern_js": "optimum|altice|optonline"
+    },
+    {
+     "tag": "m:telus",
+     "pattern": "telus",
+     "pattern_js": "telus"
+    },
+    {
+     "tag": "m:bell",
+     "pattern": "\\bbell\\b|sympatico|bell\\.net",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))bell(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|sympatico|bell\\.net"
+    },
+    {
+     "tag": "m:rogers",
+     "pattern": "rogers",
+     "pattern_js": "rogers"
+    },
+    {
+     "tag": "m:shaw",
+     "pattern": "\\bshaw\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))shaw(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:btinternet",
+     "pattern": "btinternet|\\bbt\\b",
+     "pattern_js": "btinternet|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))bt(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:virginmedia",
+     "pattern": "virgin ?media|ntlworld|blueyonder",
+     "pattern_js": "virgin ?media|ntlworld|blueyonder"
+    },
+    {
+     "tag": "m:sky",
+     "pattern": "\\bsky\\.com\\b|sky ?broadband",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))sky\\.com(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|sky ?broadband"
+    },
+    {
+     "tag": "m:orange",
+     "pattern": "\\borange\\b|wanadoo",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))orange(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|wanadoo"
+    },
+    {
+     "tag": "m:free_fr",
+     "pattern": "\\bfree\\.fr\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))free\\.fr(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:sfr",
+     "pattern": "\\bsfr\\b|sfr\\.fr|neuf\\.fr",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))sfr(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|sfr\\.fr|neuf\\.fr"
+    },
+    {
+     "tag": "m:laposte",
+     "pattern": "laposte",
+     "pattern_js": "laposte"
+    },
+    {
+     "tag": "m:tonline",
+     "pattern": "t-online|telekom",
+     "pattern_js": "t-online|telekom"
+    },
+    {
+     "tag": "m:ionos",
+     "pattern": "\\bionos\\b|1and1|1&1|1und1",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))ionos(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|1and1|1&1|1und1"
+    },
+    {
+     "tag": "m:strato",
+     "pattern": "\\bstrato\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))strato(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:freenet",
+     "pattern": "freenet",
+     "pattern_js": "freenet"
+    },
+    {
+     "tag": "m:vodafone",
+     "pattern": "vodafone",
+     "pattern_js": "vodafone"
+    },
+    {
+     "tag": "m:bluewin",
+     "pattern": "bluewin|swisscom",
+     "pattern_js": "bluewin|swisscom"
+    },
+    {
+     "tag": "m:libero",
+     "pattern": "\\blibero\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))libero(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:tiscali",
+     "pattern": "tiscali",
+     "pattern_js": "tiscali"
+    },
+    {
+     "tag": "m:virgilio",
+     "pattern": "\\bvirgilio\\b|\\btim\\.it\\b|\\btin\\.it\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))virgilio(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))tim\\.it(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))tin\\.it(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:alice_it",
+     "pattern": "\\balice\\.it\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))alice\\.it(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:fastweb",
+     "pattern": "fastweb",
+     "pattern_js": "fastweb"
+    },
+    {
+     "tag": "m:ziggo",
+     "pattern": "ziggo",
+     "pattern_js": "ziggo"
+    },
+    {
+     "tag": "m:kpn",
+     "pattern": "\\bkpn\\b|kpnmail",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))kpn(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|kpnmail"
+    },
+    {
+     "tag": "m:skynet_be",
+     "pattern": "skynet\\.be|\\bproximus\\b",
+     "pattern_js": "skynet\\.be|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))proximus(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:seznam",
+     "pattern": "\\bseznam\\b|\\bszn\\.cz\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))seznam(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))szn\\.cz(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:wppl",
+     "pattern": "\\bwp\\.pl\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))wp\\.pl(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:onet",
+     "pattern": "\\bonet\\.pl\\b|\\bop\\.pl\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))onet\\.pl(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))op\\.pl(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "m:bigpond",
+     "pattern": "bigpond|telstra",
+     "pattern_js": "bigpond|telstra"
+    },
+    {
+     "tag": "m:xtra_nz",
+     "pattern": "\\bxtra\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))xtra(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    }
+   ]
+  },
+  "protocol": {
+   "title_only": false,
+   "patterns": [
+    {
+     "tag": "proto:jmap",
+     "pattern": "\\bjmap\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))jmap(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "proto:imap",
+     "pattern": "\\bimap\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))imap(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "proto:smtp",
+     "pattern": "\\bsmtp\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))smtp(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "proto:pop",
+     "pattern": "\\bpop3\\b|\\bpop\\b(?![\\s-]*up)",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))pop3(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))pop(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))(?![\\s-]*up)"
+    },
+    {
+     "tag": "proto:oauth",
+     "pattern": "\\boauth2?\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))oauth2?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "proto:ews",
+     "pattern": "\\bews\\b|exchange web services",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))ews(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|exchange web services"
+    },
+    {
+     "tag": "proto:carddav",
+     "pattern": "carddav",
+     "pattern_js": "carddav"
+    },
+    {
+     "tag": "proto:caldav",
+     "pattern": "caldav",
+     "pattern_js": "caldav"
+    }
+   ]
+  },
+  "av": {
+   "title_only": false,
+   "patterns": [
+    {
+     "tag": "av:kaspersky",
+     "pattern": "kaspersky",
+     "pattern_js": "kaspersky"
+    },
+    {
+     "tag": "av:bitdefender",
+     "pattern": "bitdefender|gravityzone",
+     "pattern_js": "bitdefender|gravityzone"
+    },
+    {
+     "tag": "av:avast",
+     "pattern": "avast|\\bavg\\b",
+     "pattern_js": "avast|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))avg(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "av:avira",
+     "pattern": "avira",
+     "pattern_js": "avira"
+    },
+    {
+     "tag": "av:zonealarm",
+     "pattern": "zonealarm|zone alarm|checkpoint|check point|check-point",
+     "pattern_js": "zonealarm|zone alarm|checkpoint|check point|check-point"
+    },
+    {
+     "tag": "av:comodo",
+     "pattern": "comodo",
+     "pattern_js": "comodo"
+    },
+    {
+     "tag": "av:eset",
+     "pattern": "\\beset\\b|nod32",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))eset(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|nod32"
+    },
+    {
+     "tag": "av:fsecure",
+     "pattern": "fsecure|f-secure|f secure",
+     "pattern_js": "fsecure|f-secure|f secure"
+    },
+    {
+     "tag": "av:malwarebytes",
+     "pattern": "malwarebytes",
+     "pattern_js": "malwarebytes"
+    },
+    {
+     "tag": "av:mcafee",
+     "pattern": "mcafee",
+     "pattern_js": "mcafee"
+    },
+    {
+     "tag": "av:norton",
+     "pattern": "norton|symantec",
+     "pattern_js": "norton|symantec"
+    },
+    {
+     "tag": "av:sophos",
+     "pattern": "sophos",
+     "pattern_js": "sophos"
+    },
+    {
+     "tag": "av:trendmicro",
+     "pattern": "trend ?micro|titanium",
+     "pattern_js": "trend ?micro|titanium"
+    },
+    {
+     "tag": "av:defender",
+     "pattern": "\\bdefender\\b|security essentials",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))defender(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|security essentials"
+    },
+    {
+     "tag": "av:gdata",
+     "pattern": "\\bg[ -]?data\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))g[ -]?data(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "av:surfshark",
+     "pattern": "surfshark",
+     "pattern_js": "surfshark"
+    },
+    {
+     "tag": "av:webroot",
+     "pattern": "webroot",
+     "pattern_js": "webroot"
+    },
+    {
+     "tag": "av:emsisoft",
+     "pattern": "emsisoft",
+     "pattern_js": "emsisoft"
+    },
+    {
+     "tag": "av:drweb",
+     "pattern": "dr\\.?web",
+     "pattern_js": "dr\\.?web"
+    },
+    {
+     "tag": "av:totalav",
+     "pattern": "total ?av\\b|totalav",
+     "pattern_js": "total ?av(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|totalav"
+    },
+    {
+     "tag": "av:pcmatic",
+     "pattern": "pc ?-?matic",
+     "pattern_js": "pc ?-?matic"
+    },
+    {
+     "tag": "av:k7",
+     "pattern": "\\bk7\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))k7(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "av:vipre",
+     "pattern": "\\bvipre\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))vipre(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "av:quickheal",
+     "pattern": "quick ?heal",
+     "pattern_js": "quick ?heal"
+    },
+    {
+     "tag": "av:clamav",
+     "pattern": "clamx?av|clamwin|clamtk",
+     "pattern_js": "clamx?av|clamwin|clamtk"
+    },
+    {
+     "tag": "av:qihoo360",
+     "pattern": "\\bqihoo\\b|360 ?(?:total ?security|safe|antivirus)",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))qihoo(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|360 ?(?:total ?security|safe|antivirus)"
+    },
+    {
+     "tag": "av:iobit",
+     "pattern": "iobit",
+     "pattern_js": "iobit"
+    },
+    {
+     "tag": "av:intego",
+     "pattern": "\\bintego\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))intego(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "av:mackeeper",
+     "pattern": "mackeeper",
+     "pattern_js": "mackeeper"
+    },
+    {
+     "tag": "av:kingsoft",
+     "pattern": "kingsoft",
+     "pattern_js": "kingsoft"
+    },
+    {
+     "tag": "av:cylance",
+     "pattern": "cylance",
+     "pattern_js": "cylance"
+    },
+    {
+     "tag": "av:panda",
+     "pattern": "panda ?(?:dome|cloud|security|antivirus|free)",
+     "pattern_js": "panda ?(?:dome|cloud|security|antivirus|free)"
+    }
+   ]
+  },
+  "feature": {
+   "title_only": true,
+   "patterns": [
+    {
+     "tag": "feat:printing",
+     "pattern": "(?<!finger)\\bprint(s|ed|ing|er|ers|out|outs)?\\b|afdrukk|\\bstampa(re|nte|te)?\\b|\\bstampe\\b|printen|\\bdruck(en|t|er)?\\b|\\bimprim(er|ir|ant|e)\\b|vytisk|\\btisk\\b|impress[ãa]o",
+     "pattern_js": "(?<!finger)(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))print(s|ed|ing|er|ers|out|outs)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|afdrukk|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))stampa(re|nte|te)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))stampe(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|printen|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))druck(en|t|er)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))imprim(er|ir|ant|e)(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|vytisk|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))tisk(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|impress[ãa]o"
+    },
+    {
+     "tag": "feat:calendar",
+     "pattern": "\\bcalendar(s)?\\b|calendario|\\bkalender\\b|calendrier|\\bagenda\\b|\\blightning\\b|\\.ics\\b|\\bical\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))calendar(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|calendario|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))kalender(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|calendrier|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))agenda(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))lightning(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|\\.ics(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))ical(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "feat:addressbook",
+     "pattern": "address ?-?book|addressbook|\\bcontacts\\b|\\bcontatti\\b|\\brubrica\\b|adressbuch|adresboek|carnet d.adresses|libreta de direcciones|\\bkontakte\\b",
+     "pattern_js": "address ?-?book|addressbook|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))contacts(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))contatti(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))rubrica(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|adressbuch|adresboek|carnet d.adresses|libreta de direcciones|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))kontakte(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "feat:attachments",
+     "pattern": "attach(ment|ments|ed|ing)?\\b|\\ballegat(o|i)\\b|\\banlage\\b|\\banhang\\b|bijlage|pi[èe]ce[s]? jointe|\\badjunto\\b|p[řr][íi]loha",
+     "pattern_js": "attach(ment|ments|ed|ing)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))allegat(o|i)(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))anlage(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))anhang(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|bijlage|pi[èe]ce[s]? jointe|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))adjunto(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|p[řr][íi]loha"
+    },
+    {
+     "tag": "feat:search",
+     "pattern": "\\bsearch(ing|es)?\\b|\\bricerca\\b|\\bsuche\\b|\\bzoeken\\b|\\brecherche\\b|\\bbuscar\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))search(ing|es)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))ricerca(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))suche(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))zoeken(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))recherche(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))buscar(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "feat:filters",
+     "pattern": "\\bfilter(s|ing|ed)?\\b|\\bfiltro(s)?\\b|\\bfiltri\\b|\\bfiltre(s)?\\b|filteren",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))filter(s|ing|ed)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))filtro(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))filtri(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))filtre(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|filteren"
+    },
+    {
+     "tag": "feat:import_export",
+     "pattern": "\\bimport(ing|ed|s)?\\b|\\bexport(ing|ed|s)?\\b|\\bbackup(s)?\\b|\\bmigrat(e|ion|ing)\\b|\\bimportare\\b|\\bexportar\\b",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))import(ing|ed|s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))export(ing|ed|s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))backup(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))migrat(e|ion|ing)(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))importare(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))exportar(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "feat:addons",
+     "pattern": "add-?on(s)?\\b|\\bextension(s)?\\b|\\bplugin(s)?\\b|\\bthem(e|es)\\b|\\bcomponente aggiuntivo\\b",
+     "pattern_js": "add-?on(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))extension(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))plugin(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))them(e|es)(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))componente aggiuntivo(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "feat:encryption",
+     "pattern": "openpgp|\\bpgp\\b|s/?mime\\b|\\bgpg\\b|encrypt(ed|ion)?\\b|verschl[üu]ssel|crittograf|\\bchiffr",
+     "pattern_js": "openpgp|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))pgp(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|s/?mime(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))gpg(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|encrypt(ed|ion)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|verschl[üu]ssel|crittograf|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))chiffr"
+    },
+    {
+     "tag": "feat:spellcheck",
+     "pattern": "spell ?-?check|spelling|dictionar(y|ies)|ortograf|spellingcontrole|w[öo]rterbuch",
+     "pattern_js": "spell ?-?check|spelling|dictionar(y|ies)|ortograf|spellingcontrole|w[öo]rterbuch"
+    },
+    {
+     "tag": "feat:notifications",
+     "pattern": "notification(s)?\\b|notifica(zione|zioni)?\\b|benachrichtigung|\\bmelding(en)?\\b",
+     "pattern_js": "notification(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|notifica(zione|zioni)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|benachrichtigung|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))melding(en)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))"
+    },
+    {
+     "tag": "feat:junk",
+     "pattern": "\\bjunk\\b|\\bspam\\b|\\bphishing\\b|posta indesiderata|ongewenst",
+     "pattern_js": "(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))junk(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))spam(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))phishing(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|posta indesiderata|ongewenst"
+    },
+    {
+     "tag": "feat:signature",
+     "pattern": "signature(s)?\\b|\\bfirma\\b|unterschrift|ondertekening",
+     "pattern_js": "signature(s)?(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))firma(?:(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_])|(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_]))|unterschrift|ondertekening"
+    }
+   ]
+  }
+ }
+}
