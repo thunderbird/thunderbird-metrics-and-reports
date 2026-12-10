@@ -132,7 +132,7 @@ pattern = 'verizon|fios'
 
 [[mail_provider.patterns]]
 tag = "m:spectrum"
-pattern = 'spectrum|charter|time ?warner|\btwc\b|roadrunner|\brr\.com\b'
+pattern = 'spectrum|\bcharter\b|time ?warner|\btwc\b|roadrunner|\brr\.com\b'
 
 [[mail_provider.patterns]]
 tag = "m:cox"
