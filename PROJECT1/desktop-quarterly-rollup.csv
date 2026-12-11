@@ -99,7 +99,7 @@ period,dim,value,count
 2026-Q1,av,av:mcafee,2
 2026-Q2,av,av:mcafee,5
 2026-Q3,av,av:mcafee,7
-2026-Q4,av,av:mcafee,5
+2026-Q4,av,av:mcafee,6
 2024-Q1,av,av:norton,4
 2024-Q2,av,av:norton,12
 2024-Q3,av,av:norton,19
@@ -152,7 +152,7 @@ period,dim,value,count
 2026-Q1,feature,feat:addons,18
 2026-Q2,feature,feat:addons,10
 2026-Q3,feature,feat:addons,10
-2026-Q4,feature,feat:addons,11
+2026-Q4,feature,feat:addons,12
 2024-Q1,feature,feat:addressbook,51
 2024-Q2,feature,feat:addressbook,45
 2024-Q3,feature,feat:addressbook,85
@@ -176,7 +176,7 @@ period,dim,value,count
 2026-Q1,feature,feat:attachments,46
 2026-Q2,feature,feat:attachments,35
 2026-Q3,feature,feat:attachments,63
-2026-Q4,feature,feat:attachments,123
+2026-Q4,feature,feat:attachments,124
 2024-Q1,feature,feat:calendar,63
 2024-Q2,feature,feat:calendar,71
 2024-Q3,feature,feat:calendar,124
@@ -321,7 +321,7 @@ period,dim,value,count
 2024-Q3,macos_release,macos:el_capitan,1
 2025-Q3,macos_release,macos:el_capitan,1
 2026-Q3,macos_release,macos:golden_gate,4
-2026-Q4,macos_release,macos:golden_gate,7
+2026-Q4,macos_release,macos:golden_gate,8
 2024-Q1,macos_release,macos:high_sierra,3
 2024-Q2,macos_release,macos:high_sierra,2
 2024-Q3,macos_release,macos:high_sierra,4
@@ -481,7 +481,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:centurylink,4
 2026-Q2,mail_provider,m:centurylink,4
 2026-Q3,mail_provider,m:centurylink,9
-2026-Q4,mail_provider,m:centurylink,3
+2026-Q4,mail_provider,m:centurylink,4
 2024-Q1,mail_provider,m:comcast,52
 2024-Q2,mail_provider,m:comcast,46
 2024-Q3,mail_provider,m:comcast,63
@@ -493,7 +493,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:comcast,22
 2026-Q2,mail_provider,m:comcast,42
 2026-Q3,mail_provider,m:comcast,32
-2026-Q4,mail_provider,m:comcast,18
+2026-Q4,mail_provider,m:comcast,20
 2024-Q1,mail_provider,m:cox,12
 2024-Q2,mail_provider,m:cox,64
 2024-Q3,mail_provider,m:cox,17
@@ -584,7 +584,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:gmail,265
 2026-Q2,mail_provider,m:gmail,205
 2026-Q3,mail_provider,m:gmail,214
-2026-Q4,mail_provider,m:gmail,198
+2026-Q4,mail_provider,m:gmail,199
 2024-Q1,mail_provider,m:gmx,2
 2024-Q2,mail_provider,m:gmx,4
 2024-Q3,mail_provider,m:gmx,12
@@ -694,7 +694,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:microsoftemail,216
 2026-Q2,mail_provider,m:microsoftemail,191
 2026-Q3,mail_provider,m:microsoftemail,156
-2026-Q4,mail_provider,m:microsoftemail,135
+2026-Q4,mail_provider,m:microsoftemail,138
 2024-Q1,mail_provider,m:onecom,2
 2024-Q2,mail_provider,m:onecom,2
 2024-Q3,mail_provider,m:onecom,4
@@ -818,7 +818,7 @@ period,dim,value,count
 2024-Q4,mail_provider,m:sky,2
 2025-Q3,mail_provider,m:sky,1
 2026-Q3,mail_provider,m:sky,1
-2026-Q4,mail_provider,m:sky,1
+2026-Q4,mail_provider,m:sky,2
 2024-Q1,mail_provider,m:skynet_be,1
 2024-Q2,mail_provider,m:skynet_be,2
 2024-Q3,mail_provider,m:skynet_be,3
@@ -862,7 +862,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:thundermail,2
 2026-Q2,mail_provider,m:thundermail,1
 2026-Q3,mail_provider,m:thundermail,10
-2026-Q4,mail_provider,m:thundermail,21
+2026-Q4,mail_provider,m:thundermail,22
 2024-Q1,mail_provider,m:tiscali,6
 2024-Q2,mail_provider,m:tiscali,6
 2024-Q3,mail_provider,m:tiscali,6
@@ -890,6 +890,7 @@ period,dim,value,count
 2025-Q4,mail_provider,m:tutanota,1
 2026-Q2,mail_provider,m:tutanota,1
 2026-Q3,mail_provider,m:tutanota,1
+2026-Q4,mail_provider,m:tutanota,1
 2024-Q1,mail_provider,m:verizon,11
 2024-Q2,mail_provider,m:verizon,12
 2024-Q3,mail_provider,m:verizon,19
@@ -925,7 +926,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:virginmedia,5
 2026-Q2,mail_provider,m:virginmedia,3
 2026-Q3,mail_provider,m:virginmedia,9
-2026-Q4,mail_provider,m:virginmedia,12
+2026-Q4,mail_provider,m:virginmedia,13
 2024-Q1,mail_provider,m:vodafone,3
 2024-Q3,mail_provider,m:vodafone,3
 2025-Q1,mail_provider,m:vodafone,5
@@ -979,7 +980,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:yahooemail,136
 2026-Q2,mail_provider,m:yahooemail,101
 2026-Q3,mail_provider,m:yahooemail,145
-2026-Q4,mail_provider,m:yahooemail,92
+2026-Q4,mail_provider,m:yahooemail,95
 2024-Q2,mail_provider,m:yandex,2
 2024-Q3,mail_provider,m:yandex,1
 2024-Q4,mail_provider,m:yandex,5
@@ -1037,7 +1038,7 @@ period,dim,value,count
 2026-Q1,os,os:linux,219
 2026-Q2,os,os:linux,187
 2026-Q3,os,os:linux,218
-2026-Q4,os,os:linux,179
+2026-Q4,os,os:linux,181
 2024-Q1,os,os:macos,83
 2024-Q2,os,os:macos,65
 2024-Q3,os,os:macos,84
@@ -1049,7 +1050,7 @@ period,dim,value,count
 2026-Q1,os,os:macos,200
 2026-Q2,os,os:macos,162
 2026-Q3,os,os:macos,166
-2026-Q4,os,os:macos,142
+2026-Q4,os,os:macos,145
 2024-Q2,os,os:other,1
 2024-Q3,os,os:other,3
 2025-Q1,os,os:other,2
@@ -1059,7 +1060,7 @@ period,dim,value,count
 2026-Q1,os,os:other,80
 2026-Q2,os,os:other,22
 2026-Q3,os,os:other,24
-2026-Q4,os,os:other,13
+2026-Q4,os,os:other,14
 2024-Q1,os,os:windows,348
 2024-Q2,os,os:windows,283
 2024-Q3,os,os:windows,443
@@ -1071,7 +1072,7 @@ period,dim,value,count
 2026-Q1,os,os:windows,1847
 2026-Q2,os,os:windows,1856
 2026-Q3,os,os:windows,2155
-2026-Q4,os,os:windows,1687
+2026-Q4,os,os:windows,1703
 2024-Q1,protocol,proto:caldav,14
 2024-Q2,protocol,proto:caldav,6
 2024-Q3,protocol,proto:caldav,13
@@ -1115,7 +1116,7 @@ period,dim,value,count
 2026-Q1,protocol,proto:imap,209
 2026-Q2,protocol,proto:imap,154
 2026-Q3,protocol,proto:imap,206
-2026-Q4,protocol,proto:imap,182
+2026-Q4,protocol,proto:imap,186
 2024-Q1,protocol,proto:oauth,30
 2024-Q2,protocol,proto:oauth,58
 2024-Q3,protocol,proto:oauth,159
@@ -1160,7 +1161,7 @@ period,dim,value,count
 2026-Q1,tb_version_major,115,23
 2026-Q2,tb_version_major,115,68
 2026-Q3,tb_version_major,115,64
-2026-Q4,tb_version_major,115,43
+2026-Q4,tb_version_major,115,48
 2026-Q1,tb_version_major,128,9
 2026-Q2,tb_version_major,128,12
 2026-Q3,tb_version_major,128,14
@@ -1220,7 +1221,7 @@ period,dim,value,count
 2026-Q4,tb_version_major,152,2
 2026-Q2,tb_version_major,153,5
 2026-Q3,tb_version_major,153,735
-2026-Q4,tb_version_major,153,514
+2026-Q4,tb_version_major,153,516
 2026-Q3,tb_version_major,154,246
 2026-Q4,tb_version_major,154,7
 2026-Q1,tb_version_major,155,1
@@ -1235,8 +1236,8 @@ period,dim,value,count
 2026-Q2,tb_version_major,159,1
 2026-Q4,tb_version_major,159,207
 2026-Q4,tb_version_major,160,167
-2026-Q4,tb_version_major,161,126
-2026-Q4,tb_version_major,162,10
+2026-Q4,tb_version_major,161,129
+2026-Q4,tb_version_major,162,19
 2026-Q4,tb_version_major,163,1
 2026-Q3,tb_version_major,170,1
 2026-Q3,tb_version_major,176,1
@@ -1251,4 +1252,4 @@ period,dim,value,count
 2026-Q1,total,all,2834
 2026-Q2,total,all,2296
 2026-Q3,total,all,2651
-2026-Q4,total,all,2071
+2026-Q4,total,all,2093
