@@ -5,18 +5,18 @@ title: Thunderbird Android Report - 2026-12
 
 # Thunderbird Android Report - 2026-12
 
-*Last updated: 2026-12-12T08:13:32.292592*
+*Last updated: 2026-12-12T09:11:35.156276*
 
 ## Summary
 
 | Date | Num Questions | Num Solved | Solved Percentage | Num Ignored | Ignored Percentage | Synthetic Solved By Random Contributors | Synthetic Solved By Random Contributors Percentage | Synthetic Solved By Trusted Contributors | Synthetic Solved By Trusted Contributors Percentage | Synthetic Solved Rate |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12 | 18 | 4 | 22 | 1 | 6 | 0 | 0 | 11 | 61 | 83 |
+| 2026-12 | 20 | 4 | 20 | 2 | 10 | 1 | 5 | 11 | 55 | 75 |
 
 ## Details
 
 | Date | Question Ids Question Creator Answered Last | Question Ids Trusted Contributor Answered Last | Question Ids Random Contributor Answered Last |
 | --- | --- | --- | --- |
-| 2026-12 | [1621772](https://support.mozilla.org/questions/1621772 "Unable to send from Thunderbird on Android using roadrunner email"); [1622332](https://support.mozilla.org/questions/1622332 "How can I stop TB from loading old, read messages into my unified inbox?") | [1621145](https://support.mozilla.org/questions/1621145 "Conversation style messages on android"); [1621338](https://support.mozilla.org/questions/1621338 "Non partono le mail"); [1621360](https://support.mozilla.org/questions/1621360 "Non riesco ad inviare le msil"); [1621595](https://support.mozilla.org/questions/1621595 "I need to open my Thunderbird account and I cannot open the portal"); [1621819](https://support.mozilla.org/questions/1621819 "Outlook is not authindncated on thunderbird"); [1621990](https://support.mozilla.org/questions/1621990 "Ich kann keine Emails senden und empfangen"); [1622178](https://support.mozilla.org/questions/1622178 "Thunderbird for Android has a bug."); [1622325](https://support.mozilla.org/questions/1622325 "Messages from Microsoft disappear"); [1622371](https://support.mozilla.org/questions/1622371 "The ＂more options＂ three dots beside an emails do nothing so I can't forward mes"); [1622508](https://support.mozilla.org/questions/1622508 "Como adicionar uma assinatura em HTML no Thunderbird para Android?"); [1622542](https://support.mozilla.org/questions/1622542 "TOP TIER UX!!!") |  |
+| 2026-12 | [1621772](https://support.mozilla.org/questions/1621772 "Unable to send from Thunderbird on Android using roadrunner email"); [1622332](https://support.mozilla.org/questions/1622332 "How can I stop TB from loading old, read messages into my unified inbox?") | [1621145](https://support.mozilla.org/questions/1621145 "Conversation style messages on android"); [1621338](https://support.mozilla.org/questions/1621338 "Non partono le mail"); [1621360](https://support.mozilla.org/questions/1621360 "Non riesco ad inviare le msil"); [1621595](https://support.mozilla.org/questions/1621595 "I need to open my Thunderbird account and I cannot open the portal"); [1621819](https://support.mozilla.org/questions/1621819 "Outlook is not authindncated on thunderbird"); [1621990](https://support.mozilla.org/questions/1621990 "Ich kann keine Emails senden und empfangen"); [1622178](https://support.mozilla.org/questions/1622178 "Thunderbird for Android has a bug."); [1622325](https://support.mozilla.org/questions/1622325 "Messages from Microsoft disappear"); [1622371](https://support.mozilla.org/questions/1622371 "The ＂more options＂ three dots beside an emails do nothing so I can't forward mes"); [1622508](https://support.mozilla.org/questions/1622508 "Como adicionar uma assinatura em HTML no Thunderbird para Android?"); [1622542](https://support.mozilla.org/questions/1622542 "TOP TIER UX!!!") | 1623030 |
 
 [Back to Dashboard](/)
