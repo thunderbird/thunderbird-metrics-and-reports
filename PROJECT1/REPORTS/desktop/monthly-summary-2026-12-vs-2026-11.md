@@ -15,7 +15,7 @@ _For **engineering**: the support signals worth investigating this month vs last
 
 | | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 802 | 281 | ▼ -521 (-65%) |
+| Support questions (load) | 802 | 287 | ▼ -515 (-64%) |
 | Version × cause spikes flagged | 6 | 2 | ▼ -4 |
 | — of which **new** regressions | 0 | 0 | ▬ 0 |
 | Cause-level surges flagged | 1 | 0 | ▼ -1 |
@@ -31,7 +31,7 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 | Signal | When | Version × Cause | Qs | Lift | Served | Example questions |
 |:--|:--|:--|--:|--:|:--|:--|
 | ↗ spreading | 2026-12-08 | v161 × proto:imap | 4 | 5.0× | 75% ans · 2.4h | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") |
-| ↗ spreading | 2026-12-04 | v161 × m:microsoftemail | 4 | 4.0× | 75% ans · 7.7h | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
+| ↗ spreading | 2026-12-04 | v161 × m:microsoftemail | 4 | 4.1× | 75% ans · 7.7h | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
 
 ## What moved
 
@@ -39,9 +39,9 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 
 | Cause clusters (provider / protocol / AV / feature) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| m:gmail | 85 | 20 | ▼ -65 (-76%) |
-| proto:imap | 82 | 23 | ▼ -59 (-72%) |
-| proto:smtp | 51 | 15 | ▼ -36 (-71%) |
+| m:gmail | 85 | 23 | ▼ -62 (-73%) |
+| proto:imap | 82 | 25 | ▼ -57 (-70%) |
+| proto:smtp | 51 | 16 | ▼ -35 (-69%) |
 | m:microsoftemail | 53 | 26 | ▼ -27 (-51%) |
 | m:spectrum | 29 | 3 | ▼ -26 (-90%) |
 | proto:pop | 41 | 16 | ▼ -25 (-61%) |
@@ -56,10 +56,10 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 190 | 80 | ▼ -110 (-58%) |
-| v160 | 158 | 7 | ▼ -151 (-96%) |
+| v153 | 190 | 81 | ▼ -109 (-57%) |
+| v160 | 158 | 9 | ▼ -149 (-94%) |
 | v159 | 158 | 1 | ▼ -157 (-99%) |
-| v161 | 53 | 76 | ▲ +23 (+43%) |
+| v161 | 53 | 77 | ▲ +24 (+45%) |
 | v140 | 34 | 10 | ▼ -24 (-71%) |
 | v115 | 19 | 10 | ▼ -9 (-47%) |
 
@@ -67,8 +67,8 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 646 | 224 | ▼ -422 (-65%) |
-| os:linux | 68 | 33 | ▼ -35 (-51%) |
+| os:windows | 646 | 229 | ▼ -417 (-65%) |
+| os:linux | 68 | 34 | ▼ -34 (-50%) |
 | os:macos | 64 | 17 | ▼ -47 (-73%) |
 | os:android | 9 | 0 | ▼ -9 |
 | os:other | 3 | 2 | ▼ -1 |
@@ -77,15 +77,15 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Topic mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 194 | 64 | ▼ -130 (-67%) |
+| send-and-receive-email | 194 | 67 | ▼ -127 (-65%) |
 | account-management | 75 | 30 | ▼ -45 (-60%) |
 | email-and-messaging | 81 | 23 | ▼ -58 (-72%) |
-| customization | 56 | 25 | ▼ -31 (-55%) |
+| customization | 56 | 26 | ▼ -30 (-54%) |
 | connectivity | 58 | 11 | ▼ -47 (-81%) |
-| passwords-and-sign-in | 37 | 15 | ▼ -22 (-59%) |
+| passwords-and-sign-in | 37 | 16 | ▼ -21 (-57%) |
 
 ---
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-12 08:06 UTC_
+_Last updated: 2026-12-12 20:05 UTC_
