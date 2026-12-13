@@ -176,7 +176,7 @@ period,dim,value,count
 2026-Q1,feature,feat:attachments,46
 2026-Q2,feature,feat:attachments,35
 2026-Q3,feature,feat:attachments,63
-2026-Q4,feature,feat:attachments,124
+2026-Q4,feature,feat:attachments,125
 2024-Q1,feature,feat:calendar,63
 2024-Q2,feature,feat:calendar,71
 2024-Q3,feature,feat:calendar,124
@@ -260,7 +260,7 @@ period,dim,value,count
 2026-Q1,feature,feat:printing,15
 2026-Q2,feature,feat:printing,14
 2026-Q3,feature,feat:printing,49
-2026-Q4,feature,feat:printing,9
+2026-Q4,feature,feat:printing,10
 2024-Q1,feature,feat:search,40
 2024-Q2,feature,feat:search,29
 2024-Q3,feature,feat:search,65
@@ -414,7 +414,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:alice_it,4
 2026-Q2,mail_provider,m:alice_it,4
 2026-Q3,mail_provider,m:alice_it,21
-2026-Q4,mail_provider,m:alice_it,6
+2026-Q4,mail_provider,m:alice_it,7
 2024-Q1,mail_provider,m:att,9
 2024-Q2,mail_provider,m:att,38
 2024-Q3,mail_provider,m:att,34
@@ -450,7 +450,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:bigpond,3
 2026-Q2,mail_provider,m:bigpond,3
 2026-Q3,mail_provider,m:bigpond,4
-2026-Q4,mail_provider,m:bigpond,3
+2026-Q4,mail_provider,m:bigpond,4
 2024-Q1,mail_provider,m:bluewin,1
 2024-Q4,mail_provider,m:bluewin,2
 2025-Q1,mail_provider,m:bluewin,1
@@ -584,7 +584,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:gmail,265
 2026-Q2,mail_provider,m:gmail,205
 2026-Q3,mail_provider,m:gmail,214
-2026-Q4,mail_provider,m:gmail,205
+2026-Q4,mail_provider,m:gmail,206
 2024-Q1,mail_provider,m:gmx,2
 2024-Q2,mail_provider,m:gmx,4
 2024-Q3,mail_provider,m:gmx,12
@@ -694,7 +694,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:microsoftemail,216
 2026-Q2,mail_provider,m:microsoftemail,191
 2026-Q3,mail_provider,m:microsoftemail,156
-2026-Q4,mail_provider,m:microsoftemail,140
+2026-Q4,mail_provider,m:microsoftemail,141
 2024-Q1,mail_provider,m:onecom,2
 2024-Q2,mail_provider,m:onecom,2
 2024-Q3,mail_provider,m:onecom,4
@@ -1038,7 +1038,7 @@ period,dim,value,count
 2026-Q1,os,os:linux,219
 2026-Q2,os,os:linux,187
 2026-Q3,os,os:linux,218
-2026-Q4,os,os:linux,187
+2026-Q4,os,os:linux,190
 2024-Q1,os,os:macos,83
 2024-Q2,os,os:macos,65
 2024-Q3,os,os:macos,84
@@ -1072,7 +1072,7 @@ period,dim,value,count
 2026-Q1,os,os:windows,1847
 2026-Q2,os,os:windows,1856
 2026-Q3,os,os:windows,2155
-2026-Q4,os,os:windows,1733
+2026-Q4,os,os:windows,1737
 2024-Q1,protocol,proto:caldav,14
 2024-Q2,protocol,proto:caldav,6
 2024-Q3,protocol,proto:caldav,13
@@ -1161,7 +1161,7 @@ period,dim,value,count
 2026-Q1,tb_version_major,115,23
 2026-Q2,tb_version_major,115,68
 2026-Q3,tb_version_major,115,64
-2026-Q4,tb_version_major,115,48
+2026-Q4,tb_version_major,115,49
 2026-Q1,tb_version_major,128,9
 2026-Q2,tb_version_major,128,12
 2026-Q3,tb_version_major,128,14
@@ -1221,7 +1221,7 @@ period,dim,value,count
 2026-Q4,tb_version_major,152,2
 2026-Q2,tb_version_major,153,5
 2026-Q3,tb_version_major,153,735
-2026-Q4,tb_version_major,153,523
+2026-Q4,tb_version_major,153,525
 2026-Q3,tb_version_major,154,246
 2026-Q4,tb_version_major,154,7
 2026-Q1,tb_version_major,155,1
@@ -1235,9 +1235,9 @@ period,dim,value,count
 2026-Q4,tb_version_major,158,187
 2026-Q2,tb_version_major,159,1
 2026-Q4,tb_version_major,159,207
-2026-Q4,tb_version_major,160,169
+2026-Q4,tb_version_major,160,170
 2026-Q4,tb_version_major,161,130
-2026-Q4,tb_version_major,162,37
+2026-Q4,tb_version_major,162,39
 2026-Q4,tb_version_major,163,1
 2026-Q3,tb_version_major,170,1
 2026-Q3,tb_version_major,176,1
@@ -1252,4 +1252,4 @@ period,dim,value,count
 2026-Q1,total,all,2834
 2026-Q2,total,all,2296
 2026-Q3,total,all,2651
-2026-Q4,total,all,2131
+2026-Q4,total,all,2138
