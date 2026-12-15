@@ -815,6 +815,7 @@ period,dim,value,count
 2026-11-09,os,os:android,5
 2026-11-16,os,os:android,2
 2026-11-23,os,os:android,2
+2026-12-14,os,os:android,1
 2026-06-22,os,os:linux,22
 2026-06-29,os,os:linux,16
 2026-07-06,os,os:linux,6
@@ -866,7 +867,7 @@ period,dim,value,count
 2026-11-23,os,os:macos,14
 2026-11-30,os,os:macos,9
 2026-12-07,os,os:macos,9
-2026-12-14,os,os:macos,1
+2026-12-14,os,os:macos,2
 2026-06-22,os,os:other,3
 2026-06-29,os,os:other,6
 2026-07-06,os,os:other,1
@@ -912,7 +913,7 @@ period,dim,value,count
 2026-11-23,os,os:windows,140
 2026-11-30,os,os:windows,140
 2026-12-07,os,os:windows,127
-2026-12-14,os,os:windows,32
+2026-12-14,os,os:windows,39
 2026-06-22,protocol,proto:caldav,1
 2026-07-06,protocol,proto:caldav,1
 2026-07-20,protocol,proto:caldav,2
@@ -1245,7 +1246,7 @@ period,dim,value,count
 2026-11-23,tb_version_major,153,45
 2026-11-30,tb_version_major,153,48
 2026-12-07,tb_version_major,153,42
-2026-12-14,tb_version_major,153,9
+2026-12-14,tb_version_major,153,11
 2026-07-27,tb_version_major,154,2
 2026-08-03,tb_version_major,154,1
 2026-08-17,tb_version_major,154,63
@@ -1316,10 +1317,10 @@ period,dim,value,count
 2026-11-23,tb_version_major,161,40
 2026-11-30,tb_version_major,161,63
 2026-12-07,tb_version_major,161,25
-2026-12-14,tb_version_major,161,2
+2026-12-14,tb_version_major,161,3
 2026-11-30,tb_version_major,162,2
 2026-12-07,tb_version_major,162,39
-2026-12-14,tb_version_major,162,15
+2026-12-14,tb_version_major,162,19
 2026-11-23,tb_version_major,163,1
 2026-08-24,tb_version_major,170,1
 2026-08-24,tb_version_major,176,1
@@ -1348,4 +1349,4 @@ period,dim,value,count
 2026-11-23,total,all,172
 2026-11-30,total,all,172
 2026-12-07,total,all,163
-2026-12-14,total,all,37
+2026-12-14,total,all,48
