@@ -15,7 +15,7 @@ _For **engineering**: the support signals worth investigating this month vs last
 
 | | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 802 | 347 | ▼ -455 (-57%) |
+| Support questions (load) | 802 | 358 | ▼ -444 (-55%) |
 | Version × cause spikes flagged | 6 | 2 | ▼ -4 |
 | — of which **new** regressions | 0 | 0 | ▬ 0 |
 | Cause-level surges flagged | 1 | 0 | ▼ -1 |
@@ -30,7 +30,7 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 
 | Signal | When | Version × Cause | Qs | Lift | Served | Example questions |
 |:--|:--|:--|--:|--:|:--|:--|
-| ↗ spreading | 2026-12-08 | v161 × proto:imap | 4 | 5.0× | 75% ans · 2.4h | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") |
+| ↗ spreading | 2026-12-08 | v161 × proto:imap | 4 | 5.1× | 75% ans · 2.4h | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") |
 | ↗ spreading | 2026-12-04 | v161 × m:microsoftemail | 4 | 4.0× | 75% ans · 7.7h | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
 
 ## What moved
@@ -56,31 +56,31 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 190 | 95 | ▼ -95 (-50%) |
+| v153 | 190 | 97 | ▼ -93 (-49%) |
 | v160 | 158 | 11 | ▼ -147 (-93%) |
 | v159 | 158 | 1 | ▼ -157 (-99%) |
-| v161 | 53 | 79 | ▲ +26 (+49%) |
-| v162 | 1 | 55 | ▲ +54 |
+| v161 | 53 | 80 | ▲ +27 (+51%) |
+| v162 | 1 | 59 | ▲ +58 |
 | v140 | 34 | 13 | ▼ -21 (-62%) |
 
 ### Operating-system mix
 
 | Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 646 | 278 | ▼ -368 (-57%) |
+| os:windows | 646 | 285 | ▼ -361 (-56%) |
 | os:linux | 68 | 43 | ▼ -25 (-37%) |
-| os:macos | 64 | 18 | ▼ -46 (-72%) |
-| os:android | 9 | 0 | ▼ -9 |
+| os:macos | 64 | 19 | ▼ -45 (-70%) |
+| os:android | 9 | 1 | ▼ -8 |
 | os:other | 3 | 2 | ▼ -1 |
 
 ### Topic mix
 
 | Topic mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 194 | 86 | ▼ -108 (-56%) |
-| email-and-messaging | 81 | 30 | ▼ -51 (-63%) |
-| account-management | 75 | 33 | ▼ -42 (-56%) |
-| customization | 56 | 32 | ▼ -24 (-43%) |
+| send-and-receive-email | 194 | 90 | ▼ -104 (-54%) |
+| email-and-messaging | 81 | 31 | ▼ -50 (-62%) |
+| account-management | 75 | 35 | ▼ -40 (-53%) |
+| customization | 56 | 33 | ▼ -23 (-41%) |
 | connectivity | 58 | 12 | ▼ -46 (-79%) |
 | passwords-and-sign-in | 37 | 18 | ▼ -19 (-51%) |
 
@@ -88,4 +88,4 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-15 08:06 UTC_
+_Last updated: 2026-12-15 20:08 UTC_
