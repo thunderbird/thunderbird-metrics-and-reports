@@ -1,22 +1,24 @@
 ---
 layout: base
-title: Desktop Engineering Support Summary — November 2026
+title: Desktop Engineering Support Summary — December 2026
 ---
 
 # Thunderbird Desktop — Monthly Engineering Support Summary
 
-## November 2026 vs October 2026
+## December 2026 vs November 2026
 
 _For **engineering**: the support signals worth investigating this month vs last — flagged incidents, moving cause clusters, and release adoption. (Community/support-ops KPIs — answered & solved rates, response time — are a separate upcoming report.) Non-AI: regex + traditional stats._
 
+> ⚠️ **December 2026 is in progress** — data through day 15 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
+
 ## Headline
 
-| | October 2026 | November 2026 | Change |
+| | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 1030 | 802 | ▼ -228 (-22%) |
-| Version × cause spikes flagged | 15 | 6 | ▼ -9 |
-| — of which **new** regressions | 2 | 0 | ▼ -2 |
-| Cause-level surges flagged | 3 | 1 | ▼ -2 |
+| Support questions (load) | 802 | 347 | ▼ -455 (-57%) |
+| Version × cause spikes flagged | 6 | 2 | ▼ -4 |
+| — of which **new** regressions | 0 | 0 | ▬ 0 |
+| Cause-level surges flagged | 1 | 0 | ▼ -1 |
 
 ## 🚨 Incidents to investigate
 
@@ -28,74 +30,62 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 
 | Signal | When | Version × Cause | Qs | Lift | Served | Example questions |
 |:--|:--|:--|--:|--:|:--|:--|
-| ↗ spreading | 2026-11-01 | v159 × feat:calendar | 4 | 9.1× | ⚠️ 25% ans · 0.5h | [1615309](https://support.mozilla.org/questions/1615309 "When I create an event in the Thunderbird calendar and enter text in the “Detail") [1615363](https://support.mozilla.org/questions/1615363 "TB 159 - Graph Calendar not automatically detected on account setup") [1615397](https://support.mozilla.org/questions/1615397 "Make Calendar Notification Window AlwaysOnTop") [1615399](https://support.mozilla.org/questions/1615399 "＂Thunderbird＂ access to Calendar functions are NOT FUNCTIONING at all. Thanks fo") |
-| ↗ spreading | 2026-11-15 | v153 × proto:smtp | 4 | 7.0× | 75% ans · 1.9h | [1618157](https://support.mozilla.org/questions/1618157 "I can receive Thunderbird message but I cannot send.") [1618242](https://support.mozilla.org/questions/1618242 "Email body is not showing in Thundirbird, but is visible in Apple Mail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
-| ↗ spreading | 2026-11-21 | v160 × proto:imap | 4 | 6.5× | 75% ans · 23.1h | [1619242](https://support.mozilla.org/questions/1619242 "Incoming emails are duplicated") [1619318](https://support.mozilla.org/questions/1619318 "problem with deleted items") [1619329](https://support.mozilla.org/questions/1619329 "Cannot setup Cogeco email in Thunderbird....error ＂cannot find server＂ all setti") [1619368](https://support.mozilla.org/questions/1619368 "Deletes and moves of e-mail messages from IMAP-inbox not synced to server") |
-| ↗ spreading | 2026-11-10 | v153 × m:gmail | 5 | 6.0× | ⚠️ 40% ans · 2.0h | [1617146](https://support.mozilla.org/questions/1617146 "I have one email that will not allow other emails to forward to it (inbox doesn'") [1617152](https://support.mozilla.org/questions/1617152 "Thunderbird cannot send emails from multiple accounts – SMTP timeouts and OAuth2") [1617168](https://support.mozilla.org/questions/1617168 "email scomparse") [1617219](https://support.mozilla.org/questions/1617219 "missing emails") [1617255](https://support.mozilla.org/questions/1617255 "su un PC non scarico più la posta di una casella Aruba e di una casella Gmail") |
-| ↗ spreading | 2026-11-15 | v153 × proto:imap | 4 | 4.1× | 100% ans · 1.2h | [1618159](https://support.mozilla.org/questions/1618159 "Error on login to server") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618320](https://support.mozilla.org/questions/1618320 "Reordering accounts in left pane; non-GUI method feasible?") [1618325](https://support.mozilla.org/questions/1618325 "New Outlook.com account – SMTP OAuth2 fails with “SmtpClientAuthentication is di") |
-| ↗ spreading | 2026-11-05 | v159 × m:gmail | 4 | 3.1× | 75% ans · 8.4h | [1616042](https://support.mozilla.org/questions/1616042 "How do I unsync my old email account that no longer exists from Thunderbird?") [1616054](https://support.mozilla.org/questions/1616054 "About the Gmail Data Transfer to Thunderbird") [1616142](https://support.mozilla.org/questions/1616142 "Google Caldav: Microsoft meeting notices stored locally but not on Google calend") [1616165](https://support.mozilla.org/questions/1616165 "One email account will not open.") |
-
-### Cause-level surges — provider / protocol / AV / feature (any version)
-
-Version-agnostic (a provider outage spans versions), vs a trailing-month baseline.
-
-| Cause | Qs | Served | vs baseline | Rise | Example questions |
-|:--|--:|:--|--:|:--|:--|
-| m:thundermail | 8 | 75% ans · 8.9h | 2.5 | 3.2× | [1615316](https://support.mozilla.org/questions/1615316 "Folders disappear (bug2087454)") [1616030](https://support.mozilla.org/questions/1616030 "How to add an additional e-dress to my Thundermail account.") [1616772](https://support.mozilla.org/questions/1616772 "Thunderbird / Thundermail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618778](https://support.mozilla.org/questions/1618778 "I installed Thunderbird without Thundermail account. Now I'm locked out of my em") +3 |
+| ↗ spreading | 2026-12-08 | v161 × proto:imap | 4 | 5.0× | 75% ans · 2.4h | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") |
+| ↗ spreading | 2026-12-04 | v161 × m:microsoftemail | 4 | 4.0× | 75% ans · 7.7h | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
 
 ## What moved
 
 ### Cause clusters (provider / protocol / AV / feature)
 
-| Cause clusters (provider / protocol / AV / feature) | October 2026 | November 2026 | Change |
+| Cause clusters (provider / protocol / AV / feature) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| feat:attachments | 107 | 11 | ▼ -96 (-90%) |
-| m:yahooemail | 53 | 28 | ▼ -25 (-47%) |
-| m:att | 28 | 5 | ▼ -23 (-82%) |
-| m:spectrum | 8 | 29 | ▲ +21 |
-| proto:smtp | 36 | 51 | ▲ +15 (+42%) |
-| proto:pop | 55 | 41 | ▼ -14 (-25%) |
-| proto:oauth | 32 | 18 | ▼ -14 (-44%) |
-| feat:addressbook | 23 | 11 | ▼ -12 (-52%) |
+| proto:imap | 82 | 26 | ▼ -56 (-68%) |
+| m:gmail | 85 | 30 | ▼ -55 (-65%) |
+| proto:smtp | 51 | 20 | ▼ -31 (-61%) |
+| m:spectrum | 29 | 3 | ▼ -26 (-90%) |
+| proto:pop | 41 | 17 | ▼ -24 (-59%) |
+| m:microsoftemail | 53 | 32 | ▼ -21 (-40%) |
+| feat:calendar | 24 | 7 | ▼ -17 (-71%) |
+| proto:oauth | 18 | 6 | ▼ -12 (-67%) |
 
 ### 🆕 New cause clusters (first appearance ever)
 
-_None — every cause cluster in November 2026 has appeared in a prior month._
+_None — every cause cluster in December 2026 has appeared in a prior month._
 
 ### Release adoption (version mix)
 
-| Release adoption (version mix) | October 2026 | November 2026 | Change |
+| Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 251 | 190 | ▼ -61 (-24%) |
-| v157 | 262 | 4 | ▼ -258 (-98%) |
-| v159 | 48 | 158 | ▲ +110 (+229%) |
-| v158 | 169 | 16 | ▼ -153 (-91%) |
-| v160 | 2 | 158 | ▲ +156 |
-| v140 | 43 | 34 | ▼ -9 (-21%) |
+| v153 | 190 | 95 | ▼ -95 (-50%) |
+| v160 | 158 | 11 | ▼ -147 (-93%) |
+| v159 | 158 | 1 | ▼ -157 (-99%) |
+| v161 | 53 | 79 | ▲ +26 (+49%) |
+| v162 | 1 | 55 | ▲ +54 |
+| v140 | 34 | 13 | ▼ -21 (-62%) |
 
 ### Operating-system mix
 
-| Operating-system mix | October 2026 | November 2026 | Change |
+| Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 848 | 646 | ▼ -202 (-24%) |
-| os:linux | 83 | 68 | ▼ -15 (-18%) |
-| os:macos | 66 | 64 | ▼ -2 (-3%) |
-| os:android | 8 | 9 | ▲ +1 |
-| os:other | 9 | 3 | ▼ -6 |
+| os:windows | 646 | 278 | ▼ -368 (-57%) |
+| os:linux | 68 | 43 | ▼ -25 (-37%) |
+| os:macos | 64 | 18 | ▼ -46 (-72%) |
+| os:android | 9 | 0 | ▼ -9 |
+| os:other | 3 | 2 | ▼ -1 |
 
 ### Topic mix
 
-| Topic mix | October 2026 | November 2026 | Change |
+| Topic mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 246 | 194 | ▼ -52 (-21%) |
-| attachments | 183 | 12 | ▼ -171 (-93%) |
-| email-and-messaging | 88 | 81 | ▼ -7 (-8%) |
-| customization | 90 | 56 | ▼ -34 (-38%) |
-| account-management | 38 | 75 | ▲ +37 (+97%) |
-| connectivity | 39 | 58 | ▲ +19 (+49%) |
+| send-and-receive-email | 194 | 86 | ▼ -108 (-56%) |
+| email-and-messaging | 81 | 30 | ▼ -51 (-63%) |
+| account-management | 75 | 33 | ▼ -42 (-56%) |
+| customization | 56 | 32 | ▼ -24 (-43%) |
+| connectivity | 58 | 12 | ▼ -46 (-79%) |
+| passwords-and-sign-in | 37 | 18 | ▼ -19 (-51%) |
 
 ---
 
-_Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · November 2026 vs October 2026._
+_Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-14 20:05 UTC_
+_Last updated: 2026-12-15 08:06 UTC_
