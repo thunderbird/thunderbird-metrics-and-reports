@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Android support spikes"
 
 # December 2026: Thunderbird Android support spikes
 
-Executive summary for 2026-12. It covers 21 Thunderbird Android support questions. The tool wrote this page on 2026-12-14 07:22 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 23 Thunderbird Android support questions. The tool wrote this page on 2026-12-15 07:12 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -38,14 +38,14 @@ December 2026 is still in progress. The counts will grow.
 | version×cause (a release caused the problem) | 0 | 0 | 0 |
 | cause-level (mail host, protocol, antivirus, feature) | 0 | 0 | 0 |
 
-December 2026 holds 21 questions, about 2 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
+December 2026 holds 23 questions, about 2 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
 
-Only 5% of the December 2026 questions carry a Thunderbird version. The version×cause detector therefore cannot fire. Read its zero as missing data, not as a clean result.
+Only 4% of the December 2026 questions carry a Thunderbird version. The version×cause detector therefore cannot fire. Read its zero as missing data, not as a clean result.
 
 Three more numbers for context:
 
-- Volume: 21 questions. 7 of them (33%) carry a cause tag. The count per day was `▃▅▃▅▃▃▅▆█▁▁▅▃▃`, one block per day from December 1 to December 14.
-- Answers: 19 of the 21 questions (90%) got an answer from somebody other than the person who asked. The middle time to the first answer was 5.7 hours.
+- Volume: 23 questions. 8 of them (35%) carry a cause tag. The count per day was `▃▅▃▅▃▃▅▆█▁▁▅▃▆`, one block per day from December 1 to December 14.
+- Answers: 22 of the 23 questions (96%) got an answer from somebody other than the person who asked. The middle time to the first answer was 4.6 hours.
 - Release-adoption version spikes: 0. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
@@ -106,6 +106,7 @@ The mail hosts named most often were:
 | m:gmail | 2 | `▁▁▁▁▁▁█▁█▁▁▁▁▁` |
 | m:spectrum | 1 | `▁▁▁█▁▁▁▁▁▁▁▁▁▁` |
 | m:microsoftemail | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁` |
+| m:vodafone | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█` |
 
 The Thunderbird features named most often were:
 
@@ -124,7 +125,7 @@ The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:android | 18 | `▃▆▁▆▃▁▆██▁▁▆▃▃` |
+| os:android | 20 | `▃▆▁▆▃▁▆██▁▁▆▃█` |
 | os:macos | 1 | `▁▁█▁▁▁▁▁▁▁▁▁▁▁` |
 
 
