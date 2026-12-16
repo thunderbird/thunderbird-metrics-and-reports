@@ -5,12 +5,12 @@ title: MONTHLY: Thunderbird Desktop — Support Spike Report
 
 # MONTHLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2025-01 … 2026-12 · **monthly** grain · trailing 24 months · 25142 questions · no AI (regex + traditional stats)_
+_Generated 2025-01 … 2026-12 · **monthly** grain · trailing 24 months · 25152 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 25142 questions, 1047.6/month avg
-- **Answered (non-creator):** 20140/25142 (80%)
+- **Volume:** 25152 questions, 1048.0/month avg
+- **Answered (non-creator):** 20146/25152 (80%)
 - **First-answer time (median):** 3.3h (p25 0.9h / p75 11.8h)
-- **Total volume trend:** `█▇▆▆▆▅▇▇▆▆▅▅▅▅▅▄▄▄▄▅▅▅▄▂`
+- **Total volume trend:** `█▇▆▆▆▅▇▇▆▆▅▅▅▅▅▄▄▄▄▅▅▅▄▃`
 
 > ⏱ **Reading spike timing:** a spike dates when users **piled in** — a *lagging* signal, usually days after an incident's onset and often near its resolution (e.g. the Jun 2023 Libero outage began ~Jun 14; the questions spiked Jun 19). Treat these as pain-cluster / triage signals, **not** real-time incident detection.
 
@@ -60,7 +60,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | **4.3×** | 2026-03 | m:gmx | 15 | 87% ans · 11.2h | 3.5 | [1568896](https://support.mozilla.org/questions/1568896 "Do I need GMX-TopMail or works Thunderbird with FreeMail too?") [1569586](https://support.mozilla.org/questions/1569586 "Ich kann auf meinem Computer keine Mails mehr empfangen , auf dem Handy geht es.") [1569730](https://support.mozilla.org/questions/1569730 "After authenticating one Yahoo account (Oauth2), my second Yahoo account has bec") [1570170](https://support.mozilla.org/questions/1570170 "Cannot Link To My Email Server.....") [1570366](https://support.mozilla.org/questions/1570366 "J'ai déjà un mail gmx , ＂andre.et@gmx.fr＂ est-ce cette adresse qui est crypter ?") [1570603](https://support.mozilla.org/questions/1570603 "problem to add account gmx email") +9 · [explore ↗](explorer.html#grain=monthly&cause=m:gmx&period=2026-03) | `▃▂▂▁▁▁▁▂▃▂▁▅▂▃█▃▂▂▃▁▃▃▂▁` |
 | **3.2×** | 2026-08 | m:spectrum | 34 | 85% ans · 5.1h | 10.5 | [1596316](https://support.mozilla.org/questions/1596316 "Thunderbird 1 of 7  email account stopped working from the Provider Spectrum and") [1596807](https://support.mozilla.org/questions/1596807 "Receiving, deleting, and sending messages is extremely slow for 1 of 2 users on ") [1597319](https://support.mozilla.org/questions/1597319 "thunderbird not able to access mail.twc.com") [1597495](https://support.mozilla.org/questions/1597495 "NO longer have Spectrum as email provider but need to preserve emails .") [1597964](https://support.mozilla.org/questions/1597964 "Roadrunner / TWC IMAP settings") [1597972](https://support.mozilla.org/questions/1597972 "Thunderbird tells me that the spectrum servers won't accept my password") +28 · [explore ↗](explorer.html#grain=monthly&cause=m:spectrum&period=2026-08) | `▃▄▃▃▃▃▃▄▄▂▄▃▃▄▂▂▅▅▂█▆▃▇▂` |
 | **3.2×** | 2026-11 | m:thundermail | 8 | 75% ans · 8.9h | 2.5 | [1615316](https://support.mozilla.org/questions/1615316 "Folders disappear (bug2087454)") [1616030](https://support.mozilla.org/questions/1616030 "How to add an additional e-dress to my Thundermail account.") [1616772](https://support.mozilla.org/questions/1616772 "Thunderbird / Thundermail") [1618251](https://support.mozilla.org/questions/1618251 "Ogni volta che apro Thunderbird con più finestre aperte, si blocca con il menu v") [1618778](https://support.mozilla.org/questions/1618778 "I installed Thunderbird without Thundermail account. Now I'm locked out of my em") [1620206](https://support.mozilla.org/questions/1620206 "Cannot add new Thundermail account to established Thunderbird installation") +2 · [explore ↗](explorer.html#grain=monthly&cause=m:thundermail&period=2026-11) | `▁▁▁▂▁▂▂▂▂▁▁▁▁▂▂▁▂▁▂▃▅█▇▅` |
-| **3.2×** | 2025-07 | av:norton | 8 | 75% ans · 2.1h | 2.5 | [1521509](https://support.mozilla.org/questions/1521509 "problem with auto renewal with my domain registrar hostgator, adotname, and the ") [1521569](https://support.mozilla.org/questions/1521569 "not working (locked)") [1522509](https://support.mozilla.org/questions/1522509 "Unable to receive e-mails on Thunderbird, I am prompted to enter a password for ") [1523331](https://support.mozilla.org/questions/1523331 "Migrating Thunderbird 140 To A New Windows Computer. SOLVED Norton 360 was causi") [1523343](https://support.mozilla.org/questions/1523343 "Peer certification expiration") [1523519](https://support.mozilla.org/questions/1523519 "email conver to event not working.") +2 · [explore ↗](explorer.html#grain=monthly&cause=av:norton&period=2025-07) | `█▃▄▂▂▂▆▅▃▃▂▂▂▂▂▂▃▂▃▂▄▄▂▁` |
+| **3.2×** | 2025-07 | av:norton | 8 | 75% ans · 2.1h | 2.5 | [1521509](https://support.mozilla.org/questions/1521509 "problem with auto renewal with my domain registrar hostgator, adotname, and the ") [1521569](https://support.mozilla.org/questions/1521569 "not working (locked)") [1522509](https://support.mozilla.org/questions/1522509 "Unable to receive e-mails on Thunderbird, I am prompted to enter a password for ") [1523331](https://support.mozilla.org/questions/1523331 "Migrating Thunderbird 140 To A New Windows Computer. SOLVED Norton 360 was causi") [1523343](https://support.mozilla.org/questions/1523343 "Peer certification expiration") [1523519](https://support.mozilla.org/questions/1523519 "email conver to event not working.") +2 · [explore ↗](explorer.html#grain=monthly&cause=av:norton&period=2025-07) | `█▃▄▂▂▂▆▅▃▃▂▂▂▂▂▂▃▂▃▂▄▄▂▂` |
 | **3.1×** | 2025-01 | feat:encryption | 11 | ⚠️ 45% ans · 7.8h | 3.5 | [1483261](https://support.mozilla.org/questions/1483261 "importing PGP ke") [1484886](https://support.mozilla.org/questions/1484886 "SMIME encryption of subject line") [1485668](https://support.mozilla.org/questions/1485668 "Thunderbird empty message when forwarding if signed with S/MIME") [1485736](https://support.mozilla.org/questions/1485736 "128.6.0esr bug? attempt to edit draft with ＂store draft encrypted＂ enabled erase") [1485819](https://support.mozilla.org/questions/1485819 "Want clarificaton on Primary Password encryption") [1485930](https://support.mozilla.org/questions/1485930 "How to send encrypted emails - how to obtain the keys from signed emails") +5 · [explore ↗](explorer.html#grain=monthly&cause=feat:encryption&period=2025-01) | `█▅▄▄▂▂▄▅▄▂▄▃▃▃▃▃▂▂▁▂▂▂▁▁` |
 | **3.0×** | 2025-09 | feat:spellcheck | 9 | 78% ans · 2.0h | 3.0 | [1533843](https://support.mozilla.org/questions/1533843 "spellingscontrole") [1535003](https://support.mozilla.org/questions/1535003 "Correttore ortografico: malfunzionamento") [1535424](https://support.mozilla.org/questions/1535424 "spell check") [1535922](https://support.mozilla.org/questions/1535922 "I have ＂spellcheck as you type＂ enabled but it quit working recently") [1536034](https://support.mozilla.org/questions/1536034 "Where does Firefox / Thunderbird source their spellcheckers?") [1536113](https://support.mozilla.org/questions/1536113 "Thunderbird 142 and 143 beta. Choosen langauge(s) under Options -- Check Spellin") +3 · [explore ↗](explorer.html#grain=monthly&cause=feat:spellcheck&period=2025-09) | `▃▃▁▂▃▆▄▅█▄▃▁▂▃▃▃▃▃▂▃▃▂▂▄` |
 | **3.0×** | 2025-04 | feat:printing | 24 | 83% ans · 2.8h | 8.0 | [1503165](https://support.mozilla.org/questions/1503165 "How to print out a single Thunderbird calendar event") [1504181](https://support.mozilla.org/questions/1504181 "Printing Calendars from Thunderbird - Team Events with extra data") [1504337](https://support.mozilla.org/questions/1504337 "problemi stampa pdf") [1504385](https://support.mozilla.org/questions/1504385 "no pdf print - the system informs that there is no associated mail program in wi") [1504522](https://support.mozilla.org/questions/1504522 "Attachments to a message will not be printed directly from Thunderbird.") [1504666](https://support.mozilla.org/questions/1504666 "Zugferd   *.PDF Print") +18 · [explore ↗](explorer.html#grain=monthly&cause=feat:printing&period=2025-04) | `▃▂▃▆▂▁▂▂▂▂▂▂▂▂▂▂▂▂▂█▃▁▂▂` |
@@ -71,7 +71,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1278 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃█▄▅▄▃` |
+| v153 | 1281 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃█▄▅▄▃` |
 | v140 | 1150 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▄▅▇█▇▇▃▃▂▂▁` |
 | v150 | 513 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄█▁▂▂▂▁▁▁` |
 | v152 | 383 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▆█▁▁▁▁▁` |
@@ -84,7 +84,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 |:--|--:|:--|
 | m:gmail | 2173 | `█▆▆▆▆▅▆▇▇▆▅▅▅▅▆▅▅▄▅▅▄▆▅▂` |
 | m:microsoftemail | 1656 | `█▇▆▅▅▅▆▆▆▇▅▅▅▆▅▅▆▄▃▄▅▅▄▃` |
-| m:yahooemail | 875 | `▆▃▄▃▃▄▇▆▆▆▇▄▄▇█▅▆▄▅▇█▇▄▃` |
+| m:yahooemail | 876 | `▆▃▄▃▃▄▇▆▆▆▇▄▄▇█▅▆▄▅▇█▇▄▃` |
 | m:spectrum | 317 | `▃▄▃▃▃▃▃▄▄▂▄▃▃▄▂▂▅▅▂█▆▃▇▂` |
 | m:comcast | 305 | `▆▄▅▄▄▃▃█▄▄▆▅▂▃▃▅▄▄▄▄▃▃▃▂` |
 | m:att | 188 | `▅▃▂▂▃▂▅▅▃▂▃▄▂▂▃▂▂▁▂▂▃█▂▁` |
@@ -105,8 +105,8 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | Value | Total | Trend |
 |:--|--:|:--|
 | proto:imap | 1748 | `█▇▅▅▅▄▆▆▅▆▅▄▅▄▅▃▅▄▄▅▅▆▆▂` |
-| proto:pop | 1102 | `█▆▄▅▅▅▆▇▅▆▄▃▅▄▄▄▄▃▅▅▆▆▄▂` |
-| proto:smtp | 1095 | `█▆▆▆▆▄▆█▆▅▅▃▆▅▅▃▄▃▄▅▆▄▆▃` |
+| proto:pop | 1103 | `█▆▄▅▅▅▆▇▅▆▄▃▅▄▄▄▄▃▅▅▆▆▄▃` |
+| proto:smtp | 1096 | `█▆▆▆▆▄▆█▆▅▅▃▆▅▅▃▄▃▄▅▆▄▆▃` |
 | proto:oauth | 415 | `▆▃▄▅▄▃▄▄▄▄▄▃▄▅█▃▄▃▅▅▆▇▅▂` |
 | proto:caldav | 90 | `█▃▃▃▆▅▆▄▃▄▂▃▅▆▃▃▂▃▃▂▃▇▄▁` |
 | proto:carddav | 48 | `▄▂▇▃▂▁▃█▂▃▃▂▂▄▅▄▂▂▂▄▂▁▃▁` |
@@ -116,7 +116,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | Value | Total | Trend |
 |:--|--:|:--|
 | av:bitdefender | 117 | `▃▁▁▁▁▁▁█▂▂▂▁▁▁▂▁▁▁▁▁▂▁▂▁` |
-| av:norton | 80 | `█▃▄▂▂▂▆▅▃▃▂▂▂▂▂▂▃▂▃▂▄▄▂▁` |
+| av:norton | 81 | `█▃▄▂▂▂▆▅▃▃▂▂▂▂▂▂▃▂▃▂▄▄▂▂` |
 | av:avast | 50 | `▅█▄▅▂▁▅▁▁▄▇▂▅▂▂▇▄▄▄▄▄█▂▂` |
 | av:defender | 49 | `▂▅▂▃▃▁▅▅▃▃▃▁▁▂▃▂▆▆▃▃▃▆█▁` |
 | av:mcafee | 38 | `▃▃▃▅▆▃▃▆▅▆▁▁▁▃▃▅▅▃▃▅█▅▅▅` |
@@ -126,7 +126,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 9338 | `▂▂▂▂▂▂▃▃▂▂▂▂▄▇▇▆▆▆▆▇██▆▃` |
+| os:windows | 9348 | `▂▂▂▂▂▂▃▃▂▂▂▂▄▇▇▆▆▆▆▇██▆▃` |
 | os:linux | 1314 | `▅▅▃▄▄▃▃▅▅▄▄▄▆▆▇▅▆▆▆█▆▇▆▄` |
 | os:macos | 965 | `▃▄▃▃▃▂▄▄▄▂▄▂▆▇█▆▆▅▅▆▇▇▇▃` |
 | os:other | 149 | `▁▁▁▁▁▁▁▁▁▁▁▁█▄▂▁▂▃▃▂▂▂▁▁` |
@@ -147,4 +147,4 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 _Notes: spikes detected at **monthly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-monthly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-monthly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-monthly-rollup.csv`._
 
-_Last updated: 2026-12-15 16:41 UTC_
+_Last updated: 2026-12-16 04:32 UTC_

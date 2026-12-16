@@ -5,10 +5,10 @@ title: YEARLY: Thunderbird Desktop — Support Spike Report
 
 # YEARLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2023 … 2026 · **yearly** grain · all history · 52591 questions · no AI (regex + traditional stats)_
+_Generated 2023 … 2026 · **yearly** grain · all history · 52601 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 52591 questions, 13147.8/year avg
-- **Answered (non-creator):** 39919/52591 (76%)
+- **Volume:** 52601 questions, 13150.2/year avg
+- **Answered (non-creator):** 39925/52601 (76%)
 - **First-answer time (median):** 3.5h (p25 1.0h / p75 12.7h)
 - **Total volume trend:** `▆██▆`
 
@@ -88,7 +88,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1278 | `▁▁▁█` |
+| v153 | 1281 | `▁▁▁█` |
 | v140 | 1150 | `▁▁▁█` |
 | v150 | 513 | `▁▁▁█` |
 | v152 | 383 | `▁▁▁█` |
@@ -101,7 +101,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 |:--|--:|:--|
 | m:gmail | 4881 | `▆█▇▅` |
 | m:microsoftemail | 3985 | `▆█▆▅` |
-| m:yahooemail | 1568 | `▅▇▇█` |
+| m:yahooemail | 1569 | `▅▇▇█` |
 | m:comcast | 647 | `▅█▇▅` |
 | m:spectrum | 611 | `▇▇▇█` |
 | m:att | 408 | `▇██▆` |
@@ -122,8 +122,8 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | Value | Total | Trend |
 |:--|--:|:--|
 | proto:imap | 3942 | `▇█▇▅` |
-| proto:pop | 2453 | `▇█▇▆` |
-| proto:smtp | 2452 | `▆█▇▅` |
+| proto:pop | 2454 | `▇█▇▆` |
+| proto:smtp | 2453 | `▆█▇▅` |
 | proto:oauth | 974 | `▅█▅▆` |
 | proto:caldav | 206 | `█▆▆▅` |
 | proto:carddav | 104 | `███▆` |
@@ -133,7 +133,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | Value | Total | Trend |
 |:--|--:|:--|
 | av:bitdefender | 158 | `▃▃█▃` |
-| av:norton | 153 | `▄██▅` |
+| av:norton | 154 | `▄██▅` |
 | av:defender | 139 | `▅█▄▅` |
 | av:avast | 118 | `█▇▅▆` |
 | av:mcafee | 55 | `▄▄▇█` |
@@ -143,7 +143,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 12318 | `▂▂▃█` |
+| os:windows | 12328 | `▂▂▃█` |
 | os:linux | 2358 | `▅▆▅█` |
 | os:macos | 1591 | `▄▄▄█` |
 | os:other | 153 | `▁▁▁█` |
@@ -164,4 +164,4 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 _Notes: spikes detected at **monthly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-monthly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-monthly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-yearly-rollup.csv`._
 
-_Last updated: 2026-12-15 16:41 UTC_
+_Last updated: 2026-12-16 04:33 UTC_
