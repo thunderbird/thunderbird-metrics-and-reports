@@ -5,13 +5,13 @@ title: Thunderbird Android Report - 2026-12
 
 # Thunderbird Android Report - 2026-12
 
-*Last updated: 2026-12-16T21:08:53.766074*
+*Last updated: 2026-12-16T23:07:18.996207*
 
 ## Summary
 
 | Date | Num Questions | Num Solved | Solved Percentage | Num Ignored | Ignored Percentage | Synthetic Solved By Random Contributors | Synthetic Solved By Random Contributors Percentage | Synthetic Solved By Trusted Contributors | Synthetic Solved By Trusted Contributors Percentage | Synthetic Solved Rate |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12 | 25 | 5 | 20 | 2 | 8 | 1 | 4 | 13 | 52 | 72 |
+| 2026-12 | 28 | 5 | 18 | 5 | 18 | 1 | 4 | 13 | 46 | 64 |
 
 ## Details
 
