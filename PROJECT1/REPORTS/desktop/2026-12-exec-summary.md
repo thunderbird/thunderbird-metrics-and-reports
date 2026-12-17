@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Desktop support spikes"
 
 # December 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-12. It covers 368 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-16 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 402 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-17 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -42,16 +42,16 @@ In short: IMAP and Microsoft mail. Both are in [What stands out](#what-stands-ou
 
 Three more numbers for context:
 
-- Volume: 368 questions. 164 of them (45%) carry a cause tag. The count per day was `▇▆█▆▅▃▆▆▆▇▅▄▄▇▅▂`, one block per day from December 1 to December 16.
-- Answers: 277 of the 368 questions (75%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.2 hours.
-- Release-adoption version spikes: 16. Users move to a new release, so the bare counts rise. These are not incidents.
+- Volume: 402 questions. 173 of them (43%) carry a cause tag. The count per day was `▇▆█▆▅▃▆▆▆▇▆▄▄▇▅█▂`, one block per day from December 1 to December 17.
+- Answers: 299 of the 402 questions (74%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.1 hours.
+- Release-adoption version spikes: 17. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
 
 ## What stands out {#what-stands-out}
 
-1. IMAP ([`proto:imap`](explorer.html#grain=monthly&cause=proto:imap&period=2026-12), 1 spike): 26 questions in December, under the monthly bar. It peaked on 2026-12-08 at 5.1 times expected, on Thunderbird 161.
-2. Microsoft mail ([`m:microsoftemail`](explorer.html#grain=monthly&cause=m:microsoftemail&period=2026-12), 1 spike): 32 questions in December, under the monthly bar. It peaked on 2026-12-04 at 4.0 times expected, on Thunderbird 161.
+1. IMAP ([`proto:imap`](explorer.html#grain=monthly&cause=proto:imap&period=2026-12), 1 spike): 27 questions in December, under the monthly bar. It peaked on 2026-12-08 at 5.1 times expected, on Thunderbird 161.
+2. Microsoft mail ([`m:microsoftemail`](explorer.html#grain=monthly&cause=m:microsoftemail&period=2026-12), 1 spike): 35 questions in December, under the monthly bar. It peaked on 2026-12-04 at 4.0 times expected, on Thunderbird 161.
 3. Import and export ([`feat:import_export`](explorer.html#grain=monthly&cause=feat:import_export&period=2026-12), 1 spike): 13 questions in December, under the monthly bar. It peaked in the week of 2026-11-30 at 3.2 times expected, on Thunderbird 153.
 
 ## Two limits of these dates
@@ -69,8 +69,8 @@ Version and cause together:
 
 | Grain | Lift | When | Version × Cause | Questions | Served | Example questions |
 |:--|--:|:--|:--|--:|:--|:--|
-| monthly | 2.5× | 2026-12 | v153 × proto:smtp | 13 | 85% answered, 1.1h | [1620934](https://support.mozilla.org/questions/1620934 "Outgoing email is slow and doesn't always work.") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621423](https://support.mozilla.org/questions/1621423 "My ISP is Optus. My outgoing mail works okay. Change to ISP Starlink. My outgoin") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") [1621951](https://support.mozilla.org/questions/1621951 "Unable to send any messages") [1622027](https://support.mozilla.org/questions/1622027 "Laatste versie van Thunderbird gedownload maar ik kom niet verder fan het introd") +7 |
 | weekly | 2.4× | 2026-11-30 | v153 × proto:smtp | 6 | 100% answered, 1.1h | [1620934](https://support.mozilla.org/questions/1620934 "Outgoing email is slow and doesn't always work.") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621423](https://support.mozilla.org/questions/1621423 "My ISP is Optus. My outgoing mail works okay. Change to ISP Starlink. My outgoin") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") [1621951](https://support.mozilla.org/questions/1621951 "Unable to send any messages") [1622027](https://support.mozilla.org/questions/1622027 "Laatste versie van Thunderbird gedownload maar ik kom niet verder fan het introd") |
+| monthly | 2.4× | 2026-12 | v153 × proto:smtp | 13 | 85% answered, 1.1h | [1620934](https://support.mozilla.org/questions/1620934 "Outgoing email is slow and doesn't always work.") [1621209](https://support.mozilla.org/questions/1621209 "Today - trouble between thunderbird andearthlink.net") [1621423](https://support.mozilla.org/questions/1621423 "My ISP is Optus. My outgoing mail works okay. Change to ISP Starlink. My outgoin") [1621791](https://support.mozilla.org/questions/1621791 "I am trying to learn thunderbird having used outlook most often recently.") [1621951](https://support.mozilla.org/questions/1621951 "Unable to send any messages") [1622027](https://support.mozilla.org/questions/1622027 "Laatste versie van Thunderbird gedownload maar ik kom niet verder fan het introd") +7 |
 | weekly | 2.3× | 2026-12-07 | v161 × proto:imap | 5 | 60% answered, 2.4h | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") [1622444](https://support.mozilla.org/questions/1622444 "FORBIDDEN error on send.tb.pro/ftue (Thunderbird Send setup)") |
 | weekly | 2.3× | 2026-12-07 | v153 × proto:smtp | 5 | 60% answered, 4.6h | [1622235](https://support.mozilla.org/questions/1622235 "Unable to send emails (SMTP Fail) since recent Mozilla update - various hosts") [1622586](https://support.mozilla.org/questions/1622586 "Thunderbird is not sending email via the preferred outgoing server") [1622700](https://support.mozilla.org/questions/1622700 "Does Thunderbird have an error log file to examine") [1623038](https://support.mozilla.org/questions/1623038 "Je ne peux plus envoyer de messages aux adresses gmail.com") [1623260](https://support.mozilla.org/questions/1623260 "Send Message Error - connection to Outgoing Server smtp.gmail.com timed out") |
 
@@ -100,7 +100,7 @@ None.
 </details>
 
 <details markdown="1">
-<summary>Release-adoption version and operating-system spikes (not incidents), 16 rows</summary>
+<summary>Release-adoption version and operating-system spikes (not incidents), 17 rows</summary>
 
 Version and operating system are filters, not causes. A rise in the bare count of one version is release adoption, not a regression. The rows are here for manual checking only.
 
@@ -111,17 +111,18 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | daily | new | 2026-12-04 | tb_version_major | 161 | 13 [1621635](https://support.mozilla.org/questions/1621635 "Cannot download new messages") [1621658](https://support.mozilla.org/questions/1621658 "Re: mobile Thunderbird, long time user's request") | 0.0 |
 | daily | 9.0× | 2026-12-08 | tb_version_major | 161 | 9 [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622273](https://support.mozilla.org/questions/1622273 "Temporarily disable calendar sync when in area where google is blocked") | 1.0 |
 | daily | new | 2026-12-10 | tb_version_major | 162 | 13 [1622623](https://support.mozilla.org/questions/1622623 "Event Reminders for Shared Calendars not popping up in Windows") [1622635](https://support.mozilla.org/questions/1622635 "Thunderbird cannot send emails from my Outlook.com account using OAuth2 SMTP aut") | 0.0 |
-| daily | new | 2026-12-11 | tb_version_major | 162 | 9 [1622819](https://support.mozilla.org/questions/1622819 "How do I reset my primary password?") [1622879](https://support.mozilla.org/questions/1622879 "Thunderbird stopped downloading new eMails") | 0.0 |
+| daily | new | 2026-12-11 | tb_version_major | 162 | 10 [1622819](https://support.mozilla.org/questions/1622819 "How do I reset my primary password?") [1622879](https://support.mozilla.org/questions/1622879 "Thunderbird stopped downloading new eMails") | 0.0 |
 | daily | new | 2026-12-14 | tb_version_major | 162 | 13 [1623294](https://support.mozilla.org/questions/1623294 "how do I change my password in an existing Thunderbird account") [1623295](https://support.mozilla.org/questions/1623295 "特定のPCのThunderbirdの特定のフォルダ内のメッセージ本文の一部が表示されなくなってしまいました。") | 0.0 |
 | daily | new | 2026-12-15 | tb_version_major | 162 | 10 [1623489](https://support.mozilla.org/questions/1623489 "I am moving everyone from my old laptop to my new one and its not working! Help!") [1623494](https://support.mozilla.org/questions/1623494 "How Do I  Disable 'Donate' ads by Mozilla?") | 0.0 |
+| daily | new | 2026-12-16 | tb_version_major | 162 | 18 [1623650](https://support.mozilla.org/questions/1623650 "Mensagem de erro ao baixar os mails de uma conta") [1623693](https://support.mozilla.org/questions/1623693 "messaggi eliminati  e archivio") | 0.0 |
 | monthly | new | 2026-12 | tb_version_major | 160 | 11 [1621399](https://support.mozilla.org/questions/1621399 "Waarom krijg ik niet al mijn mails binnen?") [1621511](https://support.mozilla.org/questions/1621511 "Report Scam False Positive") | 0.0 |
 | monthly | new | 2026-12 | tb_version_major | 161 | 80 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
-| monthly | new | 2026-12 | tb_version_major | 162 | 64 [1621534](https://support.mozilla.org/questions/1621534 "I'm running 162 beta 4, it was open in behind a browser window, I could see the ") [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") | 0.0 |
+| monthly | new | 2026-12 | tb_version_major | 162 | 86 [1621534](https://support.mozilla.org/questions/1621534 "I'm running 162 beta 4, it was open in behind a browser window, I could see the ") [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") | 0.0 |
 | weekly | new | 2026-11-30 | tb_version_major | 161 | 63 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
 | weekly | 9.0× | 2026-11-30 | tb_version_major | 160 | 9 [1620810](https://support.mozilla.org/questions/1620810 "Thunderbird and Windows Sleep") [1620817](https://support.mozilla.org/questions/1620817 "When will you enable an Auto Responder?") | 1.0 |
-| weekly | new | 2026-12-07 | tb_version_major | 162 | 39 [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") [1622481](https://support.mozilla.org/questions/1622481 "forgotten password") | 0.0 |
+| weekly | new | 2026-12-07 | tb_version_major | 162 | 40 [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") [1622481](https://support.mozilla.org/questions/1622481 "forgotten password") | 0.0 |
 | weekly | 50.0× | 2026-12-07 | tb_version_major | 161 | 25 [1622084](https://support.mozilla.org/questions/1622084 "Recovering information from a Firefox profile will not work in Thunderbird becau") [1622093](https://support.mozilla.org/questions/1622093 "emails from 2005") | 0.5 |
-| weekly | new | 2026-12-14 | tb_version_major | 162 | 24 [1623294](https://support.mozilla.org/questions/1623294 "how do I change my password in an existing Thunderbird account") [1623295](https://support.mozilla.org/questions/1623295 "特定のPCのThunderbirdの特定のフォルダ内のメッセージ本文の一部が表示されなくなってしまいました。") | 0.0 |
+| weekly | new | 2026-12-14 | tb_version_major | 162 | 45 [1623294](https://support.mozilla.org/questions/1623294 "how do I change my password in an existing Thunderbird account") [1623295](https://support.mozilla.org/questions/1623295 "特定のPCのThunderbirdの特定のフォルダ内のメッセージ本文の一部が表示されなくなってしまいました。") | 0.0 |
 
 </details>
 
@@ -132,69 +133,70 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v153 | 100 | `█▅▆▃▅▃▆▄▆▄▄▂▄▅▄▂` |
-| v161 | 80 | `▅▃█▇▄▃▄▅▃▂▁▁▁▁▂▁` |
-| v162 | 64 | `▁▁▂▁▁▁▁▂▃█▆▅▄█▆▂` |
-| v140 | 13 | `▁▃▁▃▃▁█▃▁▃▃▁▁▅▃▁` |
-| v115 | 11 | `▁▃▃▁▁▃▃▃▁█▃▁▃▁▁▁` |
-| v160 | 11 | `▁▅▅▅██▁▁▁▁▁█▅▅▁▁` |
+| v153 | 103 | `█▅▆▃▅▃▆▄▆▄▄▂▄▅▄▄▁` |
+| v162 | 86 | `▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▃` |
+| v161 | 80 | `▅▃█▇▄▃▄▅▃▂▁▁▁▁▂▁▁` |
+| v140 | 13 | `▁▃▁▃▃▁█▃▁▃▃▁▁▅▃▁▁` |
+| v115 | 11 | `▁▃▃▁▁▃▃▃▁█▃▁▃▁▁▁▁` |
+| v160 | 11 | `▁▅▅▅██▁▁▁▁▁█▅▅▁▁▁` |
 
 The mail hosts named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| m:microsoftemail | 32 | `▂▅▇█▂▂▄▂▄█▂▂▂▇▁▁` |
-| m:gmail | 30 | `▆▅▁▅▃▁▆█▅▃▆▆█▅▁▁` |
-| m:yahooemail | 19 | `▁▁▆▆▆▁▆▃▆█▆▁▃▃▃▁` |
-| m:thundermail | 6 | `▁▁▅▁▁▁▅▁▅▅▁▁▁█▁▁` |
-| m:virginmedia | 4 | `▁▁█▁▁▁█▁██▁▁▁▁▁▁` |
-| m:comcast | 4 | `▁▁▁▁█▁▁█▁██▁▁▁▁▁` |
+| m:microsoftemail | 35 | `▂▅▇█▂▂▄▂▄█▂▂▂▇▁▅▁` |
+| m:gmail | 31 | `▆▅▁▅▃▁▆█▅▃▆▆█▅▁▁▃` |
+| m:yahooemail | 20 | `▁▁▆▆▆▁▆▃▆█▆▁▃▃▃▃▁` |
+| m:thundermail | 6 | `▁▁▅▁▁▁▅▁▅▅▁▁▁█▁▁▁` |
+| m:comcast | 5 | `▁▁▁▁█▁▁█▁██▁▁▁▁█▁` |
+| m:virginmedia | 4 | `▁▁█▁▁▁█▁██▁▁▁▁▁▁▁` |
 
 The Thunderbird features named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| feat:import_export | 13 | `▆█▃▃▁▆▆▁▁▁▁▃▁▃▁▁` |
-| feat:attachments | 7 | `█▁▃▁▁▁▃▁▁▃▁▁▃▁▁▁` |
-| feat:junk | 7 | `▅██▁▁▁▅▁▁▁▅▁▁▁▁▁` |
-| feat:calendar | 7 | `▁▁▁▁▁▁█▅▁▅▁▁▅█▁▁` |
-| feat:filters | 5 | `▁▁▁▁▁████▁▁▁▁█▁▁` |
-| feat:spellcheck | 4 | `▅▁▁▁▁▁▁▅▁▁▁▁█▁▁▁` |
+| feat:import_export | 13 | `▆█▃▃▁▆▆▁▁▁▁▃▁▃▁▁▁` |
+| feat:attachments | 7 | `█▁▃▁▁▁▃▁▁▃▁▁▃▁▁▁▁` |
+| feat:junk | 7 | `▅██▁▁▁▅▁▁▁▅▁▁▁▁▁▁` |
+| feat:calendar | 7 | `▁▁▁▁▁▁█▅▁▅▁▁▅█▁▁▁` |
+| feat:filters | 5 | `▁▁▁▁▁████▁▁▁▁█▁▁▁` |
+| feat:spellcheck | 4 | `▅▁▁▁▁▁▁▅▁▁▁▁█▁▁▁▁` |
 
 The protocols named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| proto:imap | 26 | `▂▁▅▂▅▁▇▇▂█▂▄▁▂▁▁` |
-| proto:smtp | 21 | `▃▆▁▃▆▃▃█▆█▁▃▃▆▃▁` |
-| proto:pop | 18 | `▃▆▁▆▃▁▅▅█▁▁▁▃▁▃▁` |
-| proto:oauth | 6 | `▁▁▅▁█▁▁▅▅▅▁▁▁▁▁▁` |
+| proto:imap | 27 | `▂▁▅▂▅▁▇▇▂█▂▄▁▂▁▂▁` |
+| proto:smtp | 23 | `▃▆▁▃▆▃▃█▆█▁▃▃▆▃▃▃` |
+| proto:pop | 18 | `▃▆▁▆▃▁▅▅█▁▁▁▃▁▃▁▁` |
+| proto:oauth | 8 | `▁▁▅▁█▁▁▅▅▅▁▁▁▁▁█▁` |
 
 The antivirus products named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| av:mcafee | 2 | `▁▁▁▁▁▁▁█▁█▁▁▁▁▁▁` |
-| av:avast | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁` |
-| av:norton | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁` |
+| av:mcafee | 4 | `▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁█▁` |
+| av:avast | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁` |
+| av:norton | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁` |
+| av:defender | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁` |
 
 The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:windows | 295 | `▇▇█▅▄▄▇▇▅▆▅▄▄▇▅▂` |
-| os:linux | 43 | `▂▃█▆▇▁▃▁▆▇▆▃▇▅▁▁` |
-| os:macos | 19 | `█▁▃█▃▁▃▁██▆▁▁▃▃▁` |
-| os:other | 2 | `▁▁▁▁▁▁█▁▁█▁▁▁▁▁▁` |
-| os:android | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁` |
+| os:windows | 323 | `▇▇█▅▄▄▇▇▅▆▅▄▄▇▅█▂` |
+| os:linux | 49 | `▂▃█▆▇▁▃▁▆▇▆▃▇▅▁█▁` |
+| os:macos | 19 | `█▁▃█▃▁▃▁██▆▁▁▃▃▁▁` |
+| os:other | 2 | `▁▁▁▁▁▁█▁▁█▁▁▁▁▁▁▁` |
+| os:android | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁` |
 
 The macOS releases named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| macos:tahoe | 2 | `▁▁▁▁▁▁▁▁▁▁█▁▁█▁▁` |
-| macos:monterey | 1 | `█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| macos:golden_gate | 1 | `▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁` |
+| macos:tahoe | 2 | `▁▁▁▁▁▁▁▁▁▁█▁▁█▁▁▁` |
+| macos:monterey | 1 | `█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| macos:golden_gate | 1 | `▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁` |
 
 
 </details>
