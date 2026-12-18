@@ -5,10 +5,10 @@ title: WEEKLY: Thunderbird Desktop — Support Spike Report
 
 # WEEKLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2026-06-22 … 2026-12-14 · **weekly** grain · trailing 26 weeks · 5140 questions · no AI (regex + traditional stats)_
+_Generated 2026-06-22 … 2026-12-14 · **weekly** grain · trailing 26 weeks · 5145 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 5140 questions, 197.7/week avg
-- **Answered (non-creator):** 4015/5140 (78%)
+- **Volume:** 5145 questions, 197.9/week avg
+- **Answered (non-creator):** 4021/5145 (78%)
 - **First-answer time (median):** 2.9h (p25 0.9h / p75 10.2h)
 - **Total volume trend:** `▅▅▅▄▅▅▆▅▆▆▇▆▆▆▆█▆▆▅▅▆▅▅▅▅▄`
 
@@ -23,7 +23,7 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 
 | Signal | Lift | When | Version × Cause | Qs | Served | Example questions | Trend |
 |:--|---:|:--|:--|--:|:--|:--|:--|
-| 🆕 new | **59.2×** | 2026-10-05 | v115 × m:att | 5 | 100% ans · 113.3h | [1609983](https://support.mozilla.org/questions/1609983 "I cannot bring mail from AT&T  into my Thunderbird app on my home computer, what") [1610152](https://support.mozilla.org/questions/1610152 "Certificate revoked for inbound.att.net?  What do we do?") [1610310](https://support.mozilla.org/questions/1610310 "New Messages go only to Local Folder; Account Inbox is bypassed and has no F5 fu") [1610321](https://support.mozilla.org/questions/1610321 "I can't recieve emails but can send the certification is revoked for inbound.att") [1610518](https://support.mozilla.org/questions/1610518 "suddenly can't retrieve ATT Yahoo emails with Thunderbird after trying every sug") · [explore ↗](explorer.html#grain=weekly&version=115&cause=m:att&period=2026-10-05) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▂▁▁▁▁▁▁` |
+| 🆕 new | **59.3×** | 2026-10-05 | v115 × m:att | 5 | 100% ans · 113.3h | [1609983](https://support.mozilla.org/questions/1609983 "I cannot bring mail from AT&T  into my Thunderbird app on my home computer, what") [1610152](https://support.mozilla.org/questions/1610152 "Certificate revoked for inbound.att.net?  What do we do?") [1610310](https://support.mozilla.org/questions/1610310 "New Messages go only to Local Folder; Account Inbox is bypassed and has no F5 fu") [1610321](https://support.mozilla.org/questions/1610321 "I can't recieve emails but can send the certification is revoked for inbound.att") [1610518](https://support.mozilla.org/questions/1610518 "suddenly can't retrieve ATT Yahoo emails with Thunderbird after trying every sug") · [explore ↗](explorer.html#grain=weekly&version=115&cause=m:att&period=2026-10-05) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▂▁▁▁▁▁▁` |
 | 🆕 new | **38.0×** | 2026-09-21 | v153 × m:alice_it | 8 | 100% ans · 2.1h | [1606403](https://support.mozilla.org/questions/1606403 "non ricevo posta su pino.[RIMOSSO]@alice.it, sono con starlink, nè riesco a invi") [1606888](https://support.mozilla.org/questions/1606888 "non mi funziona la mail alice.it") [1606928](https://support.mozilla.org/questions/1606928 "non ricevo le mail di Alicemail") [1606938](https://support.mozilla.org/questions/1606938 "Alice mail") [1607000](https://support.mozilla.org/questions/1607000 "non scarico messaggi") [1607026](https://support.mozilla.org/questions/1607026 "Non riesco a scaricare posta alice su thunderbid, mi da errore di collegamento..") +2 · [explore ↗](explorer.html#grain=weekly&version=153&cause=m:alice_it&period=2026-09-21) | `▁▁▁▁▁▁▂▁▁▁▁▁▂█▁▁▂▁▁▁▂▁▁▁▁▁` |
 | 🆕 new | **31.6×** | 2026-10-05 | v140 × m:att | 4 | 75% ans · 2.7h | [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") [1610259](https://support.mozilla.org/questions/1610259 "Why Thunderbird on Linux will no longer connect to att.net email with POP3.") [1610309](https://support.mozilla.org/questions/1610309 "AOL setup on MX Linux... fails authentication SOLVED by mailnews.oauth.usePrivat") · [explore ↗](explorer.html#grain=weekly&version=140&cause=m:att&period=2026-10-05) | `▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁█▁▃▁▁▁▁▁▁▁▁` |
 | 🆕 new | **14.9×** | 2026-09-21 | v156 × m:alice_it | 6 | 100% ans · 0.5h | [1606677](https://support.mozilla.org/questions/1606677 "Uso Thunderbird e non ricevo più la posta dal server in.alice.it") [1606766](https://support.mozilla.org/questions/1606766 "problemi all'accesso e ricezione delle mail con @alice") [1606943](https://support.mozilla.org/questions/1606943 "Non riesco più a scaricare la posta in arrivo.") [1607001](https://support.mozilla.org/questions/1607001 "da alcuni giorni non scarica la posta da alice.it") [1607008](https://support.mozilla.org/questions/1607008 "sul server di alice non ricevo la posta, posso inviare ma in arrivo connessione ") [1607177](https://support.mozilla.org/questions/1607177 "Non è possibile connettersi al server in.alice.it; la connessione è stata rifiut") · [explore ↗](explorer.html#grain=weekly&version=156&cause=m:alice_it&period=2026-09-21) | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -42,7 +42,7 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 | ↗ spreading | **3.8×** | 2026-09-07 | v155 × feat:filters | 7 | 86% ans · 8.4h | [1602761](https://support.mozilla.org/questions/1602761 "Version 155.0 64 bit -- filters now totally non selective.  Fires on all message") [1602820](https://support.mozilla.org/questions/1602820 "Email filter problem after update") [1602914](https://support.mozilla.org/questions/1602914 "Message filters screwed up in Thuderbird 155") [1602916](https://support.mozilla.org/questions/1602916 "message filters have stopped working.") [1603094](https://support.mozilla.org/questions/1603094 "Cuando bajo los correos estos no respetan la regla de filtro de mensaje y la may") [1603242](https://support.mozilla.org/questions/1603242 "For every filter I get a message saying that the filter could not be applied.") +1 · [explore ↗](explorer.html#grain=weekly&version=155&cause=feat:filters&period=2026-09-07) | `▁▁▁▁▁▁▁▁▁▁▄█▂▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↗ spreading | **3.7×** | 2026-11-16 | v160 × m:comcast | 4 | 100% ans · 3.0h | [1618507](https://support.mozilla.org/questions/1618507 "There's no message preview in 3 row cards view") [1619426](https://support.mozilla.org/questions/1619426 "Is it possible to  get Thunderbird  email bon my phone and pc atvthe same  eithb") [1619429](https://support.mozilla.org/questions/1619429 "Sync emails  with  pc and Samsung  phone (locked duplicate)") [1619430](https://support.mozilla.org/questions/1619430 "Thunderbird    oin  pc and  Samsung phone") · [explore ↗](explorer.html#grain=weekly&version=160&cause=m:comcast&period=2026-11-16) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▃▁▁` |
 | ↗ spreading | **3.7×** | 2026-06-29 | v140 × feat:junk | 4 | 100% ans · 6.7h | [1590147](https://support.mozilla.org/questions/1590147 "Way to Get spam and fake sites off") [1590586](https://support.mozilla.org/questions/1590586 "Mijn pc zou spam versturen.") [1590755](https://support.mozilla.org/questions/1590755 "How to run junk mail filters on a particular folder") [1591038](https://support.mozilla.org/questions/1591038 "How do I install a junk folder in with the other folders ( inbox, drafts, sent, ") · [explore ↗](explorer.html#grain=weekly&version=140&cause=feat:junk&period=2026-06-29) | `▆█▁▁▁▃▃▁▃▃▁▁▁▁▁▃▁▃▁▁▁▁▁▁▁▁` |
-| ↗ spreading | **3.5×** | 2026-07-27 | v153 × m:comcast | 4 | 75% ans · 5.4h | [1595937](https://support.mozilla.org/questions/1595937 "Need help recovering my profile from a zip file") [1595941](https://support.mozilla.org/questions/1595941 "Why can't Thunderbird use new yahoo email platform for Comcast on MacBook Air?") [1596164](https://support.mozilla.org/questions/1596164 "With version 153: Unable to send from gmail account.  And cannot create a new gm") [1596297](https://support.mozilla.org/questions/1596297 "Trying to set APP Password to connect with Yahoo Mail conversion at Comcast.") · [explore ↗](explorer.html#grain=weekly&version=153&cause=m:comcast&period=2026-07-27) | `▁▁▁▁▅█▃▃▃▁▃▁▅▁▁▁▁▁▃▃▁▁▅▁▁▁` |
+| ↗ spreading | **3.6×** | 2026-07-27 | v153 × m:comcast | 4 | 75% ans · 5.4h | [1595937](https://support.mozilla.org/questions/1595937 "Need help recovering my profile from a zip file") [1595941](https://support.mozilla.org/questions/1595941 "Why can't Thunderbird use new yahoo email platform for Comcast on MacBook Air?") [1596164](https://support.mozilla.org/questions/1596164 "With version 153: Unable to send from gmail account.  And cannot create a new gm") [1596297](https://support.mozilla.org/questions/1596297 "Trying to set APP Password to connect with Yahoo Mail conversion at Comcast.") · [explore ↗](explorer.html#grain=weekly&version=153&cause=m:comcast&period=2026-07-27) | `▁▁▁▁▅█▃▃▃▁▃▁▅▁▁▁▁▁▃▃▁▁▅▁▁▁` |
 | ↗ spreading | **3.3×** | 2026-11-09 | v159 × feat:import_export | 4 | 75% ans · 1.9h | [1616880](https://support.mozilla.org/questions/1616880 "Migrating from Outlook for Mac to Thunderbird") [1616937](https://support.mozilla.org/questions/1616937 "how do I import my addressbook to new email account") [1617478](https://support.mozilla.org/questions/1617478 "Thunderbird 159.0 manual backup throwing filename too long messages") [1617675](https://support.mozilla.org/questions/1617675 "Import from Outlook") · [explore ↗](explorer.html#grain=weekly&version=159&cause=feat:import_export&period=2026-11-09) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅█▃▁▁▁▁` |
 | ↗ spreading | **3.3×** | 2026-09-07 | v153 × m:yahooemail | 8 | ⚠️ 50% ans · 7.3h | [1602816](https://support.mozilla.org/questions/1602816 "How can I get emails coming into the correct account and be able to send respons") [1602845](https://support.mozilla.org/questions/1602845 "pCENT error for Yahoo when using OAuth2") [1603033](https://support.mozilla.org/questions/1603033 "authentication errors") [1603355](https://support.mozilla.org/questions/1603355 "Update: @rocketmail.com address not recognized") [1603404](https://support.mozilla.org/questions/1603404 "Unable to write the email to the mailbox error message") [1603516](https://support.mozilla.org/questions/1603516 "I cannot send emails from my aol accounts in thunderbird, but I am still receivi") +2 · [explore ↗](explorer.html#grain=weekly&version=153&cause=m:yahooemail&period=2026-09-07) | `▂▂▁▁▃▅▆█▄▂▃▅▅▃▃▃▂▂▃▂▂▃▁▂▃▃` |
 | ↗ spreading | **3.2×** | 2026-11-30 | v153 × feat:import_export | 4 | 100% ans · 1.4h | [1621120](https://support.mozilla.org/questions/1621120 "come posso importare delle cartelle locali di posta da un pc ad un altro") [1621368](https://support.mozilla.org/questions/1621368 "Can  I backup Local Folders before compacting") [1621421](https://support.mozilla.org/questions/1621421 "After creating a THUNDERBIRD BACKUP with a WD My Passport HD then how do I acces") [1622036](https://support.mozilla.org/questions/1622036 "I get the message ＂ Nothing can be imported from the selected source＂ when I try") · [explore ↗](explorer.html#grain=weekly&version=153&cause=feat:import_export&period=2026-11-30) | `▁▁▁▁▃▆▆▃▃▁▃▁▁▃▁▃▁▁▁▁▆▁▃█▁▁` |
@@ -92,7 +92,7 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1292 | `▁▁▁▁▃▅██▆▃▃▃▃▄▄▆▄▃▃▃▄▃▃▃▃▂` |
+| v153 | 1294 | `▁▁▁▁▃▅██▆▃▃▃▃▄▄▆▄▃▃▃▄▃▃▃▃▂` |
 | v140 | 445 | `██▇▇█▆▄▃▃▃▄▃▂▃▂▃▂▃▂▂▃▁▂▂▂▂` |
 | v152 | 328 | `██▇▆▄▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v157 | 270 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄█▄▁▁▁▁▁▁▁▁▁` |
@@ -103,7 +103,7 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| m:gmail | 450 | `▄▆▅▄▅▄▅▄▆▄▅▆▄▄▄▆▆▇▄▅█▆▄▃▆▂` |
+| m:gmail | 451 | `▄▆▅▄▅▄▅▄▆▄▅▆▄▄▄▆▆▇▄▅█▆▄▃▆▃` |
 | m:microsoftemail | 326 | `▄▅▄▃▃▃▅▅▄▄▄▅█▅█▅▄▅▅▃▅▅▄▆▅▄` |
 | m:yahooemail | 259 | `▃▅▃▂▃▅▆▇▄▃▅█▆▅▆▇▃▅▄▃▃▃▃▃▅▃` |
 | m:spectrum | 101 | `▁▁▂▁▁▁▂▂▆█▅▄▂▃▂▂▂▂▁▄▆▆▁▂▁▁` |
@@ -118,14 +118,14 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 | feat:import_export | 128 | `▅▄▆▄█▅▇▃▃▆▆▃▃▄█▅▂▇▁▃█▅▄█▃▃` |
 | feat:calendar | 119 | `▅▃▃▃▃▂▂▂▄▂▂▁▁▃▅▃▄▄█▅▂▂▃▁▃▂` |
 | feat:junk | 105 | `▅▅▁▂▄▅▇▄▆▅▆█▃▃▅▃▆▆▂▆▄▂▃▆▃▁` |
-| feat:addressbook | 101 | `▆▂▂▅▂▅▇▅▅▅▄▂▂▄▆▂█▇▂▆▂▂▂▂▂▂` |
+| feat:addressbook | 102 | `▆▂▂▅▂▅▇▅▅▅▄▂▂▄▆▂█▇▂▆▂▂▂▂▂▂` |
 | feat:filters | 75 | `▂▃▃▃▄▄▃▂▁▃▃█▅▁▂▂▃▂▂▂▂▃▃▂▃▂` |
 
 ### Top protocols
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| proto:imap | 417 | `▄▅▅▄▅▄▅▆▅▆▇▆▆▄▆▅▆▇▅▇█▆▅▄▆▂` |
+| proto:imap | 418 | `▄▅▅▄▅▄▅▆▅▆▇▆▆▄▆▅▆▇▅▇█▆▅▄▆▃` |
 | proto:pop | 275 | `▃▆▅▅▃▅▇▆▄▄▅▇▆█▆▆▆▇▄▅▆▅▄▄▅▂` |
 | proto:smtp | 249 | `▂▃▅▃▅▃▄▄▅▆▆▅▇▅▅▃▃▄▆▄█▄▄▄▅▄` |
 | proto:oauth | 130 | `▂▂▅▃▄▃▃▅▃▅▆▄▄▄▅▆▅▄█▄▅▃▂▃▃▅` |
@@ -147,7 +147,7 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 4170 | `▄▄▄▄▅▄▅▅▆▆▇▆▆▆▆█▅▅▅▅▅▅▅▅▄▄` |
+| os:windows | 4175 | `▄▄▄▄▅▄▅▅▆▆▇▆▆▆▆█▅▅▅▅▅▅▅▅▄▄` |
 | os:linux | 445 | `▆▅▂▄▅▆█▇▄▅▅▅▃▄▇▆▅▅▆▆▅▄▄▆▆▃` |
 | os:macos | 335 | `▆▄▅▄▃▃▇▆▄▄▄▆▅▆▅▆▇▆▆▂█▆▅▄▄▂` |
 | os:android | 42 | `▁▅▇▁▂▂▅▄▅▂▄▁▄▂▂▄▂▇▁▁█▄▄▁▁▄` |
@@ -168,4 +168,4 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 _Notes: spikes detected at **weekly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-weekly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-weekly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-weekly-rollup.csv`._
 
-_Last updated: 2026-12-18 04:33 UTC_
+_Last updated: 2026-12-18 16:35 UTC_

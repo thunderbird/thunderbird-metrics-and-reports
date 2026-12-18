@@ -164,7 +164,7 @@ period,dim,value,count
 2026-Q1,feature,feat:addressbook,59
 2026-Q2,feature,feat:addressbook,48
 2026-Q3,feature,feat:addressbook,56
-2026-Q4,feature,feat:addressbook,38
+2026-Q4,feature,feat:addressbook,39
 2024-Q1,feature,feat:attachments,62
 2024-Q2,feature,feat:attachments,43
 2024-Q3,feature,feat:attachments,73
@@ -584,7 +584,7 @@ period,dim,value,count
 2026-Q1,mail_provider,m:gmail,265
 2026-Q2,mail_provider,m:gmail,205
 2026-Q3,mail_provider,m:gmail,214
-2026-Q4,mail_provider,m:gmail,215
+2026-Q4,mail_provider,m:gmail,216
 2024-Q1,mail_provider,m:gmx,2
 2024-Q2,mail_provider,m:gmx,4
 2024-Q3,mail_provider,m:gmx,12
@@ -630,7 +630,7 @@ period,dim,value,count
 2025-Q4,mail_provider,m:kpn,3
 2026-Q1,mail_provider,m:kpn,3
 2026-Q2,mail_provider,m:kpn,3
-2026-Q4,mail_provider,m:kpn,2
+2026-Q4,mail_provider,m:kpn,3
 2024-Q1,mail_provider,m:laposte,1
 2024-Q4,mail_provider,m:laposte,1
 2025-Q1,mail_provider,m:laposte,2
@@ -1073,7 +1073,7 @@ period,dim,value,count
 2026-Q1,os,os:windows,1847
 2026-Q2,os,os:windows,1856
 2026-Q3,os,os:windows,2155
-2026-Q4,os,os:windows,1837
+2026-Q4,os,os:windows,1842
 2024-Q1,protocol,proto:caldav,14
 2024-Q2,protocol,proto:caldav,6
 2024-Q3,protocol,proto:caldav,13
@@ -1117,7 +1117,7 @@ period,dim,value,count
 2026-Q1,protocol,proto:imap,209
 2026-Q2,protocol,proto:imap,154
 2026-Q3,protocol,proto:imap,206
-2026-Q4,protocol,proto:imap,194
+2026-Q4,protocol,proto:imap,195
 2024-Q1,protocol,proto:oauth,30
 2024-Q2,protocol,proto:oauth,58
 2024-Q3,protocol,proto:oauth,159
@@ -1222,7 +1222,7 @@ period,dim,value,count
 2026-Q4,tb_version_major,152,2
 2026-Q2,tb_version_major,153,5
 2026-Q3,tb_version_major,153,735
-2026-Q4,tb_version_major,153,553
+2026-Q4,tb_version_major,153,555
 2026-Q3,tb_version_major,154,246
 2026-Q4,tb_version_major,154,7
 2026-Q1,tb_version_major,155,1
@@ -1238,7 +1238,7 @@ period,dim,value,count
 2026-Q4,tb_version_major,159,209
 2026-Q4,tb_version_major,160,171
 2026-Q4,tb_version_major,161,133
-2026-Q4,tb_version_major,162,95
+2026-Q4,tb_version_major,162,97
 2026-Q4,tb_version_major,163,1
 2026-Q3,tb_version_major,170,1
 2026-Q3,tb_version_major,176,1
@@ -1253,4 +1253,4 @@ period,dim,value,count
 2026-Q1,total,all,2834
 2026-Q2,total,all,2296
 2026-Q3,total,all,2651
-2026-Q4,total,all,2258
+2026-Q4,total,all,2263
