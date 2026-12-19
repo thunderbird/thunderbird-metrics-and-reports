@@ -15,7 +15,7 @@ _For **engineering**: the support signals worth investigating this month vs last
 
 | | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 802 | 456 | ▼ -346 (-43%) |
+| Support questions (load) | 802 | 468 | ▼ -334 (-42%) |
 | Version × cause spikes flagged | 6 | 2 | ▼ -4 |
 | — of which **new** regressions | 0 | 0 | ▬ 0 |
 | Cause-level surges flagged | 1 | 0 | ▼ -1 |
@@ -56,20 +56,20 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 190 | 119 | ▼ -71 (-37%) |
-| v160 | 158 | 11 | ▼ -147 (-93%) |
+| v153 | 190 | 121 | ▼ -69 (-36%) |
+| v160 | 158 | 12 | ▼ -146 (-92%) |
 | v159 | 158 | 3 | ▼ -155 (-98%) |
 | v161 | 53 | 80 | ▲ +27 (+51%) |
-| v162 | 1 | 102 | ▲ +101 |
-| v140 | 34 | 17 | ▼ -17 (-50%) |
+| v162 | 1 | 107 | ▲ +106 |
+| v140 | 34 | 18 | ▼ -16 (-47%) |
 
 ### Operating-system mix
 
 | Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 646 | 364 | ▼ -282 (-44%) |
+| os:windows | 646 | 375 | ▼ -271 (-42%) |
 | os:linux | 68 | 54 | ▼ -14 (-21%) |
-| os:macos | 64 | 25 | ▼ -39 (-61%) |
+| os:macos | 64 | 26 | ▼ -38 (-59%) |
 | os:android | 9 | 2 | ▼ -7 |
 | os:other | 3 | 3 | ▬ 0 |
 
@@ -80,7 +80,7 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 | send-and-receive-email | 194 | 103 | ▼ -91 (-47%) |
 | email-and-messaging | 81 | 46 | ▼ -35 (-43%) |
 | account-management | 75 | 39 | ▼ -36 (-48%) |
-| customization | 56 | 40 | ▼ -16 (-29%) |
+| customization | 56 | 43 | ▼ -13 (-23%) |
 | connectivity | 58 | 18 | ▼ -40 (-69%) |
 | passwords-and-sign-in | 37 | 34 | ▼ -3 (-8%) |
 
@@ -88,4 +88,4 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-19 08:04 UTC_
+_Last updated: 2026-12-19 20:04 UTC_
