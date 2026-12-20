@@ -9,16 +9,16 @@ title: Desktop Engineering Support Summary — December 2026
 
 _For **engineering**: the support signals worth investigating this month vs last — flagged incidents, moving cause clusters, and release adoption. (Community/support-ops KPIs — answered & solved rates, response time — are a separate upcoming report.) Non-AI: regex + traditional stats._
 
-> ⚠️ **December 2026 is in progress** — data through day 19 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
+> ⚠️ **December 2026 is in progress** — data through day 20 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
 
 ## Headline
 
 | | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 802 | 468 | ▼ -334 (-42%) |
+| Support questions (load) | 802 | 484 | ▼ -318 (-40%) |
 | Version × cause spikes flagged | 6 | 2 | ▼ -4 |
 | — of which **new** regressions | 0 | 0 | ▬ 0 |
-| Cause-level surges flagged | 1 | 0 | ▼ -1 |
+| Cause-level surges flagged | 1 | 1 | ▬ 0 |
 
 ## 🚨 Incidents to investigate
 
@@ -33,6 +33,14 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 | ↗ spreading | 2026-12-08 | v161 × proto:imap | 4 | 5.1× | 75% ans · 2.4h | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") |
 | ↗ spreading | 2026-12-04 | v161 × m:microsoftemail | 4 | 4.0× | 75% ans · 7.7h | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
 
+### Cause-level surges — provider / protocol / AV / feature (any version)
+
+Version-agnostic (a provider outage spans versions), vs a trailing-month baseline.
+
+| Cause | Qs | Served | vs baseline | Rise | Example questions |
+|:--|--:|:--|--:|:--|:--|
+| m:mailcom | 8 | 100% ans · 1.4h | 1.0 | 8.0× | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") +3 |
+
 ## What moved
 
 ### Cause clusters (provider / protocol / AV / feature)
@@ -40,13 +48,13 @@ Ranked new → spreading → recurring, then by lift (× above what release adop
 | Cause clusters (provider / protocol / AV / feature) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
 | proto:imap | 82 | 33 | ▼ -49 (-60%) |
-| m:gmail | 85 | 39 | ▼ -46 (-54%) |
+| m:gmail | 85 | 40 | ▼ -45 (-53%) |
 | proto:smtp | 51 | 26 | ▼ -25 (-49%) |
-| m:spectrum | 29 | 4 | ▼ -25 (-86%) |
-| proto:pop | 41 | 20 | ▼ -21 (-51%) |
+| m:spectrum | 29 | 5 | ▼ -24 (-83%) |
+| proto:pop | 41 | 21 | ▼ -20 (-49%) |
 | feat:calendar | 24 | 8 | ▼ -16 (-67%) |
-| m:microsoftemail | 53 | 39 | ▼ -14 (-26%) |
-| feat:search | 12 | 3 | ▼ -9 (-75%) |
+| m:microsoftemail | 53 | 40 | ▼ -13 (-25%) |
+| feat:search | 12 | 4 | ▼ -8 (-67%) |
 
 ### 🆕 New cause clusters (first appearance ever)
 
@@ -56,20 +64,20 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 190 | 121 | ▼ -69 (-36%) |
+| v153 | 190 | 125 | ▼ -65 (-34%) |
 | v160 | 158 | 12 | ▼ -146 (-92%) |
 | v159 | 158 | 3 | ▼ -155 (-98%) |
 | v161 | 53 | 80 | ▲ +27 (+51%) |
-| v162 | 1 | 107 | ▲ +106 |
+| v162 | 1 | 115 | ▲ +114 |
 | v140 | 34 | 18 | ▼ -16 (-47%) |
 
 ### Operating-system mix
 
 | Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 646 | 375 | ▼ -271 (-42%) |
-| os:linux | 68 | 54 | ▼ -14 (-21%) |
-| os:macos | 64 | 26 | ▼ -38 (-59%) |
+| os:windows | 646 | 388 | ▼ -258 (-40%) |
+| os:linux | 68 | 55 | ▼ -13 (-19%) |
+| os:macos | 64 | 27 | ▼ -37 (-58%) |
 | os:android | 9 | 2 | ▼ -7 |
 | os:other | 3 | 3 | ▬ 0 |
 
@@ -77,15 +85,15 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Topic mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 194 | 103 | ▼ -91 (-47%) |
-| email-and-messaging | 81 | 46 | ▼ -35 (-43%) |
-| account-management | 75 | 39 | ▼ -36 (-48%) |
+| send-and-receive-email | 194 | 107 | ▼ -87 (-45%) |
+| email-and-messaging | 81 | 47 | ▼ -34 (-42%) |
+| account-management | 75 | 40 | ▼ -35 (-47%) |
 | customization | 56 | 43 | ▼ -13 (-23%) |
-| connectivity | 58 | 18 | ▼ -40 (-69%) |
-| passwords-and-sign-in | 37 | 34 | ▼ -3 (-8%) |
+| connectivity | 58 | 21 | ▼ -37 (-64%) |
+| passwords-and-sign-in | 37 | 36 | ▼ -1 (-3%) |
 
 ---
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-19 20:04 UTC_
+_Last updated: 2026-12-20 08:04 UTC_
