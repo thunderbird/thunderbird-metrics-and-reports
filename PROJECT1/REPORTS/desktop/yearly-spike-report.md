@@ -5,10 +5,10 @@ title: YEARLY: Thunderbird Desktop — Support Spike Report
 
 # YEARLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2023 … 2026 · **yearly** grain · all history · 52717 questions · no AI (regex + traditional stats)_
+_Generated 2023 … 2026 · **yearly** grain · all history · 52725 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 52717 questions, 13179.2/year avg
-- **Answered (non-creator):** 40023/52717 (76%)
+- **Volume:** 52725 questions, 13181.2/year avg
+- **Answered (non-creator):** 40030/52725 (76%)
 - **First-answer time (median):** 3.5h (p25 1.0h / p75 12.7h)
 - **Total volume trend:** `▆██▆`
 
@@ -30,7 +30,7 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 | 🆕 new | **6.9×** | 2026-09 | v156 × m:alice_it | 6 | 100% ans · 0.5h | [1606677](https://support.mozilla.org/questions/1606677 "Uso Thunderbird e non ricevo più la posta dal server in.alice.it") [1606766](https://support.mozilla.org/questions/1606766 "problemi all'accesso e ricezione delle mail con @alice") [1606943](https://support.mozilla.org/questions/1606943 "Non riesco più a scaricare la posta in arrivo.") [1607001](https://support.mozilla.org/questions/1607001 "da alcuni giorni non scarica la posta da alice.it") [1607008](https://support.mozilla.org/questions/1607008 "sul server di alice non ricevo la posta, posso inviare ma in arrivo connessione ") [1607177](https://support.mozilla.org/questions/1607177 "Non è possibile connettersi al server in.alice.it; la connessione è stata rifiut") · [explore ↗](explorer.html#grain=monthly&version=156&cause=m:alice_it&period=2026-09) | `▁▁▁█` |
 | 🆕 new | **5.9×** | 2026-10 | v157 × feat:attachments | 51 | 98% ans · 2.8h | [1608942](https://support.mozilla.org/questions/1608942 "Attachment bug") [1609154](https://support.mozilla.org/questions/1609154 "Nejde přiložit jakákoli příloha") [1609202](https://support.mozilla.org/questions/1609202 "Unable to attach files to emails since 30 Sept update (bug2077590)") [1609259](https://support.mozilla.org/questions/1609259 "attachment dialogue not executing!") [1609461](https://support.mozilla.org/questions/1609461 "I am unable to attach files using either the button or the keyboard.") [1609599](https://support.mozilla.org/questions/1609599 "na de laatste update kan ik geen bijlages toevoegen aan een e-mail") +45 · [explore ↗](explorer.html#grain=monthly&version=157&cause=feat:attachments&period=2026-10) | `▁▁▁█` |
 | 🆕 new | **5.7×** | 2026-10 | v158 × m:thundermail | 5 | 80% ans · 160.6h | [1611886](https://support.mozilla.org/questions/1611886 "Desktop Thundermail Calendars in Windows 11") [1611900](https://support.mozilla.org/questions/1611900 "Address Books in Desktop Thundermail in Windows 11") [1612129](https://support.mozilla.org/questions/1612129 "Thunderbolt AI - Can I use it?") [1612740](https://support.mozilla.org/questions/1612740 "Unable to open the summary file for Sent on xxxx@gmail.com. Perhaps there was an") [1614330](https://support.mozilla.org/questions/1614330 "Thunderbird when lauched brings me to THUNDERMAIL") · [explore ↗](explorer.html#grain=monthly&version=158&cause=m:thundermail&period=2026-10) | `▁▁▁█` |
-| 🆕 new | **5.1×** | 2026-10 | v153 × feat:attachments | 42 | 95% ans · 1.0h | [1609328](https://support.mozilla.org/questions/1609328 "Can't add attachment to email message") [1609478](https://support.mozilla.org/questions/1609478 "Thunderbird Email senden mit Anhang funktioniert nicht mehr") [1609864](https://support.mozilla.org/questions/1609864 "allegati che non si possono più inserire nell'email") [1609904](https://support.mozilla.org/questions/1609904 "Unable to attach a document to a return email") [1609918](https://support.mozilla.org/questions/1609918 "allegati") [1609979](https://support.mozilla.org/questions/1609979 "why can't i attach files to sent email?") +36 · [explore ↗](explorer.html#grain=monthly&version=153&cause=feat:attachments&period=2026-10) | `▁▁▁█` |
+| 🆕 new | **5.0×** | 2026-10 | v153 × feat:attachments | 42 | 95% ans · 1.0h | [1609328](https://support.mozilla.org/questions/1609328 "Can't add attachment to email message") [1609478](https://support.mozilla.org/questions/1609478 "Thunderbird Email senden mit Anhang funktioniert nicht mehr") [1609864](https://support.mozilla.org/questions/1609864 "allegati che non si possono più inserire nell'email") [1609904](https://support.mozilla.org/questions/1609904 "Unable to attach a document to a return email") [1609918](https://support.mozilla.org/questions/1609918 "allegati") [1609979](https://support.mozilla.org/questions/1609979 "why can't i attach files to sent email?") +36 · [explore ↗](explorer.html#grain=monthly&version=153&cause=feat:attachments&period=2026-10) | `▁▁▁█` |
 | 🆕 new | **3.9×** | 2026-02 | v148 × feat:calendar | 7 | 100% ans · 0.6h | [1567678](https://support.mozilla.org/questions/1567678 "TB 148 seems to 'break' Google calendars, using Provider") [1567859](https://support.mozilla.org/questions/1567859 "In Thunderbird/Adressbuch sind Geburtsdaten eingetragen. Was muß/kann ich tun, u") [1567878](https://support.mozilla.org/questions/1567878 "No connection between Google agenda since up date of thunderbird to 148.0 versio") [1567951](https://support.mozilla.org/questions/1567951 "My google calendar disappeared all of the sudden") [1567961](https://support.mozilla.org/questions/1567961 "Mail sync issue led to Mail disappearing after troubleshooting then selecting ＂c") [1568051](https://support.mozilla.org/questions/1568051 "I can't remove the calendar from view, the attached image keeps appearing") +1 · [explore ↗](explorer.html#grain=monthly&version=148&cause=feat:calendar&period=2026-02) | `▁▁▁█` |
 | 🆕 new | **3.6×** | 2026-07 | v140 × feat:search | 7 | 100% ans · 3.5h | [1591417](https://support.mozilla.org/questions/1591417 "How to prevent Thunderbird message search (ctrl+F) from continuing from the top?") [1591550](https://support.mozilla.org/questions/1591550 "Copying a saved search in Thunderbird") [1591650](https://support.mozilla.org/questions/1591650 "Searching by domain - issue?") [1592237](https://support.mozilla.org/questions/1592237 "Before the last update to TB I could easily search for a single email address me") [1592460](https://support.mozilla.org/questions/1592460 "Can I create a search based on text in the ＂message source＂?") [1592700](https://support.mozilla.org/questions/1592700 "Unable to see messages in Inbox but messages visible using search. Repair folder") +1 · [explore ↗](explorer.html#grain=monthly&version=140&cause=feat:search&period=2026-07) | `▁▁▁█` |
 | 🆕 new | **3.5×** | 2026-02 | v140 × feat:calendar | 10 | ⚠️ 50% ans · 5.4h | [1565213](https://support.mozilla.org/questions/1565213 "Thunderbird-created Google Calendar invites neither include an automatic Google ") [1565246](https://support.mozilla.org/questions/1565246 "Calendar event convert to message missing date and time") [1565919](https://support.mozilla.org/questions/1565919 "Problem linking existing Thunderbird calendar to Google Calendar") [1566048](https://support.mozilla.org/questions/1566048 "Filter Calendar events by Category then sort by start") [1566095](https://support.mozilla.org/questions/1566095 "Is there a way to force the calendar to keep an event reminder until I dismiss i") [1566561](https://support.mozilla.org/questions/1566561 "How do I select a specific calendar to unsubscribe?") +4 · [explore ↗](explorer.html#grain=monthly&version=140&cause=feat:calendar&period=2026-02) | `▁▁▁█` |
@@ -54,8 +54,8 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | **12.0×** | 2023-06 | m:libero | 12 | 100% ans · 0.3h | 1.0 | [1415683](https://support.mozilla.org/questions/1415683 "percentuale casella occupata") [1416246](https://support.mozilla.org/questions/1416246 "Problemi configurazione posta virgilio su Thunderbird") [1416249](https://support.mozilla.org/questions/1416249 "scaricamento posta da Libero") [1416250](https://support.mozilla.org/questions/1416250 "connessione al server imapmail fuori tempo massimo") [1416254](https://support.mozilla.org/questions/1416254 "Impossibile autenticarsi - Account Libero") [1416255](https://support.mozilla.org/questions/1416255 "libero non funziona sul pc") +6 · [explore ↗](explorer.html#grain=monthly&cause=m:libero&period=2023-06) | `█▇█▅` |
 | **10.0×** | 2023-09 | m:optimum | 10 | 90% ans · 4.1h | 1.0 | [1423380](https://support.mozilla.org/questions/1423380 "Emails not downloading from Optimum/optonline") [1423389](https://support.mozilla.org/questions/1423389 "Suddenly, I stopped receiving new emails") [1423424](https://support.mozilla.org/questions/1423424 "Thunderbird Mail") [1423567](https://support.mozilla.org/questions/1423567 "Updated Thunderbird but it will not pull Optimum mail. It worked yesterday") [1423718](https://support.mozilla.org/questions/1423718 "emails thunderbird") [1423727](https://support.mozilla.org/questions/1423727 "problems with Optonline") +4 · [explore ↗](explorer.html#grain=monthly&cause=m:optimum&period=2023-09) | `█▅▄▄` |
 | **8.2×** | 2026-08 | feat:printing | 37 | 78% ans · 4.3h | 4.5 | [1596299](https://support.mozilla.org/questions/1596299 "How to copy, print or export an email address list") [1596620](https://support.mozilla.org/questions/1596620 "How do I export/print/backup the contents of one folder?") [1596686](https://support.mozilla.org/questions/1596686 "Cannot print Pdf files from within Thunderbird") [1596958](https://support.mozilla.org/questions/1596958 "How do I change the standard number of copies in printing from Thunderbird?") [1599257](https://support.mozilla.org/questions/1599257 "Print emails") [1599261](https://support.mozilla.org/questions/1599261 "Perchè non si riesce a stampare diretta mente da Thunderbird un allegato ad un m") +31 · [explore ↗](explorer.html#grain=monthly&cause=feat:printing&period=2026-08) | `████` |
-| **8.0×** | 2026-12 | m:mailcom | 8 | 100% ans · 1.4h | 1.0 | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") +2 · [explore ↗](explorer.html#grain=monthly&cause=m:mailcom&period=2026-12) | `▆▄▄█` |
-| **7.1×** | 2026-10 | feat:attachments | 107 | 97% ans · 1.5h | 15.0 | [1608942](https://support.mozilla.org/questions/1608942 "Attachment bug") [1609154](https://support.mozilla.org/questions/1609154 "Nejde přiložit jakákoli příloha") [1609191](https://support.mozilla.org/questions/1609191 "thunderbird will not allow attachments of any kind or size") [1609202](https://support.mozilla.org/questions/1609202 "Unable to attach files to emails since 30 Sept update (bug2077590)") [1609259](https://support.mozilla.org/questions/1609259 "attachment dialogue not executing!") [1609307](https://support.mozilla.org/questions/1609307 "attaching files to outgoing emails stopped working, what is going on?") +101 · [explore ↗](explorer.html#grain=monthly&cause=feat:attachments&period=2026-10) | `▆█▇█` |
+| **8.0×** | 2026-12 | m:mailcom | 8 | 100% ans · 1.4h | 1.0 | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") +2 · [explore ↗](explorer.html#grain=monthly&cause=m:mailcom&period=2026-12) | `▆▄▄█` |
+| **7.1×** | 2026-10 | feat:attachments | 107 | 97% ans · 1.5h | 15.0 | [1608942](https://support.mozilla.org/questions/1608942 "Attachment bug") [1609154](https://support.mozilla.org/questions/1609154 "Nejde přiložit jakákoli příloha") [1609191](https://support.mozilla.org/questions/1609191 "thunderbird will not allow attachments of any kind or size") [1609202](https://support.mozilla.org/questions/1609202 "Unable to attach files to emails since 30 Sept update (bug2077590)") [1609259](https://support.mozilla.org/questions/1609259 "attachment dialogue not executing!") [1609307](https://support.mozilla.org/questions/1609307 "attaching files to outgoing emails stopped working, what is going on?") +101 · [explore ↗](explorer.html#grain=monthly&cause=feat:attachments&period=2026-10) | `▆▇▇█` |
 | **7.0×** | 2026-10 | m:att | 28 | 82% ans · 24.1h | 4.0 | [1609929](https://support.mozilla.org/questions/1609929 "＂We've identified a site certificate problem＂") [1609983](https://support.mozilla.org/questions/1609983 "I cannot bring mail from AT&T  into my Thunderbird app on my home computer, what") [1610002](https://support.mozilla.org/questions/1610002 "'Digicert Global G2' revoked Oct 5, 2026") [1610037](https://support.mozilla.org/questions/1610037 "Thunderbird suddenly stopped receiving AT&T email ?") [1610152](https://support.mozilla.org/questions/1610152 "Certificate revoked for inbound.att.net?  What do we do?") [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") +22 · [explore ↗](explorer.html#grain=monthly&cause=m:att&period=2026-10) | `▇██▆` |
 | **7.0×** | 2024-12 | m:orange | 14 | ⚠️ 50% ans · 0.6h | 2.0 | [1476744](https://support.mozilla.org/questions/1476744 "Boite mail") [1477337](https://support.mozilla.org/questions/1477337 "suite a une intervention de orange") [1477350](https://support.mozilla.org/questions/1477350 "envoi des messages") [1477378](https://support.mozilla.org/questions/1477378 "impossible d'envoyer mes mails lorsque je suis chez moi en wifi") [1477476](https://support.mozilla.org/questions/1477476 "Paramètres Orange Obsolètes") [1477498](https://support.mozilla.org/questions/1477498 "i cannot inscribe on thunder bird a new code as orange ask me to use thunderbird") +8 · [explore ↗](explorer.html#grain=monthly&cause=m:orange&period=2024-12) | `▃▅█▅` |
 | **6.8×** | 2025-01 | av:bitdefender | 17 | 88% ans · 3.4h | 2.5 | [1482921](https://support.mozilla.org/questions/1482921 "Transferring Thunderbird Profile from Windows 10 Computer to Windows 11 Computer") [1484507](https://support.mozilla.org/questions/1484507 "All'avvio Thunderbird si apre 3 secondo e poi si chiude inaspettatamente") [1484717](https://support.mozilla.org/questions/1484717 "Thunderbird Freezing (＂Not Responding＂) Repeatedly") [1485005](https://support.mozilla.org/questions/1485005 "Thunderbird crashes when trying to open settings, caused by Bitdefender") [1485049](https://support.mozilla.org/questions/1485049 "Thunderbird crashes on startup, caused by Bitdefender") [1485835](https://support.mozilla.org/questions/1485835 "Sent radio buttons do not exist, send unsent email option greyed out under File ") +11 · [explore ↗](explorer.html#grain=monthly&cause=av:bitdefender&period=2025-01) | `▃▃█▃` |
@@ -90,8 +90,8 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1306 | `▁▁▁█` |
-| v140 | 1155 | `▁▁▁█` |
+| v153 | 1307 | `▁▁▁█` |
+| v140 | 1156 | `▁▁▁█` |
 | v150 | 517 | `▁▁▁█` |
 | v152 | 383 | `▁▁▁█` |
 | v149 | 353 | `▁▁▁█` |
@@ -101,7 +101,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| m:gmail | 4891 | `▆█▇▅` |
+| m:gmail | 4892 | `▆█▇▅` |
 | m:microsoftemail | 3993 | `▆█▆▅` |
 | m:yahooemail | 1575 | `▅▇▇█` |
 | m:comcast | 648 | `▅█▇▅` |
@@ -116,14 +116,14 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | feat:import_export | 1351 | `▇██▆` |
 | feat:addressbook | 1045 | `▇▇█▅` |
 | feat:junk | 999 | `▆▆█▆` |
-| feat:attachments | 968 | `▆█▇█` |
+| feat:attachments | 969 | `▆▇▇█` |
 | feat:filters | 859 | `▇█▇▅` |
 
 ### Top protocols
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| proto:imap | 3949 | `▇█▇▅` |
+| proto:imap | 3950 | `▇█▇▅` |
 | proto:smtp | 2458 | `▆█▇▅` |
 | proto:pop | 2457 | `▇█▇▆` |
 | proto:oauth | 981 | `▅█▅▆` |
@@ -145,9 +145,9 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 12421 | `▂▂▃█` |
+| os:windows | 12427 | `▂▂▃█` |
 | os:linux | 2370 | `▅▆▅█` |
-| os:macos | 1599 | `▄▄▄█` |
+| os:macos | 1601 | `▄▄▄█` |
 | os:other | 154 | `▁▁▁█` |
 | os:android | 129 | `▁▂▂█` |
 
@@ -157,7 +157,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 |:--|--:|:--|
 | macos:sonoma | 171 | `▂█▂▂` |
 | macos:sequoia | 165 | `▁▃█▃` |
-| macos:ventura | 157 | `█▂▂▁` |
+| macos:ventura | 158 | `█▂▂▁` |
 | macos:monterey | 86 | `█▆▄▂` |
 | macos:catalina | 80 | `█▆▇▃` |
 | macos:tahoe | 69 | `▁▁▄█` |
@@ -166,4 +166,4 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 _Notes: spikes detected at **monthly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-monthly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-monthly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-yearly-rollup.csv`._
 
-_Last updated: 2026-12-20 04:33 UTC_
+_Last updated: 2026-12-20 16:38 UTC_
