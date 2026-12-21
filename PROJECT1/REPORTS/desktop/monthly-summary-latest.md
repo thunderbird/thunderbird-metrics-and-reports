@@ -15,7 +15,7 @@ _For **engineering**: the support signals worth investigating this month vs last
 
 | | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 802 | 502 | ▼ -300 (-37%) |
+| Support questions (load) | 802 | 514 | ▼ -288 (-36%) |
 | Version × cause spikes flagged | 6 | 2 | ▼ -4 |
 | — of which **new** regressions | 0 | 0 | ▬ 0 |
 | Cause-level surges flagged | 1 | 1 | ▬ 0 |
@@ -39,7 +39,7 @@ Version-agnostic (a provider outage spans versions), vs a trailing-month baselin
 
 | Cause | Qs | Served | vs baseline | Rise | Example questions |
 |:--|--:|:--|--:|:--|:--|
-| m:mailcom | 9 | 100% ans · 1.1h | 1.0 | 9.0× | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") +4 |
+| m:mailcom | 11 | 91% ans · 1.4h | 1.0 | 11.0× | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") +6 |
 
 ## What moved
 
@@ -47,14 +47,14 @@ Version-agnostic (a provider outage spans versions), vs a trailing-month baselin
 
 | Cause clusters (provider / protocol / AV / feature) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| proto:imap | 82 | 34 | ▼ -48 (-59%) |
+| proto:imap | 82 | 35 | ▼ -47 (-57%) |
 | m:gmail | 85 | 41 | ▼ -44 (-52%) |
-| proto:smtp | 51 | 27 | ▼ -24 (-47%) |
 | m:spectrum | 29 | 5 | ▼ -24 (-83%) |
+| proto:smtp | 51 | 28 | ▼ -23 (-45%) |
 | proto:pop | 41 | 23 | ▼ -18 (-44%) |
 | feat:calendar | 24 | 8 | ▼ -16 (-67%) |
-| m:microsoftemail | 53 | 42 | ▼ -11 (-21%) |
-| m:mailcom | 0 | 9 | ▲ +9 |
+| m:mailcom | 0 | 11 | ▲ +11 |
+| feat:junk | 15 | 7 | ▼ -8 (-53%) |
 
 ### 🆕 New cause clusters (first appearance ever)
 
@@ -64,19 +64,19 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 190 | 128 | ▼ -62 (-33%) |
+| v153 | 190 | 134 | ▼ -56 (-29%) |
 | v160 | 158 | 12 | ▼ -146 (-92%) |
 | v159 | 158 | 3 | ▼ -155 (-98%) |
 | v161 | 53 | 80 | ▲ +27 (+51%) |
-| v162 | 1 | 125 | ▲ +124 |
+| v162 | 1 | 129 | ▲ +128 |
 | v140 | 34 | 19 | ▼ -15 (-44%) |
 
 ### Operating-system mix
 
 | Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 646 | 403 | ▼ -243 (-38%) |
-| os:linux | 68 | 55 | ▼ -13 (-19%) |
+| os:windows | 646 | 414 | ▼ -232 (-36%) |
+| os:linux | 68 | 56 | ▼ -12 (-18%) |
 | os:macos | 64 | 30 | ▼ -34 (-53%) |
 | os:android | 9 | 2 | ▼ -7 |
 | os:other | 3 | 3 | ▬ 0 |
@@ -85,15 +85,15 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Topic mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 194 | 111 | ▼ -83 (-43%) |
-| email-and-messaging | 81 | 49 | ▼ -32 (-40%) |
+| send-and-receive-email | 194 | 114 | ▼ -80 (-41%) |
+| email-and-messaging | 81 | 50 | ▼ -31 (-38%) |
 | account-management | 75 | 40 | ▼ -35 (-47%) |
 | customization | 56 | 44 | ▼ -12 (-21%) |
-| connectivity | 58 | 21 | ▼ -37 (-64%) |
-| passwords-and-sign-in | 37 | 39 | ▲ +2 (+5%) |
+| connectivity | 58 | 23 | ▼ -35 (-60%) |
+| passwords-and-sign-in | 37 | 42 | ▲ +5 (+14%) |
 
 ---
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-21 08:05 UTC_
+_Last updated: 2026-12-21 20:04 UTC_
