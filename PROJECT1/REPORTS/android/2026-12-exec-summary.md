@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Android support spikes"
 
 # December 2026: Thunderbird Android support spikes
 
-Executive summary for 2026-12. It covers 28 Thunderbird Android support questions. The tool wrote this page on 2026-12-20 07:09 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 30 Thunderbird Android support questions. The tool wrote this page on 2026-12-21 07:10 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -38,14 +38,14 @@ December 2026 is still in progress. The counts will grow.
 | version×cause (a release caused the problem) | 0 | 0 | 0 |
 | cause-level (mail host, protocol, antivirus, feature) | 0 | 0 | 0 |
 
-December 2026 holds 28 questions, about 2 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
+December 2026 holds 30 questions, about 2 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
 
-Only 4% of the December 2026 questions carry a Thunderbird version. The version×cause detector therefore cannot fire. Read its zero as missing data, not as a clean result.
+Only 3% of the December 2026 questions carry a Thunderbird version. The version×cause detector therefore cannot fire. Read its zero as missing data, not as a clean result.
 
 Three more numbers for context:
 
-- Volume: 28 questions. 9 of them (32%) carry a cause tag. The count per day was `▃▅▃▅▃▃▅▆█▁▁▅▃▆▃▃▅▃`, one block per day from December 1 to December 18.
-- Answers: 24 of the 28 questions (86%) got an answer from somebody other than the person who asked. The middle time to the first answer was 4.6 hours.
+- Volume: 30 questions. 11 of them (37%) carry a cause tag. The count per day was `▃▅▃▅▃▃▅▆█▁▁▅▃▆▃▃▅▃▁▅`, one block per day from December 1 to December 20.
+- Answers: 26 of the 30 questions (87%) got an answer from somebody other than the person who asked. The middle time to the first answer was 4.6 hours.
 - Release-adoption version spikes: 0. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
@@ -97,38 +97,39 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v161 | 1 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁` |
+| v161 | 1 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 
 The mail hosts named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| m:gmail | 2 | `▁▁▁▁▁▁█▁█▁▁▁▁▁▁▁▁▁` |
-| m:spectrum | 1 | `▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| m:microsoftemail | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| m:vodafone | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁` |
+| m:gmail | 3 | `▁▁▁▁▁▁█▁█▁▁▁▁▁▁▁▁▁▁█` |
+| m:spectrum | 1 | `▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| m:microsoftemail | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| m:vodafone | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁` |
 
 The Thunderbird features named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| feat:notifications | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁` |
-| feat:junk | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁` |
+| feat:junk | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁█` |
+| feat:notifications | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁` |
+| feat:signature | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█` |
 
 The protocols named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| proto:smtp | 2 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁█` |
-| proto:imap | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█` |
+| proto:smtp | 2 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁█▁▁` |
+| proto:imap | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁` |
 
 The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:android | 24 | `▃▆▁▆▃▁▆██▁▁▆▃█▃▃▃▃` |
-| os:macos | 1 | `▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| os:other | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁` |
+| os:android | 25 | `▃▆▁▆▃▁▆██▁▁▆▃█▃▃▃▃▁▃` |
+| os:macos | 1 | `▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| os:other | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁` |
 
 
 </details>
