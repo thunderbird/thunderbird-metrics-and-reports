@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Android support spikes"
 
 # December 2026: Thunderbird Android support spikes
 
-Executive summary for 2026-12. It covers 30 Thunderbird Android support questions. The tool wrote this page on 2026-12-21 07:10 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 30 Thunderbird Android support questions. The tool wrote this page on 2026-12-22 07:08 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
