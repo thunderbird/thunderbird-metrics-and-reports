@@ -5,10 +5,10 @@ title: WEEKLY: Thunderbird Desktop — Support Spike Report
 
 # WEEKLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2026-06-29 … 2026-12-21 · **weekly** grain · trailing 26 weeks · 5067 questions · no AI (regex + traditional stats)_
+_Generated 2026-06-29 … 2026-12-21 · **weekly** grain · trailing 26 weeks · 5071 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 5067 questions, 194.9/week avg
-- **Answered (non-creator):** 3954/5067 (78%)
+- **Volume:** 5071 questions, 195.0/week avg
+- **Answered (non-creator):** 3967/5071 (78%)
 - **First-answer time (median):** 2.9h (p25 0.9h / p75 10.3h)
 - **Total volume trend:** `▅▅▄▅▅▆▅▆▆▇▆▆▆▆█▆▆▅▅▆▅▅▅▅▅▂`
 
@@ -39,7 +39,7 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 | ↗ spreading | **7.1×** | 2026-10-26 | v158 × proto:oauth | 5 | ⚠️ 0% ans | [1614222](https://support.mozilla.org/questions/1614222 "Outlook.de receives mail but cannot send with OAuth2: “SmtpClientAuthentication ") [1614358](https://support.mozilla.org/questions/1614358 "Thunderbird has stopped downloading emails from Yahoo") [1614376](https://support.mozilla.org/questions/1614376 "Outlook email account can receive mail but loses authentication and stop sending") [1614513](https://support.mozilla.org/questions/1614513 "Thunderbird 158.1 receives emails from my new Outlook.com account but cannot sen") [1614656](https://support.mozilla.org/questions/1614656 "Authentication Failure (outlook)") · [explore ↗](explorer.html#grain=weekly&version=158&cause=proto:oauth&period=2026-10-26) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▇█▂▁▁▁▁▁▁▁` |
 | ↗ spreading | **6.2×** | 2026-10-12 | v158 × feat:addressbook | 6 | 67% ans · 9.1h | [1611900](https://support.mozilla.org/questions/1611900 "Address Books in Desktop Thundermail in Windows 11") [1612046](https://support.mozilla.org/questions/1612046 "Synching icloud contacts and calender") [1612277](https://support.mozilla.org/questions/1612277 "Thunderbird: profielen overbrengen naar nieuwe desktop is gelukt, adresboeken zi") [1612365](https://support.mozilla.org/questions/1612365 "Update crashed program and it only loads Xfinity now...Will deleteing it and re-") [1612545](https://support.mozilla.org/questions/1612545 "Ich kann mein Adressbuch nicht mehr finden") [1612659](https://support.mozilla.org/questions/1612659 "Adresboek herstellen") · [explore ↗](explorer.html#grain=weekly&version=158&cause=feat:addressbook&period=2026-10-12) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▇▁▁▁▁▁▁▁▁▁` |
 | ↗ spreading | **5.4×** | 2026-10-26 | v159 × feat:calendar | 10 | 70% ans · 17.5h | [1614718](https://support.mozilla.org/questions/1614718 "How do I turn off the sound for event notifications in the calendar?") [1614764](https://support.mozilla.org/questions/1614764 "My calendar stopped working (will not load my calendars), cannot change day , mo") [1614798](https://support.mozilla.org/questions/1614798 "Das Update killt den Kalender") [1614819](https://support.mozilla.org/questions/1614819 "il calendario non funziona") [1614962](https://support.mozilla.org/questions/1614962 "159.0 - Calendar is blanked post-update, & my Advanced Settings screens don't ma") [1615035](https://support.mozilla.org/questions/1615035 "How do I connect to a Microsoft 365 calendar with the new 159 version of Thunder") +4 · [explore ↗](explorer.html#grain=weekly&version=159&cause=feat:calendar&period=2026-10-26) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▅▁▁▁▁▁▁▁` |
-| ↗ spreading | **4.8×** | 2026-12-21 | v162 × proto:smtp | 4 | ⚠️ 50% ans · 11.1h | [1624480](https://support.mozilla.org/questions/1624480 "I cannot send or reply to emails and have received the attached error message.") [1624562](https://support.mozilla.org/questions/1624562 "How can I fix gmail smtp settings which are not allowing outgoing messages") [1624606](https://support.mozilla.org/questions/1624606 "I can't send emails. Thunderbird reports my mailbox is 100% full and it's not.") [1624607](https://support.mozilla.org/questions/1624607 "I am adding to my request for support with a SMTP Screenshot") · [explore ↗](explorer.html#grain=weekly&version=162&cause=proto:smtp&period=2026-12-21) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▅█` |
+| ↗ spreading | **4.2×** | 2026-12-21 | v162 × proto:smtp | 4 | 100% ans · 12.4h | [1624480](https://support.mozilla.org/questions/1624480 "I cannot send or reply to emails and have received the attached error message.") [1624562](https://support.mozilla.org/questions/1624562 "How can I fix gmail smtp settings which are not allowing outgoing messages") [1624606](https://support.mozilla.org/questions/1624606 "I can't send emails. Thunderbird reports my mailbox is 100% full and it's not.") [1624607](https://support.mozilla.org/questions/1624607 "I am adding to my request for support with a SMTP Screenshot") · [explore ↗](explorer.html#grain=weekly&version=162&cause=proto:smtp&period=2026-12-21) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▅█` |
 | ↗ spreading | **4.1×** | 2026-08-24 | v153 × m:spectrum | 4 | 100% ans · 123.2h | [1600000](https://support.mozilla.org/questions/1600000 "Suddenly can't send/receive Spectrum emails") [1600041](https://support.mozilla.org/questions/1600041 "I can receive but not send emails") [1600103](https://support.mozilla.org/questions/1600103 "Cannot send or receive email. (locked duplicate)") [1601143](https://support.mozilla.org/questions/1601143 "IMAP accounts no longer update - Charter/Spectrum email hosting") · [explore ↗](explorer.html#grain=weekly&version=153&cause=m:spectrum&period=2026-08-24) | `▁▁▁▂▁▅▅█▇▂▁▁▂▂▁▂▁▁▄█▅▁▂▁▁▁` |
 | ↗ spreading | **3.8×** | 2026-09-07 | v155 × feat:filters | 7 | 86% ans · 8.4h | [1602761](https://support.mozilla.org/questions/1602761 "Version 155.0 64 bit -- filters now totally non selective.  Fires on all message") [1602820](https://support.mozilla.org/questions/1602820 "Email filter problem after update") [1602914](https://support.mozilla.org/questions/1602914 "Message filters screwed up in Thuderbird 155") [1602916](https://support.mozilla.org/questions/1602916 "message filters have stopped working.") [1603094](https://support.mozilla.org/questions/1603094 "Cuando bajo los correos estos no respetan la regla de filtro de mensaje y la may") [1603242](https://support.mozilla.org/questions/1603242 "For every filter I get a message saying that the filter could not be applied.") +1 · [explore ↗](explorer.html#grain=weekly&version=155&cause=feat:filters&period=2026-09-07) | `▁▁▁▁▁▁▁▁▁▄█▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↗ spreading | **3.7×** | 2026-11-16 | v160 × m:comcast | 4 | 100% ans · 3.0h | [1618507](https://support.mozilla.org/questions/1618507 "There's no message preview in 3 row cards view") [1619426](https://support.mozilla.org/questions/1619426 "Is it possible to  get Thunderbird  email bon my phone and pc atvthe same  eithb") [1619429](https://support.mozilla.org/questions/1619429 "Sync emails  with  pc and Samsung  phone (locked duplicate)") [1619430](https://support.mozilla.org/questions/1619430 "Thunderbird    oin  pc and  Samsung phone") · [explore ↗](explorer.html#grain=weekly&version=160&cause=m:comcast&period=2026-11-16) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▃▁▁▁` |
@@ -108,7 +108,7 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| m:gmail | 444 | `▆▅▄▅▄▅▄▆▄▅▆▄▄▄▆▆▇▄▅█▆▄▃▆▄▁` |
+| m:gmail | 445 | `▆▅▄▅▄▅▄▆▄▅▆▄▄▄▆▆▇▄▅█▆▄▃▆▄▂` |
 | m:microsoftemail | 323 | `▅▄▃▃▃▅▅▄▄▄▅█▅█▅▄▅▅▃▅▅▄▆▅▅▂` |
 | m:yahooemail | 255 | `▅▃▂▃▅▆▇▄▃▅█▆▅▆▇▃▅▄▃▃▃▃▃▅▄▁` |
 | m:spectrum | 103 | `▁▂▁▁▁▂▂▆█▅▄▂▃▂▂▂▂▁▄▆▆▁▂▁▂▁` |
@@ -152,9 +152,9 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 4119 | `▄▄▄▅▄▅▅▆▆▇▆▆▆▆█▅▅▅▅▅▅▅▅▄▅▂` |
-| os:linux | 430 | `▅▂▄▅▆█▇▄▅▅▅▃▄▇▆▅▅▆▆▅▄▄▆▆▅▁` |
-| os:macos | 331 | `▄▅▄▃▃▇▆▄▄▄▆▅▆▅▆▇▆▆▂█▆▅▄▄▅▂` |
+| os:windows | 4121 | `▄▄▄▅▄▅▅▆▆▇▆▆▆▆█▅▅▅▅▅▅▅▅▄▅▂` |
+| os:linux | 431 | `▅▂▄▅▆█▇▄▅▅▅▃▄▇▆▅▅▆▆▅▄▄▆▆▅▂` |
+| os:macos | 332 | `▄▅▄▃▃▇▆▄▄▄▆▅▆▅▆▇▆▆▂█▆▅▄▄▅▂` |
 | os:android | 42 | `▅▇▁▂▂▅▄▅▂▄▁▄▂▂▄▂▇▁▁█▄▄▁▁▄▁` |
 | os:other | 40 | `█▂▃▃▃▅▁▁▃▅▂▂▃▃▅▃▃▁▁▂▂▂▁▃▂▁` |
 
@@ -173,4 +173,4 @@ Causes surging **regardless of version** vs a trailing week baseline — provide
 
 _Notes: spikes detected at **weekly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-weekly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-weekly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-weekly-rollup.csv`._
 
-_Last updated: 2026-12-22 04:32 UTC_
+_Last updated: 2026-12-22 16:37 UTC_

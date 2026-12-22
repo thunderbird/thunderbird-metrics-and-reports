@@ -508,7 +508,7 @@ period,dim,value,count
 2026-11-30,mail_provider,m:gmail,8
 2026-12-07,mail_provider,m:gmail,21
 2026-12-14,mail_provider,m:gmail,12
-2026-12-21,mail_provider,m:gmail,2
+2026-12-21,mail_provider,m:gmail,3
 2026-07-06,mail_provider,m:gmx,1
 2026-07-13,mail_provider,m:gmx,1
 2026-07-20,mail_provider,m:gmx,1
@@ -844,7 +844,7 @@ period,dim,value,count
 2026-11-30,os,os:linux,21
 2026-12-07,os,os:linux,22
 2026-12-14,os,os:linux,15
-2026-12-21,os,os:linux,2
+2026-12-21,os,os:linux,3
 2026-06-29,os,os:macos,11
 2026-07-06,os,os:macos,14
 2026-07-13,os,os:macos,10
@@ -870,7 +870,7 @@ period,dim,value,count
 2026-11-30,os,os:macos,9
 2026-12-07,os,os:macos,10
 2026-12-14,os,os:macos,12
-2026-12-21,os,os:macos,2
+2026-12-21,os,os:macos,3
 2026-06-29,os,os:other,6
 2026-07-06,os,os:other,1
 2026-07-13,os,os:other,2
@@ -916,7 +916,7 @@ period,dim,value,count
 2026-11-30,os,os:windows,140
 2026-12-07,os,os:windows,129
 2026-12-14,os,os:windows,152
-2026-12-21,os,os:windows,24
+2026-12-21,os,os:windows,26
 2026-07-06,protocol,proto:caldav,1
 2026-07-20,protocol,proto:caldav,2
 2026-08-24,protocol,proto:caldav,1
@@ -1319,7 +1319,7 @@ period,dim,value,count
 2026-11-30,tb_version_major,162,2
 2026-12-07,tb_version_major,162,40
 2026-12-14,tb_version_major,162,81
-2026-12-21,tb_version_major,162,16
+2026-12-21,tb_version_major,162,18
 2026-11-23,tb_version_major,163,1
 2026-08-24,tb_version_major,170,1
 2026-08-24,tb_version_major,176,1
@@ -1348,4 +1348,4 @@ period,dim,value,count
 2026-11-30,total,all,172
 2026-12-07,total,all,166
 2026-12-14,total,all,186
-2026-12-21,total,all,29
+2026-12-21,total,all,33

@@ -35,6 +35,7 @@ period,dim,value,count
 2026-12-20 12:00,mail_provider,m:gmail,1
 2026-12-21 17:00,mail_provider,m:gmail,1
 2026-12-22 01:00,mail_provider,m:gmail,1
+2026-12-22 11:00,mail_provider,m:gmail,1
 2026-12-18 09:00,mail_provider,m:kpn,1
 2026-12-18 19:00,mail_provider,m:mailcom,2
 2026-12-18 21:00,mail_provider,m:mailcom,1
@@ -73,7 +74,6 @@ period,dim,value,count
 2026-12-17 15:00,mail_provider,m:yahooemail,1
 2026-12-17 19:00,mail_provider,m:yahooemail,1
 2026-12-19 12:00,mail_provider,m:yahooemail,1
-2026-12-15 07:00,os,os:android,1
 2026-12-17 19:00,os,os:android,1
 2026-12-16 05:00,os,os:linux,1
 2026-12-16 07:00,os,os:linux,1
@@ -87,7 +87,7 @@ period,dim,value,count
 2026-12-19 18:00,os,os:linux,1
 2026-12-21 16:00,os,os:linux,1
 2026-12-21 17:00,os,os:linux,1
-2026-12-15 14:00,os,os:macos,1
+2026-12-22 11:00,os,os:linux,1
 2026-12-16 00:00,os,os:macos,1
 2026-12-17 10:00,os,os:macos,1
 2026-12-17 18:00,os,os:macos,1
@@ -100,13 +100,7 @@ period,dim,value,count
 2026-12-20 22:00,os,os:macos,1
 2026-12-21 16:00,os,os:macos,1
 2026-12-21 21:00,os,os:macos,1
-2026-12-15 04:00,os,os:windows,1
-2026-12-15 05:00,os,os:windows,2
-2026-12-15 09:00,os,os:windows,1
-2026-12-15 10:00,os,os:windows,1
-2026-12-15 11:00,os,os:windows,1
-2026-12-15 14:00,os,os:windows,1
-2026-12-15 15:00,os,os:windows,1
+2026-12-22 08:00,os,os:macos,1
 2026-12-15 16:00,os,os:windows,1
 2026-12-15 17:00,os,os:windows,1
 2026-12-15 18:00,os,os:windows,1
@@ -200,6 +194,8 @@ period,dim,value,count
 2026-12-21 23:00,os,os:windows,2
 2026-12-22 01:00,os,os:windows,3
 2026-12-22 03:00,os,os:windows,1
+2026-12-22 08:00,os,os:windows,1
+2026-12-22 15:00,os,os:windows,1
 2026-12-17 21:00,protocol,proto:caldav,1
 2026-12-17 21:00,protocol,proto:ews,1
 2026-12-16 20:00,protocol,proto:imap,1
@@ -252,12 +248,9 @@ period,dim,value,count
 2026-12-19 14:00,tb_version_major,149,1
 2026-12-19 21:00,tb_version_major,149,1
 2026-12-22 03:00,tb_version_major,149,1
-2026-12-15 05:00,tb_version_major,150,1
 2026-12-16 00:00,tb_version_major,150,1
 2026-12-16 16:00,tb_version_major,150,1
 2026-12-17 16:00,tb_version_major,150,1
-2026-12-15 09:00,tb_version_major,153,1
-2026-12-15 15:00,tb_version_major,153,1
 2026-12-15 18:00,tb_version_major,153,1
 2026-12-16 00:00,tb_version_major,153,1
 2026-12-16 03:00,tb_version_major,153,1
@@ -293,10 +286,6 @@ period,dim,value,count
 2026-12-16 05:00,tb_version_major,159,1
 2026-12-17 15:00,tb_version_major,159,1
 2026-12-19 13:00,tb_version_major,160,1
-2026-12-15 04:00,tb_version_major,161,1
-2026-12-15 10:00,tb_version_major,162,1
-2026-12-15 11:00,tb_version_major,162,1
-2026-12-15 14:00,tb_version_major,162,2
 2026-12-15 16:00,tb_version_major,162,1
 2026-12-15 17:00,tb_version_major,162,1
 2026-12-15 19:00,tb_version_major,162,1
@@ -357,15 +346,8 @@ period,dim,value,count
 2026-12-21 21:00,tb_version_major,162,1
 2026-12-21 23:00,tb_version_major,162,1
 2026-12-22 01:00,tb_version_major,162,2
-2026-12-15 04:00,total,all,1
-2026-12-15 05:00,total,all,2
-2026-12-15 07:00,total,all,1
-2026-12-15 09:00,total,all,1
-2026-12-15 10:00,total,all,1
-2026-12-15 11:00,total,all,1
-2026-12-15 12:00,total,all,2
-2026-12-15 14:00,total,all,2
-2026-12-15 15:00,total,all,1
+2026-12-22 08:00,tb_version_major,162,1
+2026-12-22 15:00,tb_version_major,162,1
 2026-12-15 16:00,total,all,1
 2026-12-15 17:00,total,all,1
 2026-12-15 18:00,total,all,1
@@ -468,3 +450,6 @@ period,dim,value,count
 2026-12-21 23:00,total,all,2
 2026-12-22 01:00,total,all,3
 2026-12-22 03:00,total,all,1
+2026-12-22 08:00,total,all,2
+2026-12-22 11:00,total,all,1
+2026-12-22 15:00,total,all,1
