@@ -86,11 +86,11 @@ period,dim,value,count
 2023,feature,feat:attachments,203
 2024,feature,feat:attachments,250
 2025,feature,feat:attachments,246
-2026,feature,feat:attachments,271
+2026,feature,feat:attachments,272
 2023,feature,feat:calendar,356
 2024,feature,feat:calendar,384
 2025,feature,feat:calendar,389
-2026,feature,feat:calendar,267
+2026,feature,feat:calendar,268
 2023,feature,feat:encryption,55
 2024,feature,feat:encryption,50
 2025,feature,feat:encryption,53
@@ -102,11 +102,11 @@ period,dim,value,count
 2023,feature,feat:import_export,339
 2024,feature,feat:import_export,374
 2025,feature,feat:import_export,378
-2026,feature,feat:import_export,260
+2026,feature,feat:import_export,261
 2023,feature,feat:junk,221
 2024,feature,feat:junk,222
 2025,feature,feat:junk,329
-2026,feature,feat:junk,228
+2026,feature,feat:junk,229
 2023,feature,feat:notifications,47
 2024,feature,feat:notifications,75
 2025,feature,feat:notifications,96
@@ -118,7 +118,7 @@ period,dim,value,count
 2023,feature,feat:search,151
 2024,feature,feat:search,172
 2025,feature,feat:search,158
-2026,feature,feat:search,83
+2026,feature,feat:search,84
 2023,feature,feat:signature,57
 2024,feature,feat:signature,77
 2025,feature,feat:signature,90
@@ -215,7 +215,7 @@ period,dim,value,count
 2023,mail_provider,m:earthlink,39
 2024,mail_provider,m:earthlink,46
 2025,mail_provider,m:earthlink,45
-2026,mail_provider,m:earthlink,27
+2026,mail_provider,m:earthlink,28
 2023,mail_provider,m:fastmail,16
 2024,mail_provider,m:fastmail,8
 2025,mail_provider,m:fastmail,19
@@ -243,7 +243,7 @@ period,dim,value,count
 2023,mail_provider,m:gmail,1173
 2024,mail_provider,m:gmail,1535
 2025,mail_provider,m:gmail,1278
-2026,mail_provider,m:gmail,909
+2026,mail_provider,m:gmail,910
 2023,mail_provider,m:gmx,39
 2024,mail_provider,m:gmx,35
 2025,mail_provider,m:gmx,31
@@ -270,7 +270,7 @@ period,dim,value,count
 2023,mail_provider,m:mailcom,16
 2024,mail_provider,m:mailcom,11
 2025,mail_provider,m:mailcom,10
-2026,mail_provider,m:mailcom,28
+2026,mail_provider,m:mailcom,30
 2023,mail_provider,m:mailfence,20
 2024,mail_provider,m:mailfence,19
 2025,mail_provider,m:mailfence,13
@@ -286,7 +286,7 @@ period,dim,value,count
 2023,mail_provider,m:microsoftemail,972
 2024,mail_provider,m:microsoftemail,1357
 2025,mail_provider,m:microsoftemail,948
-2026,mail_provider,m:microsoftemail,722
+2026,mail_provider,m:microsoftemail,723
 2023,mail_provider,m:onecom,4
 2024,mail_provider,m:onecom,10
 2025,mail_provider,m:onecom,10
@@ -297,7 +297,7 @@ period,dim,value,count
 2023,mail_provider,m:optimum,25
 2024,mail_provider,m:optimum,16
 2025,mail_provider,m:optimum,9
-2026,mail_provider,m:optimum,10
+2026,mail_provider,m:optimum,11
 2023,mail_provider,m:orange,17
 2024,mail_provider,m:orange,39
 2025,mail_provider,m:orange,64
@@ -368,7 +368,7 @@ period,dim,value,count
 2023,mail_provider,m:verizon,36
 2024,mail_provider,m:verizon,55
 2025,mail_provider,m:verizon,42
-2026,mail_provider,m:verizon,17
+2026,mail_provider,m:verizon,18
 2023,mail_provider,m:virgilio,17
 2024,mail_provider,m:virgilio,10
 2025,mail_provider,m:virgilio,19
@@ -400,7 +400,7 @@ period,dim,value,count
 2023,mail_provider,m:yahooemail,279
 2024,mail_provider,m:yahooemail,414
 2025,mail_provider,m:yahooemail,394
-2026,mail_provider,m:yahooemail,488
+2026,mail_provider,m:yahooemail,489
 2023,mail_provider,m:yandex,17
 2024,mail_provider,m:yandex,8
 2025,mail_provider,m:yandex,7
@@ -431,7 +431,7 @@ period,dim,value,count
 2023,os,os:windows,1448
 2024,os,os:windows,1532
 2025,os,os:windows,1701
-2026,os,os:windows,7778
+2026,os,os:windows,7792
 2023,protocol,proto:caldav,65
 2024,protocol,proto:caldav,51
 2025,protocol,proto:caldav,50
@@ -447,7 +447,7 @@ period,dim,value,count
 2023,protocol,proto:imap,991
 2024,protocol,proto:imap,1203
 2025,protocol,proto:imap,989
-2026,protocol,proto:imap,769
+2026,protocol,proto:imap,771
 2023,protocol,proto:oauth,210
 2024,protocol,proto:oauth,349
 2025,protocol,proto:oauth,180
@@ -455,11 +455,11 @@ period,dim,value,count
 2023,protocol,proto:pop,610
 2024,protocol,proto:pop,741
 2025,protocol,proto:pop,622
-2026,protocol,proto:pop,487
+2026,protocol,proto:pop,488
 2023,protocol,proto:smtp,587
 2024,protocol,proto:smtp,770
 2025,protocol,proto:smtp,618
-2026,protocol,proto:smtp,488
+2026,protocol,proto:smtp,489
 2026,tb_version_major,102,20
 2026,tb_version_major,104,1
 2026,tb_version_major,115,207
@@ -469,7 +469,7 @@ period,dim,value,count
 2026,tb_version_major,138,2
 2026,tb_version_major,139,5
 2025,tb_version_major,140,1
-2026,tb_version_major,140,1155
+2026,tb_version_major,140,1156
 2026,tb_version_major,141,1
 2025,tb_version_major,142,1
 2026,tb_version_major,142,5
@@ -483,7 +483,7 @@ period,dim,value,count
 2026,tb_version_major,150,517
 2026,tb_version_major,151,340
 2026,tb_version_major,152,383
-2026,tb_version_major,153,1318
+2026,tb_version_major,153,1320
 2026,tb_version_major,154,253
 2026,tb_version_major,155,244
 2026,tb_version_major,156,224
@@ -492,11 +492,11 @@ period,dim,value,count
 2026,tb_version_major,159,210
 2026,tb_version_major,160,172
 2026,tb_version_major,161,133
-2026,tb_version_major,162,141
+2026,tb_version_major,162,151
 2026,tb_version_major,163,1
 2026,tb_version_major,170,1
 2026,tb_version_major,176,1
 2023,total,all,12070
 2024,total,all,15379
 2025,total,all,15171
-2026,total,all,10145
+2026,total,all,10159
