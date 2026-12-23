@@ -9,13 +9,13 @@ title: Desktop Engineering Support Summary — December 2026
 
 _For **engineering**: the support signals worth investigating this month vs last — flagged incidents, moving cause clusters, and release adoption. (Community/support-ops KPIs — answered & solved rates, response time — are a separate upcoming report.) Non-AI: regex + traditional stats._
 
-> ⚠️ **December 2026 is in progress** — data through day 22 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
+> ⚠️ **December 2026 is in progress** — data through day 23 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
 
 ## Headline
 
 | | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 802 | 532 | ▼ -270 (-34%) |
+| Support questions (load) | 802 | 546 | ▼ -256 (-32%) |
 | Version × cause spikes flagged | 6 | 2 | ▼ -4 |
 | — of which **new** regressions | 0 | 0 | ▬ 0 |
 | Cause-level surges flagged | 1 | 1 | ▬ 0 |
@@ -39,7 +39,7 @@ Version-agnostic (a provider outage spans versions), vs a trailing-month baselin
 
 | Cause | Qs | Served | vs baseline | Rise | Example questions |
 |:--|--:|:--|--:|:--|:--|
-| m:mailcom | 12 | 100% ans · 1.0h | 1.0 | 12.0× | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") +7 |
+| m:mailcom | 14 | 100% ans · 1.0h | 1.0 | 14.0× | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") +9 |
 
 ## What moved
 
@@ -47,14 +47,14 @@ Version-agnostic (a provider outage spans versions), vs a trailing-month baselin
 
 | Cause clusters (provider / protocol / AV / feature) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| proto:imap | 82 | 36 | ▼ -46 (-56%) |
-| m:gmail | 85 | 44 | ▼ -41 (-48%) |
+| proto:imap | 82 | 38 | ▼ -44 (-54%) |
+| m:gmail | 85 | 45 | ▼ -40 (-47%) |
 | m:spectrum | 29 | 5 | ▼ -24 (-83%) |
-| proto:smtp | 51 | 31 | ▼ -20 (-39%) |
-| proto:pop | 41 | 24 | ▼ -17 (-41%) |
-| feat:calendar | 24 | 8 | ▼ -16 (-67%) |
-| m:mailcom | 0 | 12 | ▲ +12 |
-| feat:junk | 15 | 8 | ▼ -7 (-47%) |
+| proto:smtp | 51 | 32 | ▼ -19 (-37%) |
+| proto:pop | 41 | 25 | ▼ -16 (-39%) |
+| feat:calendar | 24 | 9 | ▼ -15 (-62%) |
+| m:mailcom | 0 | 14 | ▲ +14 |
+| feat:junk | 15 | 9 | ▼ -6 (-40%) |
 
 ### 🆕 New cause clusters (first appearance ever)
 
@@ -64,18 +64,18 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 190 | 137 | ▼ -53 (-28%) |
+| v153 | 190 | 139 | ▼ -51 (-27%) |
 | v160 | 158 | 12 | ▼ -146 (-92%) |
 | v159 | 158 | 3 | ▼ -155 (-98%) |
-| v162 | 1 | 140 | ▲ +139 |
+| v162 | 1 | 150 | ▲ +149 |
 | v161 | 53 | 80 | ▲ +27 (+51%) |
-| v140 | 34 | 19 | ▼ -15 (-44%) |
+| v140 | 34 | 20 | ▼ -14 (-41%) |
 
 ### Operating-system mix
 
 | Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 646 | 426 | ▼ -220 (-34%) |
+| os:windows | 646 | 440 | ▼ -206 (-32%) |
 | os:linux | 68 | 58 | ▼ -10 (-15%) |
 | os:macos | 64 | 33 | ▼ -31 (-48%) |
 | os:android | 9 | 2 | ▼ -7 |
@@ -85,15 +85,15 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Topic mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 194 | 120 | ▼ -74 (-38%) |
-| email-and-messaging | 81 | 52 | ▼ -29 (-36%) |
-| account-management | 75 | 40 | ▼ -35 (-47%) |
+| send-and-receive-email | 194 | 124 | ▼ -70 (-36%) |
+| email-and-messaging | 81 | 53 | ▼ -28 (-35%) |
+| account-management | 75 | 41 | ▼ -34 (-45%) |
 | customization | 56 | 44 | ▼ -12 (-21%) |
+| passwords-and-sign-in | 37 | 46 | ▲ +9 (+24%) |
 | connectivity | 58 | 24 | ▼ -34 (-59%) |
-| passwords-and-sign-in | 37 | 44 | ▲ +7 (+19%) |
 
 ---
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-22 20:04 UTC_
+_Last updated: 2026-12-23 08:05 UTC_
