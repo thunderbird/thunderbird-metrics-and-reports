@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Android support spikes"
 
 # December 2026: Thunderbird Android support spikes
 
-Executive summary for 2026-12. It covers 31 Thunderbird Android support questions. The tool wrote this page on 2026-12-23 07:09 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 33 Thunderbird Android support questions. The tool wrote this page on 2026-12-24 07:09 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -38,14 +38,14 @@ December 2026 is still in progress. The counts will grow.
 | version×cause (a release caused the problem) | 0 | 0 | 0 |
 | cause-level (mail host, protocol, antivirus, feature) | 0 | 0 | 0 |
 
-December 2026 holds 31 questions, about 1 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
+December 2026 holds 33 questions, about 1 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
 
-Only 3% of the December 2026 questions carry a Thunderbird version. The version×cause detector therefore cannot fire. Read its zero as missing data, not as a clean result.
+Only 9% of the December 2026 questions carry a Thunderbird version. The version×cause detector therefore cannot fire. Read its zero as missing data, not as a clean result.
 
 Three more numbers for context:
 
-- Volume: 31 questions. 11 of them (35%) carry a cause tag. The count per day was `▃▅▃▅▃▃▅▆█▁▁▅▃▆▃▃▅▃▁▅▁▃`, one block per day from December 1 to December 22.
-- Answers: 27 of the 31 questions (87%) got an answer from somebody other than the person who asked. The middle time to the first answer was 3.6 hours.
+- Volume: 33 questions. 11 of them (33%) carry a cause tag. The count per day was `▃▅▃▅▃▃▅▆█▁▁▅▃▆▃▃▅▃▁▅▁▃▅`, one block per day from December 1 to December 23.
+- Answers: 27 of the 33 questions (82%) got an answer from somebody other than the person who asked. The middle time to the first answer was 3.6 hours.
 - Release-adoption version spikes: 0. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
@@ -97,39 +97,40 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v161 | 1 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| v162 | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█` |
+| v161 | 1 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 
 The mail hosts named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| m:gmail | 3 | `▁▁▁▁▁▁█▁█▁▁▁▁▁▁▁▁▁▁█▁▁` |
-| m:spectrum | 1 | `▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| m:microsoftemail | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| m:vodafone | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁` |
+| m:gmail | 3 | `▁▁▁▁▁▁█▁█▁▁▁▁▁▁▁▁▁▁█▁▁▁` |
+| m:spectrum | 1 | `▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| m:microsoftemail | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| m:vodafone | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁` |
 
 The Thunderbird features named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| feat:junk | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁█▁▁` |
-| feat:notifications | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁` |
-| feat:signature | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁` |
+| feat:junk | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁█▁▁▁` |
+| feat:notifications | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁` |
+| feat:signature | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁` |
 
 The protocols named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| proto:smtp | 2 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁` |
-| proto:imap | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁` |
+| proto:smtp | 2 | `▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁` |
+| proto:imap | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁` |
 
 The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:android | 26 | `▃▆▁▆▃▁▆██▁▁▆▃█▃▃▃▃▁▃▁▃` |
-| os:macos | 1 | `▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| os:other | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁` |
+| os:android | 28 | `▃▆▁▆▃▁▆██▁▁▆▃█▃▃▃▃▁▃▁▃▆` |
+| os:macos | 1 | `▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| os:other | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁` |
 
 
 </details>
