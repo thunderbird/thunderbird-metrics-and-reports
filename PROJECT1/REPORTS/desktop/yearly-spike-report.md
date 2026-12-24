@@ -5,10 +5,10 @@ title: YEARLY: Thunderbird Desktop — Support Spike Report
 
 # YEARLY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2023 … 2026 · **yearly** grain · all history · 52785 questions · no AI (regex + traditional stats)_
+_Generated 2023 … 2026 · **yearly** grain · all history · 52798 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 52785 questions, 13196.2/year avg
-- **Answered (non-creator):** 40088/52785 (76%)
+- **Volume:** 52798 questions, 13199.5/year avg
+- **Answered (non-creator):** 40097/52798 (76%)
 - **First-answer time (median):** 3.5h (p25 1.0h / p75 12.7h)
 - **Total volume trend:** `▆██▆`
 
@@ -24,9 +24,9 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 | Signal | Lift | When | Version × Cause | Qs | Served | Example questions | Trend |
 |:--|---:|:--|:--|--:|:--|:--|:--|
 | 🆕 new | **31.7×** | 2026-10 | v115 × m:att | 5 | 100% ans · 113.3h | [1609983](https://support.mozilla.org/questions/1609983 "I cannot bring mail from AT&T  into my Thunderbird app on my home computer, what") [1610152](https://support.mozilla.org/questions/1610152 "Certificate revoked for inbound.att.net?  What do we do?") [1610310](https://support.mozilla.org/questions/1610310 "New Messages go only to Local Folder; Account Inbox is bypassed and has no F5 fu") [1610321](https://support.mozilla.org/questions/1610321 "I can't recieve emails but can send the certification is revoked for inbound.att") [1610518](https://support.mozilla.org/questions/1610518 "suddenly can't retrieve ATT Yahoo emails with Thunderbird after trying every sug") · [explore ↗](explorer.html#grain=monthly&version=115&cause=m:att&period=2026-10) | `▁▁▁█` |
-| 🆕 new | **15.9×** | 2026-12 | v153 × m:mailcom | 6 | 100% ans · 1.2h | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") [1624500](https://support.mozilla.org/questions/1624500 "continua a non accettare la password") [1624538](https://support.mozilla.org/questions/1624538 "connection to mailserver (imap.mail.com) fails") · [explore ↗](explorer.html#grain=monthly&version=153&cause=m:mailcom&period=2026-12) | `▁▁▁█` |
-| 🆕 new | **14.6×** | 2026-08 | v154 × feat:printing | 29 | 79% ans · 4.3h | [1596686](https://support.mozilla.org/questions/1596686 "Cannot print Pdf files from within Thunderbird") [1599257](https://support.mozilla.org/questions/1599257 "Print emails") [1599261](https://support.mozilla.org/questions/1599261 "Perchè non si riesce a stampare diretta mente da Thunderbird un allegato ad un m") [1599285](https://support.mozilla.org/questions/1599285 "PDF attachments now blank when printed.  Worked great til today.") [1599333](https://support.mozilla.org/questions/1599333 "can not print attachments") [1599495](https://support.mozilla.org/questions/1599495 "Thunderbird can't print files") +23 · [explore ↗](explorer.html#grain=monthly&version=154&cause=feat:printing&period=2026-08) | `▁▁▁█` |
-| 🆕 new | **14.3×** | 2026-12 | v162 × m:mailcom | 6 | 100% ans · 1.1h | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") [1624550](https://support.mozilla.org/questions/1624550 "Cannot access my email messages since update to 162.0") [1624751](https://support.mozilla.org/questions/1624751 "Authentications Error with Mail.com") · [explore ↗](explorer.html#grain=monthly&version=162&cause=m:mailcom&period=2026-12) | `▁▁▁█` |
+| 🆕 new | **15.3×** | 2026-12 | v162 × m:mailcom | 7 | 100% ans · 1.1h | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") [1624550](https://support.mozilla.org/questions/1624550 "Cannot access my email messages since update to 162.0") [1624751](https://support.mozilla.org/questions/1624751 "Authentications Error with Mail.com") +1 · [explore ↗](explorer.html#grain=monthly&version=162&cause=m:mailcom&period=2026-12) | `▁▁▁█` |
+| 🆕 new | **14.9×** | 2026-12 | v153 × m:mailcom | 6 | 100% ans · 1.2h | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") [1624500](https://support.mozilla.org/questions/1624500 "continua a non accettare la password") [1624538](https://support.mozilla.org/questions/1624538 "connection to mailserver (imap.mail.com) fails") · [explore ↗](explorer.html#grain=monthly&version=153&cause=m:mailcom&period=2026-12) | `▁▁▁█` |
+| 🆕 new | **14.7×** | 2026-08 | v154 × feat:printing | 29 | 79% ans · 4.3h | [1596686](https://support.mozilla.org/questions/1596686 "Cannot print Pdf files from within Thunderbird") [1599257](https://support.mozilla.org/questions/1599257 "Print emails") [1599261](https://support.mozilla.org/questions/1599261 "Perchè non si riesce a stampare diretta mente da Thunderbird un allegato ad un m") [1599285](https://support.mozilla.org/questions/1599285 "PDF attachments now blank when printed.  Worked great til today.") [1599333](https://support.mozilla.org/questions/1599333 "can not print attachments") [1599495](https://support.mozilla.org/questions/1599495 "Thunderbird can't print files") +23 · [explore ↗](explorer.html#grain=monthly&version=154&cause=feat:printing&period=2026-08) | `▁▁▁█` |
 | 🆕 new | **14.0×** | 2026-10 | v140 × m:att | 5 | 80% ans · 16.5h | [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") [1610259](https://support.mozilla.org/questions/1610259 "Why Thunderbird on Linux will no longer connect to att.net email with POP3.") [1610309](https://support.mozilla.org/questions/1610309 "AOL setup on MX Linux... fails authentication SOLVED by mailnews.oauth.usePrivat") [1613507](https://support.mozilla.org/questions/1613507 "USPS mail tracking e-mails hanging ATT/Yahoo (bug2080830)") · [explore ↗](explorer.html#grain=monthly&version=140&cause=m:att&period=2026-10) | `▁▁▁█` |
 | 🆕 new | **11.0×** | 2026-09 | v153 × m:alice_it | 9 | 100% ans · 3.1h | [1605600](https://support.mozilla.org/questions/1605600 "Risposta alle mail diversa da prima") [1606403](https://support.mozilla.org/questions/1606403 "non ricevo posta su pino.[RIMOSSO]@alice.it, sono con starlink, nè riesco a invi") [1606888](https://support.mozilla.org/questions/1606888 "non mi funziona la mail alice.it") [1606928](https://support.mozilla.org/questions/1606928 "non ricevo le mail di Alicemail") [1606938](https://support.mozilla.org/questions/1606938 "Alice mail") [1607000](https://support.mozilla.org/questions/1607000 "non scarico messaggi") +3 · [explore ↗](explorer.html#grain=monthly&version=153&cause=m:alice_it&period=2026-09) | `▁▁▁█` |
 | 🆕 new | **7.0×** | 2026-09 | v156 × m:alice_it | 6 | 100% ans · 0.5h | [1606677](https://support.mozilla.org/questions/1606677 "Uso Thunderbird e non ricevo più la posta dal server in.alice.it") [1606766](https://support.mozilla.org/questions/1606766 "problemi all'accesso e ricezione delle mail con @alice") [1606943](https://support.mozilla.org/questions/1606943 "Non riesco più a scaricare la posta in arrivo.") [1607001](https://support.mozilla.org/questions/1607001 "da alcuni giorni non scarica la posta da alice.it") [1607008](https://support.mozilla.org/questions/1607008 "sul server di alice non ricevo la posta, posso inviare ma in arrivo connessione ") [1607177](https://support.mozilla.org/questions/1607177 "Non è possibile connettersi al server in.alice.it; la connessione è stata rifiut") · [explore ↗](explorer.html#grain=monthly&version=156&cause=m:alice_it&period=2026-09) | `▁▁▁█` |
@@ -53,7 +53,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 | **49.0×** | 2025-08 | av:bitdefender | 49 | 100% ans · 2.6h | 1.0 | [1528472](https://support.mozilla.org/questions/1528472 "Messagerie illisible (bitdefender)") [1528498](https://support.mozilla.org/questions/1528498 "Recent emails are coming in unformatted and missing subject and sender info (bit") [1528506](https://support.mozilla.org/questions/1528506 "Recent emails are coming in unformatted and missing subject and sender info (bit") [1528543](https://support.mozilla.org/questions/1528543 "Corrupted btinternet emails (bitdefender)") [1528577](https://support.mozilla.org/questions/1528577 "Strange code dominating incoming emails (bitdefender)") [1528582](https://support.mozilla.org/questions/1528582 "my emails are coming in some strange type of figures and numbers starting today ") +43 · [explore ↗](explorer.html#grain=monthly&cause=av:bitdefender&period=2025-08) | `▃▃█▃` |
 | **30.0×** | 2023-10 | m:frontier | 15 | ⚠️ 53% ans · 7.9h | 0.5 | [1426135](https://support.mozilla.org/questions/1426135 "Email not working after update to SuperNova?  Multiple - gmail, dreamhost, front") [1426500](https://support.mozilla.org/questions/1426500 "Thunderbird Version	119.0b3 - hangs") [1426532](https://support.mozilla.org/questions/1426532 "Thunderbird downloading messages from frontier.com") [1426537](https://support.mozilla.org/questions/1426537 "using Frontier.com for email.  TB v 102 stopped working yesterday.  Updated to v") [1426556](https://support.mozilla.org/questions/1426556 "Tbird 115.2.1 stopped downloading emails on all accounts.") [1426687](https://support.mozilla.org/questions/1426687 "URGENT REQUEST FOR 'basic' HELP - My Email-setting has been changed by 'SKYPE'..") +9 · [explore ↗](explorer.html#grain=monthly&cause=m:frontier&period=2023-10) | `█▅▄▃` |
 | **20.0×** | 2026-09 | m:alice_it | 20 | 100% ans · 1.7h | 1.0 | [1602510](https://support.mozilla.org/questions/1602510 "Connessione rifiutata con alice.it") [1605600](https://support.mozilla.org/questions/1605600 "Risposta alle mail diversa da prima") [1606403](https://support.mozilla.org/questions/1606403 "non ricevo posta su pino.[RIMOSSO]@alice.it, sono con starlink, nè riesco a invi") [1606677](https://support.mozilla.org/questions/1606677 "Uso Thunderbird e non ricevo più la posta dal server in.alice.it") [1606715](https://support.mozilla.org/questions/1606715 "Non ricevo i messaggi nella mia e.mail centrosaggi@alice.it") [1606766](https://support.mozilla.org/questions/1606766 "problemi all'accesso e ricezione delle mail con @alice") +14 · [explore ↗](explorer.html#grain=monthly&cause=m:alice_it&period=2026-09) | `▃▅▃█` |
-| **14.0×** | 2026-12 | m:mailcom | 14 | 100% ans · 1.0h | 1.0 | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") +8 · [explore ↗](explorer.html#grain=monthly&cause=m:mailcom&period=2026-12) | `▅▄▃█` |
+| **15.0×** | 2026-12 | m:mailcom | 15 | 100% ans · 1.0h | 1.0 | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") +9 · [explore ↗](explorer.html#grain=monthly&cause=m:mailcom&period=2026-12) | `▅▃▃█` |
 | **12.0×** | 2023-06 | m:libero | 12 | 100% ans · 0.3h | 1.0 | [1415683](https://support.mozilla.org/questions/1415683 "percentuale casella occupata") [1416246](https://support.mozilla.org/questions/1416246 "Problemi configurazione posta virgilio su Thunderbird") [1416249](https://support.mozilla.org/questions/1416249 "scaricamento posta da Libero") [1416250](https://support.mozilla.org/questions/1416250 "connessione al server imapmail fuori tempo massimo") [1416254](https://support.mozilla.org/questions/1416254 "Impossibile autenticarsi - Account Libero") [1416255](https://support.mozilla.org/questions/1416255 "libero non funziona sul pc") +6 · [explore ↗](explorer.html#grain=monthly&cause=m:libero&period=2023-06) | `█▇█▅` |
 | **10.0×** | 2023-09 | m:optimum | 10 | 90% ans · 4.1h | 1.0 | [1423380](https://support.mozilla.org/questions/1423380 "Emails not downloading from Optimum/optonline") [1423389](https://support.mozilla.org/questions/1423389 "Suddenly, I stopped receiving new emails") [1423424](https://support.mozilla.org/questions/1423424 "Thunderbird Mail") [1423567](https://support.mozilla.org/questions/1423567 "Updated Thunderbird but it will not pull Optimum mail. It worked yesterday") [1423718](https://support.mozilla.org/questions/1423718 "emails thunderbird") [1423727](https://support.mozilla.org/questions/1423727 "problems with Optonline") +4 · [explore ↗](explorer.html#grain=monthly&cause=m:optimum&period=2023-09) | `█▅▄▄` |
 | **8.2×** | 2026-08 | feat:printing | 37 | 78% ans · 4.3h | 4.5 | [1596299](https://support.mozilla.org/questions/1596299 "How to copy, print or export an email address list") [1596620](https://support.mozilla.org/questions/1596620 "How do I export/print/backup the contents of one folder?") [1596686](https://support.mozilla.org/questions/1596686 "Cannot print Pdf files from within Thunderbird") [1596958](https://support.mozilla.org/questions/1596958 "How do I change the standard number of copies in printing from Thunderbird?") [1599257](https://support.mozilla.org/questions/1599257 "Print emails") [1599261](https://support.mozilla.org/questions/1599261 "Perchè non si riesce a stampare diretta mente da Thunderbird un allegato ad un m") +31 · [explore ↗](explorer.html#grain=monthly&cause=feat:printing&period=2026-08) | `████` |
@@ -92,7 +92,7 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 1320 | `▁▁▁█` |
+| v153 | 1322 | `▁▁▁█` |
 | v140 | 1157 | `▁▁▁█` |
 | v150 | 517 | `▁▁▁█` |
 | v152 | 384 | `▁▁▁█` |
@@ -103,11 +103,11 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| m:gmail | 4897 | `▆█▇▅` |
-| m:microsoftemail | 4000 | `▆█▆▅` |
-| m:yahooemail | 1576 | `▅▇▇█` |
+| m:gmail | 4898 | `▆█▇▅` |
+| m:microsoftemail | 4002 | `▆█▆▅` |
+| m:yahooemail | 1578 | `▅▇▇█` |
 | m:comcast | 648 | `▅█▇▅` |
-| m:spectrum | 613 | `▆▇▇█` |
+| m:spectrum | 615 | `▆▇▇█` |
 | m:att | 408 | `▇██▆` |
 
 ### Top feature areas
@@ -125,10 +125,10 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| proto:imap | 3956 | `▇█▇▅` |
-| proto:smtp | 2464 | `▆█▇▅` |
-| proto:pop | 2462 | `▇█▇▆` |
-| proto:oauth | 981 | `▅█▅▆` |
+| proto:imap | 3959 | `▇█▇▆` |
+| proto:smtp | 2466 | `▆█▇▅` |
+| proto:pop | 2465 | `▇█▇▆` |
+| proto:oauth | 983 | `▅█▅▆` |
 | proto:caldav | 207 | `█▆▆▅` |
 | proto:carddav | 104 | `███▆` |
 
@@ -147,9 +147,9 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 12478 | `▂▂▃█` |
-| os:linux | 2374 | `▅▆▅█` |
-| os:macos | 1605 | `▄▄▄█` |
+| os:windows | 12491 | `▂▂▃█` |
+| os:linux | 2375 | `▅▆▅█` |
+| os:macos | 1604 | `▄▄▄█` |
 | os:other | 154 | `▁▁▁█` |
 | os:android | 129 | `▁▂▂█` |
 
@@ -168,4 +168,4 @@ Causes surging **regardless of version** vs a trailing month baseline — provid
 
 _Notes: spikes detected at **monthly** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-monthly-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-monthly-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-yearly-rollup.csv`._
 
-_Last updated: 2026-12-23 16:37 UTC_
+_Last updated: 2026-12-24 04:33 UTC_
