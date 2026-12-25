@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Desktop support spikes"
 
 # December 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-12. It covers 565 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-24 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 577 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-25 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -27,9 +27,9 @@ Executive summary for 2026-12. It covers 565 Thunderbird Desktop support questio
 
 </details>
 
-## December 2026: 13 spikes to investigate
+## December 2026: 14 spikes to investigate
 
-10 of them tie to a Thunderbird version. 3 of them are cause-level. Every row is in the collapsed blocks below.
+11 of them tie to a Thunderbird version. 3 of them are cause-level. Every row is in the collapsed blocks below.
 
 December 2026 is still in progress. The counts will grow.
 
@@ -37,13 +37,13 @@ In short: Mail.com and IMAP. Both are in [What stands out](#what-stands-out), wi
 
 | Detector | daily | weekly | monthly |
 |:--|--:|--:|--:|
-| version×cause (a release caused the problem) | 3 | 5 | 2 |
+| version×cause (a release caused the problem) | 3 | 6 | 2 |
 | cause-level (mail host, protocol, antivirus, feature) | 0 | 2 | 1 |
 
 Three more numbers for context:
 
-- Volume: 565 questions. 251 of them (44%) carry a cause tag. The count per day was `▇▆█▆▅▃▆▆▆▇▆▄▅▇▅█▆▅▇▄▆▅▅▂`, one block per day from December 1 to December 24.
-- Answers: 449 of the 565 questions (79%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.1 hours.
+- Volume: 577 questions. 257 of them (45%) carry a cause tag. The count per day was `▇▆█▆▅▃▆▆▆▇▆▄▅▇▅█▆▅▇▄▆▅▅▄`, one block per day from December 1 to December 24.
+- Answers: 470 of the 577 questions (81%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.2 hours.
 - Release-adoption version spikes: 23. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
@@ -51,12 +51,12 @@ Every spike row, with its example questions, is in [All December 2026 detail](#a
 ## What stands out {#what-stands-out}
 
 1. Mail.com ([`m:mailcom`](explorer.html#grain=monthly&cause=m:mailcom&period=2026-12), 7 spikes): 15 questions in December, 15.0 times the baseline of 1.0. It peaked in the week of 2026-12-21 with 6 questions, where earlier periods had none.
-2. IMAP ([`proto:imap`](explorer.html#grain=monthly&cause=proto:imap&period=2026-12), 2 spikes): 43 questions in December, under the monthly bar. It peaked on 2026-12-08 at 5.0 times expected, on Thunderbird 161.
-3. Microsoft mail ([`m:microsoftemail`](explorer.html#grain=monthly&cause=m:microsoftemail&period=2026-12), 1 spike): 49 questions in December, under the monthly bar. It peaked on 2026-12-04 at 4.0 times expected, on Thunderbird 161.
-4. SMTP ([`proto:smtp`](explorer.html#grain=monthly&cause=proto:smtp&period=2026-12), 1 spike): 34 questions in December, under the monthly bar. It peaked in the week of 2026-12-21 at 3.5 times expected, on Thunderbird 162.
-5. Import and export ([`feat:import_export`](explorer.html#grain=monthly&cause=feat:import_export&period=2026-12), 1 spike): 16 questions in December, under the monthly bar. It peaked in the week of 2026-11-30 at 3.2 times expected, on Thunderbird 153.
+2. IMAP ([`proto:imap`](explorer.html#grain=monthly&cause=proto:imap&period=2026-12), 3 spikes): 46 questions in December, under the monthly bar. It peaked on 2026-12-08 at 5.0 times expected, on Thunderbird 161.
+3. Microsoft mail ([`m:microsoftemail`](explorer.html#grain=monthly&cause=m:microsoftemail&period=2026-12), 1 spike): 50 questions in December, under the monthly bar. It peaked on 2026-12-04 at 4.0 times expected, on Thunderbird 161.
+4. Import and export ([`feat:import_export`](explorer.html#grain=monthly&cause=feat:import_export&period=2026-12), 1 spike): 16 questions in December, under the monthly bar. It peaked in the week of 2026-11-30 at 3.2 times expected, on Thunderbird 153.
+5. OAuth ([`proto:oauth`](explorer.html#grain=monthly&cause=proto:oauth&period=2026-12), 1 spike): 15 questions in December, under the monthly bar. It peaked in the week of 2026-12-14 at 3.2 times expected, on Thunderbird 153.
 
-1 more cluster fired: [`proto:oauth`](explorer.html#grain=monthly&cause=proto:oauth&period=2026-12). It is in the detail below.
+1 more cluster fired: [`proto:smtp`](explorer.html#grain=monthly&cause=proto:smtp&period=2026-12). It is in the detail below.
 
 ## Two limits of these dates
 
@@ -85,20 +85,21 @@ Version and cause together:
 ## All December 2026 detail {#all-december-2026-detail}
 
 <details markdown="1">
-<summary>Version × cause spikes, 10 rows</summary>
+<summary>Version × cause spikes, 11 rows</summary>
 
 | Grain | Lift | When | Version × Cause | Questions | Served | Novelty | Example questions |
 |:--|--:|:--|:--|--:|:--|:--|:--|
-| weekly | 33.2× | 2026-12-14 | v153 × m:mailcom | 4 | 100% answered, 1.2h | new | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") |
-| weekly | 17.2× | 2026-12-14 | v162 × m:mailcom | 4 | 100% answered, 1.6h | new | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") |
-| monthly | 15.3× | 2026-12 | v162 × m:mailcom | 7 | 100% answered, 1.1h | new | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") [1624550](https://support.mozilla.org/questions/1624550 "Cannot access my email messages since update to 162.0") [1624751](https://support.mozilla.org/questions/1624751 "Authentications Error with Mail.com") +1 |
-| monthly | 14.9× | 2026-12 | v153 × m:mailcom | 6 | 100% answered, 1.2h | new | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") [1624500](https://support.mozilla.org/questions/1624500 "continua a non accettare la password") [1624538](https://support.mozilla.org/questions/1624538 "connection to mailserver (imap.mail.com) fails") |
+| weekly | 33.3× | 2026-12-14 | v153 × m:mailcom | 4 | 100% answered, 1.2h | new | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") |
+| weekly | 17.3× | 2026-12-14 | v162 × m:mailcom | 4 | 100% answered, 1.6h | new | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") |
+| monthly | 14.8× | 2026-12 | v162 × m:mailcom | 7 | 100% answered, 1.1h | new | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") [1624550](https://support.mozilla.org/questions/1624550 "Cannot access my email messages since update to 162.0") [1624751](https://support.mozilla.org/questions/1624751 "Authentications Error with Mail.com") +1 |
+| monthly | 14.7× | 2026-12 | v153 × m:mailcom | 6 | 100% answered, 1.2h | new | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") [1624500](https://support.mozilla.org/questions/1624500 "continua a non accettare la password") [1624538](https://support.mozilla.org/questions/1624538 "connection to mailserver (imap.mail.com) fails") |
 | daily | 5.0× | 2026-12-08 | v161 × proto:imap | 4 | 75% answered, 2.4h | spreading | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") |
 | daily | 4.0× | 2026-12-04 | v161 × m:microsoftemail | 4 | 75% answered, 7.7h | spreading | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
-| weekly | 3.5× | 2026-12-21 | v162 × proto:smtp | 7 | 71% answered, 5.3h | spreading | [1624480](https://support.mozilla.org/questions/1624480 "I cannot send or reply to emails and have received the attached error message.") [1624562](https://support.mozilla.org/questions/1624562 "How can I fix gmail smtp settings which are not allowing outgoing messages") [1624606](https://support.mozilla.org/questions/1624606 "I can't send emails. Thunderbird reports my mailbox is 100% full and it's not.") [1624607](https://support.mozilla.org/questions/1624607 "I am adding to my request for support with a SMTP Screenshot") [1624714](https://support.mozilla.org/questions/1624714 "Lost ability to send or forward emails") [1624874](https://support.mozilla.org/questions/1624874 "Two accounts at Yahoo but Thunderbird only ＂Get Messages＂ from one") +1 |
-| daily | 3.5× | 2026-12-23 | v162 × proto:imap | 4 | 75% answered, 1.1h | spreading | [1624751](https://support.mozilla.org/questions/1624751 "Authentications Error with Mail.com") [1624825](https://support.mozilla.org/questions/1624825 "Not receiving messages") [1624838](https://support.mozilla.org/questions/1624838 "Microsoft Graph Authentication Issues") [1624877](https://support.mozilla.org/questions/1624877 "Thunderbird 162.0 and Yahoo Mail: Intermittent SMTP Authentication During Mail M") |
+| daily | 3.2× | 2026-12-23 | v162 × proto:imap | 4 | 100% answered, 2.5h | spreading | [1624751](https://support.mozilla.org/questions/1624751 "Authentications Error with Mail.com") [1624825](https://support.mozilla.org/questions/1624825 "Not receiving messages") [1624838](https://support.mozilla.org/questions/1624838 "Microsoft Graph Authentication Issues") [1624877](https://support.mozilla.org/questions/1624877 "Thunderbird 162.0 and Yahoo Mail: Intermittent SMTP Authentication During Mail M") |
 | weekly | 3.2× | 2026-11-30 | v153 × feat:import_export | 4 | 100% answered, 1.4h | spreading | [1621120](https://support.mozilla.org/questions/1621120 "come posso importare delle cartelle locali di posta da un pc ad un altro") [1621368](https://support.mozilla.org/questions/1621368 "Can  I backup Local Folders before compacting") [1621421](https://support.mozilla.org/questions/1621421 "After creating a THUNDERBIRD BACKUP with a WD My Passport HD then how do I acces") [1622036](https://support.mozilla.org/questions/1622036 "I get the message ＂ Nothing can be imported from the selected source＂ when I try") |
 | weekly | 3.2× | 2026-12-14 | v153 × proto:oauth | 4 | 75% answered, 12.1h | spreading | [1623879](https://support.mozilla.org/questions/1623879 "my outlook account don't work anymore on thunderbird") [1623899](https://support.mozilla.org/questions/1623899 "＂Something went wrong＂ error while trying to access Yahoo from Thunderbird 153.6") [1623927](https://support.mozilla.org/questions/1623927 "Errore autenticazione OAuth2 Yahoo Mail con Thunderbird – Impossibile configurar") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") |
+| weekly | 3.1× | 2026-12-21 | v162 × proto:smtp | 7 | 86% answered, 6.0h | spreading | [1624480](https://support.mozilla.org/questions/1624480 "I cannot send or reply to emails and have received the attached error message.") [1624562](https://support.mozilla.org/questions/1624562 "How can I fix gmail smtp settings which are not allowing outgoing messages") [1624606](https://support.mozilla.org/questions/1624606 "I can't send emails. Thunderbird reports my mailbox is 100% full and it's not.") [1624607](https://support.mozilla.org/questions/1624607 "I am adding to my request for support with a SMTP Screenshot") [1624714](https://support.mozilla.org/questions/1624714 "Lost ability to send or forward emails") [1624874](https://support.mozilla.org/questions/1624874 "Two accounts at Yahoo but Thunderbird only ＂Get Messages＂ from one") +1 |
+| weekly | 3.0× | 2026-12-21 | v153 × proto:imap | 4 | 75% answered, 0.7h | new | [1624538](https://support.mozilla.org/questions/1624538 "connection to mailserver (imap.mail.com) fails") [1624555](https://support.mozilla.org/questions/1624555 "how to extract email addresses from received emails (sender)?") [1624893](https://support.mozilla.org/questions/1624893 "When using Shift-Delete to permananently delete and email; the email is not dele") [1624960](https://support.mozilla.org/questions/1624960 "Accesso a imap.tim.it non avviene") |
 
 </details>
 
@@ -133,16 +134,16 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | daily | new | 2026-12-19 | tb_version_major | 162 | 15 [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624193](https://support.mozilla.org/questions/1624193 "Win11 presentation of Tbird email inbox and mails is distasteful") | 0.0 |
 | daily | 14.0× | 2026-12-21 | tb_version_major | 162 | 14 [1624471](https://support.mozilla.org/questions/1624471 "Show name only - not email address") [1624476](https://support.mozilla.org/questions/1624476 "Spellcheck results suddenly have a numeric annotation") | 1.0 |
 | daily | 10.0× | 2026-12-22 | tb_version_major | 162 | 10 [1624606](https://support.mozilla.org/questions/1624606 "I can't send emails. Thunderbird reports my mailbox is 100% full and it's not.") [1624607](https://support.mozilla.org/questions/1624607 "I am adding to my request for support with a SMTP Screenshot") | 1.0 |
-| daily | 6.5× | 2026-12-23 | tb_version_major | 162 | 13 [1624744](https://support.mozilla.org/questions/1624744 "Search does not find terms asked for") [1624749](https://support.mozilla.org/questions/1624749 "import calendar") | 2.0 |
+| daily | 7.0× | 2026-12-23 | tb_version_major | 162 | 14 [1624744](https://support.mozilla.org/questions/1624744 "Search does not find terms asked for") [1624749](https://support.mozilla.org/questions/1624749 "import calendar") | 2.0 |
 | monthly | new | 2026-12 | tb_version_major | 160 | 13 [1621399](https://support.mozilla.org/questions/1621399 "Waarom krijg ik niet al mijn mails binnen?") [1621511](https://support.mozilla.org/questions/1621511 "Report Scam False Positive") | 0.0 |
-| monthly | new | 2026-12 | tb_version_major | 161 | 80 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
-| monthly | new | 2026-12 | tb_version_major | 162 | 160 [1621534](https://support.mozilla.org/questions/1621534 "I'm running 162 beta 4, it was open in behind a browser window, I could see the ") [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") | 0.0 |
+| monthly | new | 2026-12 | tb_version_major | 161 | 81 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
+| monthly | new | 2026-12 | tb_version_major | 162 | 165 [1621534](https://support.mozilla.org/questions/1621534 "I'm running 162 beta 4, it was open in behind a browser window, I could see the ") [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") | 0.0 |
 | weekly | new | 2026-11-30 | tb_version_major | 161 | 63 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
 | weekly | 9.0× | 2026-11-30 | tb_version_major | 160 | 9 [1620810](https://support.mozilla.org/questions/1620810 "Thunderbird and Windows Sleep") [1620817](https://support.mozilla.org/questions/1620817 "When will you enable an Auto Responder?") | 1.0 |
 | weekly | new | 2026-12-07 | tb_version_major | 162 | 40 [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") [1622481](https://support.mozilla.org/questions/1622481 "forgotten password") | 0.0 |
 | weekly | 50.0× | 2026-12-07 | tb_version_major | 161 | 25 [1622084](https://support.mozilla.org/questions/1622084 "Recovering information from a Firefox profile will not work in Thunderbird becau") [1622093](https://support.mozilla.org/questions/1622093 "emails from 2005") | 0.5 |
 | weekly | new | 2026-12-14 | tb_version_major | 162 | 81 [1623294](https://support.mozilla.org/questions/1623294 "how do I change my password in an existing Thunderbird account") [1623295](https://support.mozilla.org/questions/1623295 "On a specific PC, parts of the message bodies in certain folders within Thunderb") | 0.0 |
-| weekly | new | 2026-12-21 | tb_version_major | 162 | 38 [1624471](https://support.mozilla.org/questions/1624471 "Show name only - not email address") [1624476](https://support.mozilla.org/questions/1624476 "Spellcheck results suddenly have a numeric annotation") | 0.0 |
+| weekly | new | 2026-12-21 | tb_version_major | 162 | 43 [1624471](https://support.mozilla.org/questions/1624471 "Show name only - not email address") [1624476](https://support.mozilla.org/questions/1624476 "Spellcheck results suddenly have a numeric annotation") | 0.0 |
 
 </details>
 
@@ -153,9 +154,9 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v162 | 160 | `▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▆▅▆▁` |
-| v153 | 141 | `█▅▆▃▅▃▆▄▆▄▄▂▄▅▄▄▆▃▅▃▅▃▂▂` |
-| v161 | 80 | `▅▃█▇▄▃▄▅▃▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁` |
+| v162 | 165 | `▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▆▅▆▃` |
+| v153 | 143 | `█▅▆▃▅▃▆▄▆▄▄▂▄▅▄▄▆▃▅▃▅▃▂▃` |
+| v161 | 81 | `▅▃█▇▄▃▄▅▃▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁` |
 | v140 | 20 | `▁▃▁▃▃▁█▃▁▃▃▁▁▆▃▁▃▃▅▃▁▃▁▁` |
 | v115 | 14 | `▁▃▃▁▁▃▃▃▁█▃▁▃▁▁▁▁▁▅▃▁▁▁▁` |
 | v160 | 13 | `▁▅▅▅██▁▁▁▁▁█▅▅▁▁▁▁▅▁▁▁▁▅` |
@@ -164,8 +165,8 @@ The mail hosts named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| m:microsoftemail | 49 | `▂▅▇█▂▂▄▂▄█▂▂▂▇▁▅▅▂▂▄▇▂▄▁` |
-| m:gmail | 47 | `▅▄▁▄▂▁▅▇▄▂▅▅█▅▁▂▇▄▂▂▄▅▂▁` |
+| m:microsoftemail | 50 | `▂▅▇█▂▂▄▂▄█▂▂▂▇▁▅▅▂▂▄▇▂▄▂` |
+| m:gmail | 48 | `▅▄▁▄▂▁▅▇▄▂▅▅█▅▁▂▇▄▂▂▄▅▂▂` |
 | m:yahooemail | 28 | `▁▁▅▅▅▁▅▃▅▆▅▁▃▃▃▃█▁▃▁▁▃▅▁` |
 | m:mailcom | 15 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅█▂▅▂▄▁` |
 | m:thundermail | 8 | `▁▁▅▁▁▁▅▁▅▅▁▁▁█▁▁▅▁▁▁▅▁▁▁` |
@@ -176,17 +177,17 @@ The Thunderbird features named most often were:
 | Value | Questions | Count per day |
 |:--|--:|:--|
 | feat:import_export | 16 | `▆█▃▃▁▆▆▁▁▁▁▃▁▃▁▁▃▁▃▁▁▁▃▁` |
-| feat:attachments | 10 | `█▁▃▁▁▁▃▁▁▃▁▁▃▁▁▁▁▁▁▃▃▃▁▁` |
+| feat:attachments | 11 | `█▁▃▁▁▁▃▁▁▃▁▁▃▁▁▁▁▁▁▃▃▃▁▃` |
 | feat:junk | 9 | `▅██▁▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁█▁▁` |
 | feat:calendar | 9 | `▁▁▁▁▁▁█▅▁▅▁▁▅█▁▁▅▁▁▁▁▁▅▁` |
+| feat:addressbook | 7 | `▁█▁▁▁▁▁█▁█▁▁▁█▁▁▁█▁▁█▁▁█` |
 | feat:spellcheck | 6 | `▅▁▁▁▁▁▁▅▁▁▁▁█▁▁▁▁▁▁▅▅▁▁▁` |
-| feat:addressbook | 6 | `▁█▁▁▁▁▁█▁█▁▁▁█▁▁▁█▁▁█▁▁▁` |
 
 The protocols named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| proto:imap | 43 | `▂▁▅▂▅▁▇▇▂█▂▄▁▂▁▂▅▅▁▂▅▂▇▂` |
+| proto:imap | 46 | `▂▁▅▂▅▁▇▇▂█▂▄▁▂▁▂▅▅▁▂▅▂▇▇` |
 | proto:smtp | 34 | `▃▅▁▃▅▃▃▆▅▆▁▃▃▅▃▃█▁▁▁▆▆▅▁` |
 | proto:pop | 29 | `▃▆▁▆▃▁▅▅█▁▁▁▃▁▃▁▅▁▃▅▃▁█▃` |
 | proto:oauth | 15 | `▁▁▃▁▅▁▁▃▃▃▁▁▁▁▁▅█▁▃▁▁▁▅▁` |
@@ -208,11 +209,11 @@ The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:windows | 458 | `▇▇█▅▄▄▇▇▅▆▅▄▄█▆█▇▄█▄▆▅▅▂` |
+| os:windows | 465 | `▇▇█▅▄▄▇▇▅▆▅▄▄█▆█▇▄█▄▆▅▅▄` |
 | os:linux | 60 | `▂▃█▆▇▁▃▁▆▇▆▃▇▅▁█▂▆▂▁▃▂▂▂` |
-| os:macos | 32 | `█▁▃█▃▁▃▁██▆▁▃▃▃▃▆▆▆█▆▁▁▁` |
+| os:macos | 33 | `█▁▃█▃▁▃▁██▆▁▃▃▃▃▆▆▆█▆▁▁▃` |
+| os:android | 4 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁█▁▁▁▁▁██` |
 | os:other | 3 | `▁▁▁▁▁▁█▁▁█▁▁▁█▁▁▁▁▁▁▁▁▁▁` |
-| os:android | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁█▁▁▁▁▁▁▁` |
 
 The macOS releases named most often were:
 
