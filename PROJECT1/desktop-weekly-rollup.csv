@@ -553,6 +553,7 @@ period,dim,value,count
 2026-11-09,mail_provider,m:kpn,1
 2026-11-30,mail_provider,m:kpn,1
 2026-12-14,mail_provider,m:kpn,1
+2026-12-21,mail_provider,m:laposte,1
 2026-06-29,mail_provider,m:libero,1
 2026-07-20,mail_provider,m:libero,1
 2026-08-24,mail_provider,m:libero,1
@@ -930,7 +931,7 @@ period,dim,value,count
 2026-11-30,os,os:windows,140
 2026-12-07,os,os:windows,129
 2026-12-14,os,os:windows,152
-2026-12-21,os,os:windows,74
+2026-12-21,os,os:windows,80
 2026-07-06,protocol,proto:caldav,1
 2026-07-20,protocol,proto:caldav,2
 2026-08-24,protocol,proto:caldav,1
@@ -987,7 +988,7 @@ period,dim,value,count
 2026-11-30,protocol,proto:imap,10
 2026-12-07,protocol,proto:imap,17
 2026-12-14,protocol,proto:imap,9
-2026-12-21,protocol,proto:imap,12
+2026-12-21,protocol,proto:imap,13
 2026-06-29,protocol,proto:oauth,2
 2026-07-06,protocol,proto:oauth,6
 2026-07-13,protocol,proto:oauth,4
@@ -1065,7 +1066,7 @@ period,dim,value,count
 2026-11-30,protocol,proto:smtp,9
 2026-12-07,protocol,proto:smtp,11
 2026-12-14,protocol,proto:smtp,8
-2026-12-21,protocol,proto:smtp,8
+2026-12-21,protocol,proto:smtp,9
 2026-06-29,tb_version_major,102,1
 2026-07-13,tb_version_major,102,3
 2026-08-31,tb_version_major,102,1
@@ -1150,7 +1151,7 @@ period,dim,value,count
 2026-11-30,tb_version_major,140,4
 2026-12-07,tb_version_major,140,7
 2026-12-14,tb_version_major,140,9
-2026-12-21,tb_version_major,140,2
+2026-12-21,tb_version_major,140,3
 2026-07-13,tb_version_major,142,1
 2026-07-27,tb_version_major,143,1
 2026-09-21,tb_version_major,143,1
@@ -1339,7 +1340,7 @@ period,dim,value,count
 2026-11-30,tb_version_major,162,2
 2026-12-07,tb_version_major,162,40
 2026-12-14,tb_version_major,162,81
-2026-12-21,tb_version_major,162,49
+2026-12-21,tb_version_major,162,52
 2026-11-23,tb_version_major,163,1
 2026-08-24,tb_version_major,170,1
 2026-08-24,tb_version_major,176,1
@@ -1368,4 +1369,4 @@ period,dim,value,count
 2026-11-30,total,all,172
 2026-12-07,total,all,166
 2026-12-14,total,all,186
-2026-12-21,total,all,91
+2026-12-21,total,all,97
