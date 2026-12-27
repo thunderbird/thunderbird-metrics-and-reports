@@ -5,12 +5,12 @@ title: DAILY: Thunderbird Desktop — Support Spike Report
 
 # DAILY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2026-09-29 … 2026-12-27 · **daily** grain · trailing 90 days · 2506 questions · no AI (regex + traditional stats)_
+_Generated 2026-09-29 … 2026-12-27 · **daily** grain · trailing 90 days · 2511 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 2506 questions, 27.8/day avg
-- **Answered (non-creator):** 2003/2506 (80%)
-- **First-answer time (median):** 2.2h (p25 0.8h / p75 9.1h)
-- **Total volume trend:** `▄▅▅▅▄▄▇█▇▆▆▃▃▅▅▅▅▄▂▃▅▄▄▅▄▃▃▃▃▄▄▄▃▄▄▄▄▄▃▃▃▄▄▅▄▄▃▄▅▄▄▄▃▂▂▄▅▃▅▃▂▂▄▄▄▅▃▃▂▄▄▄▄▃▂▃▄▃▅▄▃▄▃▄▃▃▃▂▃▁`
+- **Volume:** 2511 questions, 27.9/day avg
+- **Answered (non-creator):** 2010/2511 (80%)
+- **First-answer time (median):** 2.2h (p25 0.8h / p75 9.0h)
+- **Total volume trend:** `▄▅▅▅▄▄▇█▇▆▆▃▃▅▅▅▅▄▂▃▅▄▄▅▄▃▃▃▃▄▄▄▃▄▄▄▄▄▃▃▃▄▄▅▄▄▃▄▅▄▄▄▃▂▂▄▅▃▅▃▂▂▄▄▄▅▃▃▂▄▄▄▄▃▂▃▄▃▅▄▃▄▃▄▃▃▃▂▃▂`
 
 > ⏱ **Reading spike timing:** a spike dates when users **piled in** — a *lagging* signal, usually days after an incident's onset and often near its resolution (e.g. the Jun 2023 Libero outage began ~Jun 14; the questions spiked Jun 19). Treat these as pain-cluster / triage signals, **not** real-time incident detection.
 
@@ -62,9 +62,9 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 | **new** | 2026-10-06 | m:att | 11 | 91% ans · 89.3h | 0.0 | [1610152](https://support.mozilla.org/questions/1610152 "Certificate revoked for inbound.att.net?  What do we do?") [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610171](https://support.mozilla.org/questions/1610171 "＂inbound.att.net (POP) .. certificate revoked＂? I can't download eMail!") [1610193](https://support.mozilla.org/questions/1610193 "certificate has been revoked. unable to receive email.") [1610212](https://support.mozilla.org/questions/1610212 "pop from Tbird says connection to server inbound.att.net has been reset") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") +5 · [explore ↗](explorer.html#grain=daily&cause=m:att&period=2026-10-06) | `▁▂▁▁▁▁▄█▅▂▁▂▁▁▁▁▁▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▁▂▁▂▁▁▁▁▁▁▁▁▁▂▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | **new** | 2026-10-05 | feat:attachments | 10 | 90% ans · 2.9h | 0.0 | [1609825](https://support.mozilla.org/questions/1609825 "nach dem letzten Update kann ich keine Attachments versenden") [1609864](https://support.mozilla.org/questions/1609864 "allegati che non si possono più inserire nell'email") [1609880](https://support.mozilla.org/questions/1609880 "I cannot add an attachment, when I press the attachment button nothing happens") [1609897](https://support.mozilla.org/questions/1609897 "The 'Attach' button does not respond to outgoing emails") [1609904](https://support.mozilla.org/questions/1609904 "Unable to attach a document to a return email") [1609916](https://support.mozilla.org/questions/1609916 "Attach button dont work after updating to tb 157") +4 · [explore ↗](explorer.html#grain=daily&cause=feat:attachments&period=2026-10-05) | `▁▁▂▄▃▄▆▇▅▇█▄▃▆▄▂▃▂▂▁▁▁▁▁▁▂▁▂▂▁▁▂▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▂▁▁▂▁▂▂▂▂▁▂▁▁▁▃▁▂▁▁▁▂▁▁▂▁▁▂▁▁▁▁▁▁▂▂▂▁▂▁▁▁` |
 | **18.0×** | 2026-10-12 | feat:attachments | 9 | 89% ans · 0.6h | 0.5 | [1611377](https://support.mozilla.org/questions/1611377 "I cannot attach a file") [1611426](https://support.mozilla.org/questions/1611426 "Chci do zprávy vložit přílohu a po kliknutí na ikonu příloha se mi nezobrazí nab") [1611443](https://support.mozilla.org/questions/1611443 "Attach button in write email no no longer working") [1611455](https://support.mozilla.org/questions/1611455 "Tasto allegato non funziona") [1611469](https://support.mozilla.org/questions/1611469 "The button ‘’Attach’’ stop working. Can I roll back last update?") [1611472](https://support.mozilla.org/questions/1611472 "Kan geen bijlage toevoegen in email") +3 · [explore ↗](explorer.html#grain=daily&cause=feat:attachments&period=2026-10-12) | `▁▁▂▄▃▄▆▇▅▇█▄▃▆▄▂▃▂▂▁▁▁▁▁▁▂▁▂▂▁▁▂▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▂▁▁▂▁▂▂▂▂▁▂▁▁▁▃▁▂▁▁▁▂▁▁▂▁▁▂▁▁▁▁▁▁▂▂▂▁▂▁▁▁` |
-| **5.5×** | 2026-10-21 | m:gmail | 11 | 82% ans · 2.4h | 2.0 | [1613167](https://support.mozilla.org/questions/1613167 "After today's update, my email is not loading from Gmail. (locked duplicate)") [1613168](https://support.mozilla.org/questions/1613168 "After today's update, my email is not loading from Gmail.") [1613215](https://support.mozilla.org/questions/1613215 "Can't Receive Emails") [1613238](https://support.mozilla.org/questions/1613238 "Microsoft login page never loads, authentication error") [1613317](https://support.mozilla.org/questions/1613317 "I have 2 Gmail Accounts and neither show my Sent folders?") [1613324](https://support.mozilla.org/questions/1613324 "I have 2 Gmail accounts: One shows no Deleted folder?") +5 · [explore ↗](explorer.html#grain=daily&cause=m:gmail&period=2026-10-21) | `▂▁▂▅▃▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▂▃▂▂▂▁▁` |
-| **5.0×** | 2026-10-14 | m:gmail | 10 | 90% ans · 22.2h | 2.0 | [1611781](https://support.mozilla.org/questions/1611781 "Unable to write the email to the mailbox - can't pop download emails from gmail") [1611788](https://support.mozilla.org/questions/1611788 "can't get multiple gmail accounts on thunderbird email") [1611812](https://support.mozilla.org/questions/1611812 "thunderbird not connecting to Gmail") [1611853](https://support.mozilla.org/questions/1611853 "my gmail accnt wont receive messages on thunderbird msn and yahoo messages are r") [1611855](https://support.mozilla.org/questions/1611855 "Having trouble getting into Thunderbird") [1611880](https://support.mozilla.org/questions/1611880 "Unable to Add a Gmail Account to Thunderbird Despite Successful Authentication") +4 · [explore ↗](explorer.html#grain=daily&cause=m:gmail&period=2026-10-14) | `▂▁▂▅▃▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▂▃▂▂▂▁▁` |
-| **3.6×** | 2026-11-10 | m:gmail | 9 | 67% ans · 3.6h | 2.5 | [1617048](https://support.mozilla.org/questions/1617048 "How can I change to new email provider but keep all my folders?") [1617070](https://support.mozilla.org/questions/1617070 "Outlook.com IMAP OAuth2 fails with ＂User is authenticated but not connected＂") [1617146](https://support.mozilla.org/questions/1617146 "I have one email that will not allow other emails to forward to it (inbox doesn'") [1617152](https://support.mozilla.org/questions/1617152 "Thunderbird cannot send emails from multiple accounts – SMTP timeouts and OAuth2") [1617168](https://support.mozilla.org/questions/1617168 "email scomparse") [1617219](https://support.mozilla.org/questions/1617219 "missing emails") +3 · [explore ↗](explorer.html#grain=daily&cause=m:gmail&period=2026-11-10) | `▂▁▂▅▃▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▂▃▂▂▂▁▁` |
+| **5.5×** | 2026-10-21 | m:gmail | 11 | 82% ans · 2.4h | 2.0 | [1613167](https://support.mozilla.org/questions/1613167 "After today's update, my email is not loading from Gmail. (locked duplicate)") [1613168](https://support.mozilla.org/questions/1613168 "After today's update, my email is not loading from Gmail.") [1613215](https://support.mozilla.org/questions/1613215 "Can't Receive Emails") [1613238](https://support.mozilla.org/questions/1613238 "Microsoft login page never loads, authentication error") [1613317](https://support.mozilla.org/questions/1613317 "I have 2 Gmail Accounts and neither show my Sent folders?") [1613324](https://support.mozilla.org/questions/1613324 "I have 2 Gmail accounts: One shows no Deleted folder?") +5 · [explore ↗](explorer.html#grain=daily&cause=m:gmail&period=2026-10-21) | `▂▁▂▅▃▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▂▃▂▂▂▁▂` |
+| **5.0×** | 2026-10-14 | m:gmail | 10 | 90% ans · 22.2h | 2.0 | [1611781](https://support.mozilla.org/questions/1611781 "Unable to write the email to the mailbox - can't pop download emails from gmail") [1611788](https://support.mozilla.org/questions/1611788 "can't get multiple gmail accounts on thunderbird email") [1611812](https://support.mozilla.org/questions/1611812 "thunderbird not connecting to Gmail") [1611853](https://support.mozilla.org/questions/1611853 "my gmail accnt wont receive messages on thunderbird msn and yahoo messages are r") [1611855](https://support.mozilla.org/questions/1611855 "Having trouble getting into Thunderbird") [1611880](https://support.mozilla.org/questions/1611880 "Unable to Add a Gmail Account to Thunderbird Despite Successful Authentication") +4 · [explore ↗](explorer.html#grain=daily&cause=m:gmail&period=2026-10-14) | `▂▁▂▅▃▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▂▃▂▂▂▁▂` |
+| **3.6×** | 2026-11-10 | m:gmail | 9 | 67% ans · 3.6h | 2.5 | [1617048](https://support.mozilla.org/questions/1617048 "How can I change to new email provider but keep all my folders?") [1617070](https://support.mozilla.org/questions/1617070 "Outlook.com IMAP OAuth2 fails with ＂User is authenticated but not connected＂") [1617146](https://support.mozilla.org/questions/1617146 "I have one email that will not allow other emails to forward to it (inbox doesn'") [1617152](https://support.mozilla.org/questions/1617152 "Thunderbird cannot send emails from multiple accounts – SMTP timeouts and OAuth2") [1617168](https://support.mozilla.org/questions/1617168 "email scomparse") [1617219](https://support.mozilla.org/questions/1617219 "missing emails") +3 · [explore ↗](explorer.html#grain=daily&cause=m:gmail&period=2026-11-10) | `▂▁▂▅▃▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▂▃▂▂▂▁▂` |
 
 ## 📈 Trends
 
@@ -76,15 +76,15 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 | v157 | 269 | `▁▁▄▅▅▆▇█▇▇▇▃▃▆▅▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v159 | 209 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂█▆▄▆█▆▃▆▆▄▅▇▆▃▂▂▁▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v158 | 187 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▆▆▅▄▂███▆▆▅▅▄▅▃▁▁▁▁▁▂▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| v162 | 180 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▆▅▆▃▃▅▁` |
+| v162 | 181 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▆▅▆▃▃▅▁` |
 | v160 | 173 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▆▃▃█▅▃▄▃▃▄▅▆▁▂▂▁▁▂▁▁▁▁▂▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 
 ### Top mail providers
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| m:gmail | 233 | `▂▁▂▅▃▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▂▃▂▂▂▁▁` |
-| m:microsoftemail | 172 | `▇▆▆▅▃▃▅▃▁▆▂▃▂▂▁▆▇▂▁▁▃▅▅▂▁▅▁▅▅▃▁▃▅▃▃▃▁▃▂▂▁▃▆▂▃▃▃▃▅▃▂█▃▂▁▆▂▁▁▆▂▂▃▂▅▆▇▂▂▃▂▃▇▂▂▂▆▁▅▅▂▂▃▆▂▃▂▁▁▁` |
+| m:gmail | 234 | `▂▁▂▅▃▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▂▃▂▂▂▁▂` |
+| m:microsoftemail | 173 | `▇▆▆▅▃▃▅▃▁▆▂▃▂▂▁▆▇▂▁▁▃▅▅▂▁▅▁▅▅▃▁▃▅▃▃▃▁▃▂▂▁▃▆▂▃▃▃▃▅▃▂█▃▂▁▆▂▁▁▆▂▂▃▂▅▆▇▂▂▃▂▃▇▂▂▂▆▁▅▅▂▂▃▆▂▃▂▁▁▂` |
 | m:yahooemail | 115 | `▄▄▅▅▁▂▂█▅▁▇▄▅▂▂▄▄▂▁▁▂▁▄▇▂▄▂▄▅▂▄▂▂▁▂▂▁▂▁▁▇▂▂▂▂▄▂▁▂▄▂▁▂▂▁▄▂▁▁▂▄▂▂▁▁▄▄▄▁▄▂▄▅▄▁▂▂▂▂▇▁▂▁▁▂▄▁▂▂▁` |
 | m:spectrum | 44 | `▁▁▃▃▁▁▃▁▁▁▁▃▁▁▁▁▃▁▃▁▃▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▅▅▆▁▅▅▁▁▃█▃█▅▃▃▅▃▁▁▁▁▁▃▁▁▁▃▁▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▃▃▁▁▁▅▁▁▁▁` |
 | m:att | 34 | `▁▂▁▁▁▁▄█▅▂▁▂▁▁▁▁▁▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▁▂▁▂▁▁▁▁▁▁▁▁▁▂▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -96,10 +96,10 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 |:--|--:|:--|
 | feat:attachments | 129 | `▁▁▂▄▃▄▆▇▅▇█▄▃▆▄▂▃▂▂▁▁▁▁▁▁▂▁▂▂▁▁▂▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▂▁▁▂▁▂▂▂▂▁▂▁▁▁▃▁▂▁▁▁▂▁▁▂▁▁▂▁▁▁▁▁▁▂▂▂▁▂▁▁▁` |
 | feat:calendar | 69 | `▂▂▄▄▂▂▂▂▂▂▁▁▁▁▄▂▅▁▁▁▅▁▄▂▂▁▁▂▄▄▇▄▁█▅▄▁▂▁▂▂▁▁▂▂▂▁▁▁▁▁▄▂▁▁▂▁▂▁▄▁▂▁▁▁▁▁▁▁▄▂▁▂▁▁▂▄▁▁▂▁▁▁▁▁▂▁▁▁▁` |
-| feat:import_export | 57 | `█▅▁▁▁▁▅▁▁▃▁▃▃▁▁▃▁▁▁▁▅▁▅▅▁▁▅▁▁▁▁▁▁▁▃▃▁▁▁▁▃▆▁▅▅▃▁▃▃▁▃▃▅▁▁▁▃▃▃▁▁▃▁▅▆▃▃▁▅▅▁▁▁▁▃▁▃▁▁▃▁▃▁▁▁▃▁▁▁▁` |
+| feat:import_export | 58 | `█▅▁▁▁▁▅▁▁▃▁▃▃▁▁▃▁▁▁▁▅▁▅▅▁▁▅▁▁▁▁▁▁▁▃▃▁▁▁▁▃▆▁▅▅▃▁▃▃▁▃▃▅▁▁▁▃▃▃▁▁▃▁▅▆▃▃▁▅▅▁▁▁▁▃▁▃▁▁▃▁▃▁▁▁▃▁▁▁▃` |
 | feat:addressbook | 47 | `█▃▃▁▁▁▁▁▁▁▁▁▃▃▁▅▅▆▃▃▆▁▅▃▁▁▆▁▁▅▁▁▁▁▃▅▁▅▃▃▁▃▁▃▁▁▁▁▁▁▃▁▁▁▁▁▁▁▃▁▁▁▁▁▃▁▁▁▁▁▃▁▃▁▁▁▃▁▁▁▃▁▁▃▁▁▃▃▁▁` |
 | feat:junk | 44 | `▁▁▁▁▆▆▃▃▁▁▃▁▁▃▁▁▃█▁▃▆▆▁▃▃▁▁▁▁▁▁▃▁▁▆▆▁▆▃▁▁▆▁▁▁▆▁▁▃▁▁▁▁▁▁▃▁▁▃▁▁▁▃▃▆▆▁▁▁▃▁▁▁▃▁▁▁▁▁▁▁▁▁▁▆▁▁▁▁▁` |
-| feat:search | 28 | `▅▅▁▅▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▅█▁▅▁▁▁▁▁▁▁▅▅▅▁▅▁▁▁▁▁▁▁▁▅▅▁▁▅▅▁▁▅▅▁▅▁▁▁▁▅▅▅▁▁█▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▅▁▅▁▅▁▁▁▁` |
+| feat:search | 29 | `▅▅▁▅▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▅█▁▅▁▁▁▁▁▁▁▅▅▅▁▅▁▁▁▁▁▁▁▁▅▅▁▁▅▅▁▁▅▅▁▅▁▁▁▁▅▅▅▁▁█▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▅▁▅▁▅▁▁▁▅` |
 
 ### Top protocols
 
@@ -127,10 +127,10 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 2031 | `▄▄▅▅▅▄▇█▆▆▆▃▃▄▅▄▅▄▃▂▅▄▅▄▄▃▃▃▃▄▄▄▃▃▅▄▄▄▃▃▃▄▄▄▄▄▃▄▅▄▃▄▃▂▂▄▄▃▄▃▂▂▃▄▄▄▃▃▂▄▄▃▄▃▂▂▄▃▄▄▃▄▃▃▃▃▂▂▂▁` |
+| os:windows | 2033 | `▄▄▅▅▅▄▇█▆▆▆▃▃▄▅▄▅▄▃▂▅▄▅▄▄▃▃▃▃▄▄▄▃▃▅▄▄▄▃▃▃▄▄▄▄▄▃▄▅▄▃▄▃▂▂▄▄▃▄▃▂▂▃▄▄▄▃▃▂▄▄▃▄▃▂▂▄▃▄▄▃▄▃▃▃▃▂▂▂▁` |
 | os:linux | 221 | `▂█▅▃▃▃▅▆█▁▃▂▆▆▅▃▃▅▁▅▂▆▃█▆▂▁▅▇▇▃▆▁▃▂▃▅▇▃▃▇▆▁▆▅▅▂▃▂▆▅▆▁▂▁▃▅▂▇▁▂▂▅▂▃█▆▇▁▃▁▆▇▆▃▇▅▁█▂▆▂▁▃▂▂▂▂▃▁` |
-| os:macos | 172 | `▅▄▁▂▂▁▄▄█▂▂▂▁▅▄▃▅▂▁▅▄▂▂▃▂▂▇▄▂▂▂▅▂▅▁▁▃▁▂▁▂▅▅▄▃▅▃▅▅▅▄▅▃▂▁▅▃▂▄▁▂▄▂▄▁▂▄▂▁▂▁▄▄▃▁▂▂▂▂▃▃▃▄▃▁▁▂▁▃▁` |
-| os:android | 23 | `▁▁▅▁▁▁▅▁▁▁▁▅▁▁▁▁▁▁▁▅▁█▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▅▁▅▅▁▅▁▁▁▁▅▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▅▅▅▅▁` |
+| os:macos | 173 | `▅▄▁▂▂▁▄▄█▂▂▂▁▅▄▃▅▂▁▅▄▂▂▃▂▂▇▄▂▂▂▅▂▅▁▁▃▁▂▁▂▅▅▄▃▅▃▅▅▅▄▅▃▂▁▅▃▂▄▁▂▄▂▄▁▂▄▂▁▂▁▄▄▃▁▂▂▂▂▃▃▃▄▃▁▁▂▁▃▂` |
+| os:android | 24 | `▁▁▅▁▁▁▅▁▁▁▁▅▁▁▁▁▁▁▁▅▁█▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▅▁▅▅▁▅▁▁▁▁▅▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▅▅▅▅▅` |
 | os:other | 16 | `▁▁▁▅▁▅▅▅▁▁▁▅▁▅▅▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▅▁` |
 
 ### macOS releases (filter dimension)
@@ -148,4 +148,4 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 _Notes: spikes detected at **daily** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-daily-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-daily-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-daily-rollup.csv`._
 
-_Last updated: 2026-12-27 04:33 UTC_
+_Last updated: 2026-12-27 16:35 UTC_
