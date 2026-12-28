@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Android support spikes"
 
 # December 2026: Thunderbird Android support spikes
 
-Executive summary for 2026-12. It covers 34 Thunderbird Android support questions. The tool wrote this page on 2026-12-27 07:08 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 34 Thunderbird Android support questions. The tool wrote this page on 2026-12-28 07:11 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -45,7 +45,7 @@ Only 6% of the December 2026 questions carry a Thunderbird version. The version�
 Three more numbers for context:
 
 - Volume: 34 questions. 13 of them (38%) carry a cause tag. The count per day was `▃▅▃▅▃▃▅▆█▁▁▅▃▆▃▃▅▃▁▅▁▃▃▃▁▃`, one block per day from December 1 to December 26.
-- Answers: 29 of the 34 questions (85%) got an answer from somebody other than the person who asked. The middle time to the first answer was 3.8 hours.
+- Answers: 30 of the 34 questions (88%) got an answer from somebody other than the person who asked. The middle time to the first answer was 4.7 hours.
 - Release-adoption version spikes: 0. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
