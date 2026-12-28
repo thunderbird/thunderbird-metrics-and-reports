@@ -855,6 +855,7 @@ period,dim,value,count
 2026-12-07,os,os:macos,10
 2026-12-14,os,os:macos,12
 2026-12-21,os,os:macos,7
+2026-12-28,os,os:macos,1
 2026-07-06,os,os:other,1
 2026-07-13,os,os:other,2
 2026-07-20,os,os:other,2
@@ -900,7 +901,7 @@ period,dim,value,count
 2026-12-07,os,os:windows,129
 2026-12-14,os,os:windows,152
 2026-12-21,os,os:windows,91
-2026-12-28,os,os:windows,1
+2026-12-28,os,os:windows,2
 2026-07-06,protocol,proto:caldav,1
 2026-07-20,protocol,proto:caldav,2
 2026-08-24,protocol,proto:caldav,1
@@ -1297,7 +1298,7 @@ period,dim,value,count
 2026-12-07,tb_version_major,162,40
 2026-12-14,tb_version_major,162,81
 2026-12-21,tb_version_major,162,60
-2026-12-28,tb_version_major,162,1
+2026-12-28,tb_version_major,162,3
 2026-11-23,tb_version_major,163,1
 2026-08-24,tb_version_major,170,1
 2026-08-24,tb_version_major,176,1
@@ -1326,4 +1327,4 @@ period,dim,value,count
 2026-12-07,total,all,166
 2026-12-14,total,all,186
 2026-12-21,total,all,116
-2026-12-28,total,all,1
+2026-12-28,total,all,3

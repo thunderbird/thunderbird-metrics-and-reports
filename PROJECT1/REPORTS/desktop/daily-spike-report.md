@@ -5,10 +5,10 @@ title: DAILY: Thunderbird Desktop — Support Spike Report
 
 # DAILY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2026-09-30 … 2026-12-28 · **daily** grain · trailing 90 days · 2485 questions · no AI (regex + traditional stats)_
+_Generated 2026-09-30 … 2026-12-28 · **daily** grain · trailing 90 days · 2487 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 2485 questions, 27.6/day avg
-- **Answered (non-creator):** 1994/2485 (80%)
+- **Volume:** 2487 questions, 27.6/day avg
+- **Answered (non-creator):** 1997/2487 (80%)
 - **First-answer time (median):** 2.2h (p25 0.7h / p75 8.9h)
 - **Total volume trend:** `▅▅▅▄▄▇█▇▆▆▃▃▅▅▅▅▄▂▃▅▄▄▅▄▃▃▃▃▄▄▄▃▄▄▄▄▄▃▃▃▄▄▅▄▄▃▄▅▄▄▄▃▂▂▄▅▃▅▃▂▂▄▄▄▅▃▃▂▄▄▄▄▃▂▃▄▃▅▄▃▄▃▄▃▃▃▂▃▂▁`
 
@@ -23,7 +23,7 @@ Cause clusters over-represented in a specific Thunderbird version. The **Signal*
 
 | Signal | Lift | When | Version × Cause | Qs | Served | Example questions | Trend |
 |:--|---:|:--|:--|--:|:--|:--|:--|
-| 🆕 new | **121.2×** | 2026-10-06 | v140 × m:att | 4 | 75% ans · 2.7h | [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") [1610259](https://support.mozilla.org/questions/1610259 "Why Thunderbird on Linux will no longer connect to att.net email with POP3.") [1610309](https://support.mozilla.org/questions/1610309 "AOL setup on MX Linux... fails authentication SOLVED by mailnews.oauth.usePrivat") · [explore ↗](explorer.html#grain=daily&version=140&cause=m:att&period=2026-10-06) | `▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| 🆕 new | **121.3×** | 2026-10-06 | v140 × m:att | 4 | 75% ans · 2.7h | [1610156](https://support.mozilla.org/questions/1610156 "Gives error today - inbound.att.net certificate invalid !!??") [1610258](https://support.mozilla.org/questions/1610258 "The certificate for inbound.att.net does not come from a trusted source.") [1610259](https://support.mozilla.org/questions/1610259 "Why Thunderbird on Linux will no longer connect to att.net email with POP3.") [1610309](https://support.mozilla.org/questions/1610309 "AOL setup on MX Linux... fails authentication SOLVED by mailnews.oauth.usePrivat") · [explore ↗](explorer.html#grain=daily&version=140&cause=m:att&period=2026-10-06) | `▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | 🆕 new | **7.9×** | 2026-10-04 | v157 × feat:attachments | 5 | 100% ans · 12.1h | [1609599](https://support.mozilla.org/questions/1609599 "na de laatste update kan ik geen bijlages toevoegen aan een e-mail") [1609601](https://support.mozilla.org/questions/1609601 "Change the app that opens email attachments") [1609642](https://support.mozilla.org/questions/1609642 "Attach button does not respond. Drag and Drop works. (bug2077590)") [1609643](https://support.mozilla.org/questions/1609643 "email beantwoorden, bijlage knop werkt niet") [1609719](https://support.mozilla.org/questions/1609719 "Unable to attach files to email") · [explore ↗](explorer.html#grain=daily&version=157&cause=feat:attachments&period=2026-10-04) | `▁▂▄▂▅▅▅▄▆█▃▄▅▄▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | ↗ spreading | **11.3×** | 2026-10-05 | v153 × feat:attachments | 6 | 83% ans · 0.6h | [1609864](https://support.mozilla.org/questions/1609864 "allegati che non si possono più inserire nell'email") [1609904](https://support.mozilla.org/questions/1609904 "Unable to attach a document to a return email") [1609918](https://support.mozilla.org/questions/1609918 "allegati") [1609979](https://support.mozilla.org/questions/1609979 "why can't i attach files to sent email?") [1609986](https://support.mozilla.org/questions/1609986 "not launching file explorer to attach files") [1610030](https://support.mozilla.org/questions/1610030 "Thunderbird ＂Attach＂ button nor yellow attach bar reminder functioning.") · [explore ↗](explorer.html#grain=daily&version=153&cause=feat:attachments&period=2026-10-05) | `▁▁▂▂▁█▇▇▇▂▆▁▃▅▃▂▂▂▁▁▁▁▁▁▁▁▂▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▂▁▁▂▁▁▁▁▁▁▁▁▁▂▁▁▁▁▁▁▁▁` |
 | ↗ spreading | **9.3×** | 2026-11-01 | v159 × feat:calendar | 4 | ⚠️ 25% ans · 0.5h | [1615309](https://support.mozilla.org/questions/1615309 "When I create an event in the Thunderbird calendar and enter text in the “Detail") [1615363](https://support.mozilla.org/questions/1615363 "TB 159 - Graph Calendar not automatically detected on account setup") [1615397](https://support.mozilla.org/questions/1615397 "Make Calendar Notification Window AlwaysOnTop") [1615399](https://support.mozilla.org/questions/1615399 "＂Thunderbird＂ access to Calendar functions are NOT FUNCTIONING at all. Thanks fo") · [explore ↗](explorer.html#grain=daily&version=159&cause=feat:calendar&period=2026-11-01) | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▃▆▅▁█▆▃▁▃▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -76,7 +76,7 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 | v157 | 269 | `▁▄▅▅▆▇█▇▇▇▃▃▆▅▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v159 | 209 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂█▆▄▆█▆▃▆▆▄▅▇▆▃▂▂▁▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v158 | 187 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▆▆▅▄▂███▆▆▅▅▄▅▃▁▁▁▁▁▂▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| v162 | 184 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▆▅▆▃▃▅▂▁` |
+| v162 | 186 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▆▅▆▃▃▅▂▂` |
 | v160 | 174 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▆▃▃█▅▃▄▃▃▄▅▆▁▂▂▁▁▂▁▁▁▁▂▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 
 ### Top mail providers
@@ -127,9 +127,9 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 2013 | `▄▅▅▅▄▇█▆▆▆▃▃▄▅▄▅▄▃▂▅▄▅▄▄▃▃▃▃▄▄▄▃▃▅▄▄▄▃▃▃▄▄▄▄▄▃▄▅▄▃▄▃▂▂▄▄▃▄▃▂▂▃▄▄▄▃▃▂▄▄▃▄▃▂▂▄▃▄▄▃▄▃▃▃▃▂▂▂▂▁` |
+| os:windows | 2014 | `▄▅▅▅▄▇█▆▆▆▃▃▄▅▄▅▄▃▂▅▄▅▄▄▃▃▃▃▄▄▄▃▃▅▄▄▄▃▃▃▄▄▄▄▄▃▄▅▄▃▄▃▂▂▄▄▃▄▃▂▂▃▄▄▄▃▃▂▄▄▃▄▃▂▂▄▃▄▄▃▄▃▃▃▃▂▂▂▂▁` |
 | os:linux | 220 | `█▅▃▃▃▅▆█▁▃▂▆▆▅▃▃▅▁▅▂▆▃█▆▂▁▅▇▇▃▆▁▃▂▃▅▇▃▃▇▆▁▆▅▅▂▃▂▆▅▆▁▂▁▃▅▂▇▁▂▂▅▂▃█▆▇▁▃▁▆▇▆▃▇▅▁█▂▆▂▁▃▂▂▂▂▃▁▁` |
-| os:macos | 170 | `▄▁▂▂▁▄▄█▂▂▂▁▅▄▃▅▂▁▅▄▂▂▃▂▂▇▄▂▂▂▅▂▅▁▁▃▁▂▁▂▅▅▄▃▅▃▅▅▅▄▅▃▂▁▅▃▂▄▁▂▄▂▄▁▂▄▂▁▂▁▄▄▃▁▂▂▂▂▃▃▃▄▃▁▁▂▁▃▃▁` |
+| os:macos | 171 | `▄▁▂▂▁▄▄█▂▂▂▁▅▄▃▅▂▁▅▄▂▂▃▂▂▇▄▂▂▂▅▂▅▁▁▃▁▂▁▂▅▅▄▃▅▃▅▅▅▄▅▃▂▁▅▃▂▄▁▂▄▂▄▁▂▄▂▁▂▁▄▄▃▁▂▂▂▂▃▃▃▄▃▁▁▂▁▃▃▂` |
 | os:android | 24 | `▁▅▁▁▁▅▁▁▁▁▅▁▁▁▁▁▁▁▅▁█▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▅▁▅▅▁▅▁▁▁▁▅▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▅▅▅▅▅▁` |
 | os:other | 16 | `▁▁▅▁▅▅▅▁▁▁▅▁▅▅▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▁▁▁▁▁▁▁▅▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▅▁▁` |
 
@@ -148,4 +148,4 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 _Notes: spikes detected at **daily** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-daily-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-daily-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-daily-rollup.csv`._
 
-_Last updated: 2026-12-28 04:36 UTC_
+_Last updated: 2026-12-28 16:36 UTC_
