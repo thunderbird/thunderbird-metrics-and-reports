@@ -168,6 +168,7 @@ period,dim,value,count
 2026-12-14,feature,feat:calendar,2
 2026-12-17,feature,feat:calendar,1
 2026-12-23,feature,feat:calendar,1
+2026-12-29,feature,feat:calendar,1
 2026-10-26,feature,feat:encryption,1
 2026-10-03,feature,feat:filters,1
 2026-10-11,feature,feat:filters,1
@@ -305,6 +306,7 @@ period,dim,value,count
 2026-11-17,feature,feat:signature,1
 2026-11-24,feature,feat:signature,1
 2026-12-08,feature,feat:signature,1
+2026-12-29,feature,feat:signature,1
 2026-10-01,feature,feat:spellcheck,1
 2026-11-29,feature,feat:spellcheck,1
 2026-12-01,feature,feat:spellcheck,1
@@ -657,6 +659,7 @@ period,dim,value,count
 2026-10-21,mail_provider,m:skynet_be,1
 2026-11-15,mail_provider,m:skynet_be,1
 2026-12-02,mail_provider,m:skynet_be,1
+2026-12-29,mail_provider,m:skynet_be,1
 2026-10-01,mail_provider,m:spectrum,1
 2026-10-02,mail_provider,m:spectrum,1
 2026-10-05,mail_provider,m:spectrum,1
@@ -930,6 +933,7 @@ period,dim,value,count
 2026-12-24,os,os:linux,1
 2026-12-25,os,os:linux,1
 2026-12-26,os,os:linux,2
+2026-12-29,os,os:linux,1
 2026-10-02,os,os:macos,1
 2026-10-03,os,os:macos,1
 2026-10-05,os,os:macos,3
@@ -1106,7 +1110,7 @@ period,dim,value,count
 2026-12-26,os,os:windows,11
 2026-12-27,os,os:windows,6
 2026-12-28,os,os:windows,15
-2026-12-29,os,os:windows,4
+2026-12-29,os,os:windows,8
 2026-10-02,protocol,proto:caldav,1
 2026-10-03,protocol,proto:caldav,1
 2026-10-07,protocol,proto:caldav,1
@@ -1659,6 +1663,7 @@ period,dim,value,count
 2026-12-25,tb_version_major,153,1
 2026-12-26,tb_version_major,153,1
 2026-12-28,tb_version_major,153,2
+2026-12-29,tb_version_major,153,1
 2026-10-09,tb_version_major,154,1
 2026-10-12,tb_version_major,154,1
 2026-10-13,tb_version_major,154,1
@@ -1846,7 +1851,7 @@ period,dim,value,count
 2026-12-26,tb_version_major,162,9
 2026-12-27,tb_version_major,162,3
 2026-12-28,tb_version_major,162,11
-2026-12-29,tb_version_major,162,3
+2026-12-29,tb_version_major,162,6
 2026-11-24,tb_version_major,163,1
 2026-10-01,total,all,37
 2026-10-02,total,all,39
@@ -1937,4 +1942,4 @@ period,dim,value,count
 2026-12-26,total,all,17
 2026-12-27,total,all,10
 2026-12-28,total,all,17
-2026-12-29,total,all,4
+2026-12-29,total,all,9
