@@ -9,13 +9,13 @@ title: Desktop Engineering Support Summary — December 2026
 
 _For **engineering**: the support signals worth investigating this month vs last — flagged incidents, moving cause clusters, and release adoption. (Community/support-ops KPIs — answered & solved rates, response time — are a separate upcoming report.) Non-AI: regex + traditional stats._
 
-> ⚠️ **December 2026 is in progress** — data through day 29 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
+> ⚠️ **December 2026 is in progress** — data through day 30 of 31. Counts are partial, so the deltas below understate December 2026; treat volume changes as directional until the month closes.
 
 ## Headline
 
 | | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| Support questions (load) | 802 | 644 | ▼ -158 (-20%) |
+| Support questions (load) | 802 | 651 | ▼ -151 (-19%) |
 | Version × cause spikes flagged | 6 | 3 | ▼ -3 |
 | — of which **new** regressions | 0 | 0 | ▬ 0 |
 | Cause-level surges flagged | 1 | 1 | ▬ 0 |
@@ -48,14 +48,14 @@ Version-agnostic (a provider outage spans versions), vs a trailing-month baselin
 
 | Cause clusters (provider / protocol / AV / feature) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| proto:imap | 82 | 50 | ▼ -32 (-39%) |
-| m:gmail | 85 | 58 | ▼ -27 (-32%) |
+| proto:imap | 82 | 51 | ▼ -31 (-38%) |
+| m:gmail | 85 | 60 | ▼ -25 (-29%) |
 | m:spectrum | 29 | 8 | ▼ -21 (-72%) |
-| m:mailcom | 0 | 15 | ▲ +15 |
 | proto:smtp | 51 | 36 | ▼ -15 (-29%) |
+| m:mailcom | 0 | 15 | ▲ +15 |
 | feat:calendar | 24 | 10 | ▼ -14 (-58%) |
-| proto:pop | 41 | 30 | ▼ -11 (-27%) |
-| feat:junk | 15 | 10 | ▼ -5 (-33%) |
+| proto:pop | 41 | 31 | ▼ -10 (-24%) |
+| feat:search | 12 | 7 | ▼ -5 (-42%) |
 
 ### 🆕 New cause clusters (first appearance ever)
 
@@ -65,20 +65,20 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Release adoption (version mix) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| v153 | 190 | 148 | ▼ -42 (-22%) |
-| v162 | 1 | 201 | ▲ +200 |
+| v153 | 190 | 149 | ▼ -41 (-22%) |
+| v162 | 1 | 203 | ▲ +202 |
 | v160 | 158 | 14 | ▼ -144 (-91%) |
 | v159 | 158 | 3 | ▼ -155 (-98%) |
-| v161 | 53 | 82 | ▲ +29 (+55%) |
-| v140 | 34 | 23 | ▼ -11 (-32%) |
+| v161 | 53 | 83 | ▲ +30 (+57%) |
+| v140 | 34 | 24 | ▼ -10 (-29%) |
 
 ### Operating-system mix
 
 | Operating-system mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| os:windows | 646 | 517 | ▼ -129 (-20%) |
+| os:windows | 646 | 522 | ▼ -124 (-19%) |
 | os:linux | 68 | 64 | ▼ -4 (-6%) |
-| os:macos | 64 | 39 | ▼ -25 (-39%) |
+| os:macos | 64 | 40 | ▼ -24 (-38%) |
 | os:android | 9 | 7 | ▼ -2 |
 | os:other | 3 | 4 | ▲ +1 |
 
@@ -86,15 +86,15 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 | Topic mix | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
-| send-and-receive-email | 194 | 142 | ▼ -52 (-27%) |
-| email-and-messaging | 81 | 65 | ▼ -16 (-20%) |
-| account-management | 75 | 53 | ▼ -22 (-29%) |
+| send-and-receive-email | 194 | 143 | ▼ -51 (-26%) |
+| email-and-messaging | 81 | 66 | ▼ -15 (-19%) |
+| account-management | 75 | 54 | ▼ -21 (-28%) |
 | customization | 56 | 48 | ▼ -8 (-14%) |
 | passwords-and-sign-in | 37 | 55 | ▲ +18 (+49%) |
-| connectivity | 58 | 28 | ▼ -30 (-52%) |
+| connectivity | 58 | 29 | ▼ -29 (-50%) |
 
 ---
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2026-12-29 20:04 UTC_
+_Last updated: 2026-12-30 08:04 UTC_
