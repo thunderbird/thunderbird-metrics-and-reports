@@ -5,7 +5,7 @@ title: Thunderbird Desktop Report - 2025-11
 
 # Thunderbird Desktop Report - 2025-11
 
-*Last updated: 2026-12-30T17:07:56.595934*
+*Last updated: 2026-12-30T18:10:25.635073*
 
 ## Summary
 
