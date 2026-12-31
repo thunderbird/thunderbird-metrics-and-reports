@@ -5,7 +5,7 @@ title: "2026-12 exec summary: Thunderbird Desktop support spikes"
 
 # December 2026: Thunderbird Desktop support spikes
 
-Executive summary for 2026-12. It covers 651 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-30 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2026-12. It covers 665 Thunderbird Desktop support questions. The tool wrote this page on 2026-12-31 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -42,8 +42,8 @@ In short: Mail.com and IMAP. Both are in [What stands out](#what-stands-out), wi
 
 Three more numbers for context:
 
-- Volume: 651 questions. 289 of them (44%) carry a cause tag. The count per day was `▇▆█▆▅▃▆▆▆▇▆▄▅▇▅█▆▅▇▄▆▅▅▄▃▄▃▄▄▁`, one block per day from December 1 to December 30.
-- Answers: 532 of the 651 questions (82%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.1 hours.
+- Volume: 665 questions. 294 of them (44%) carry a cause tag. The count per day was `▇▆█▆▅▃▆▆▆▇▆▄▅▇▅█▆▅▇▄▆▅▅▄▃▄▃▄▄▃▂`, one block per day from December 1 to December 31.
+- Answers: 544 of the 665 questions (82%) got an answer from somebody other than the person who asked. The middle time to the first answer was 2.2 hours.
 - Release-adoption version spikes: 24. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All December 2026 detail](#all-december-2026-detail) below.
@@ -52,8 +52,8 @@ Every spike row, with its example questions, is in [All December 2026 detail](#a
 
 1. Mail.com ([`m:mailcom`](explorer.html#grain=monthly&cause=m:mailcom&period=2026-12), 7 spikes): 15 questions in December, 15.0 times the baseline of 1.0. It peaked in the week of 2026-12-21 with 6 questions, where earlier periods had none.
 2. IMAP ([`proto:imap`](explorer.html#grain=monthly&cause=proto:imap&period=2026-12), 3 spikes): 51 questions in December, under the monthly bar. It peaked on 2026-12-08 at 5.0 times expected, on Thunderbird 161.
-3. Microsoft mail ([`m:microsoftemail`](explorer.html#grain=monthly&cause=m:microsoftemail&period=2026-12), 1 spike): 51 questions in December, under the monthly bar. It peaked on 2026-12-04 at 4.1 times expected, on Thunderbird 161.
-4. Import and export ([`feat:import_export`](explorer.html#grain=monthly&cause=feat:import_export&period=2026-12), 1 spike): 17 questions in December, under the monthly bar. It peaked in the week of 2026-11-30 at 3.2 times expected, on Thunderbird 153.
+3. Microsoft mail ([`m:microsoftemail`](explorer.html#grain=monthly&cause=m:microsoftemail&period=2026-12), 1 spike): 52 questions in December, under the monthly bar. It peaked on 2026-12-04 at 4.1 times expected, on Thunderbird 161.
+4. Import and export ([`feat:import_export`](explorer.html#grain=monthly&cause=feat:import_export&period=2026-12), 1 spike): 18 questions in December, under the monthly bar. It peaked in the week of 2026-11-30 at 3.2 times expected, on Thunderbird 153.
 5. OAuth ([`proto:oauth`](explorer.html#grain=monthly&cause=proto:oauth&period=2026-12), 1 spike): 15 questions in December, under the monthly bar. It peaked in the week of 2026-12-14 at 3.2 times expected, on Thunderbird 153.
 
 ## Two limits of these dates
@@ -89,8 +89,8 @@ Version and cause together:
 |:--|--:|:--|:--|--:|:--|:--|:--|
 | weekly | 33.6× | 2026-12-14 | v153 × m:mailcom | 4 | 100% answered, 1.2h | new | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") |
 | weekly | 17.4× | 2026-12-14 | v162 × m:mailcom | 4 | 100% answered, 1.6h | new | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") |
-| monthly | 14.2× | 2026-12 | v153 × m:mailcom | 6 | 100% answered, 1.2h | new | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") [1624500](https://support.mozilla.org/questions/1624500 "continua a non accettare la password") [1624538](https://support.mozilla.org/questions/1624538 "connection to mailserver (imap.mail.com) fails") |
-| monthly | 12.1× | 2026-12 | v162 × m:mailcom | 7 | 100% answered, 1.1h | new | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") [1624550](https://support.mozilla.org/questions/1624550 "Cannot access my email messages since update to 162.0") [1624751](https://support.mozilla.org/questions/1624751 "Authentications Error with Mail.com") +1 |
+| monthly | 13.8× | 2026-12 | v153 × m:mailcom | 6 | 100% answered, 1.2h | new | [1624161](https://support.mozilla.org/questions/1624161 "Login to server imap.mail.com with username datatek@email.com failed.") [1624194](https://support.mozilla.org/questions/1624194 "can sign in to mail.com but you reject the same password") [1624289](https://support.mozilla.org/questions/1624289 "Why can't get any service with Thunderbird from mail.com as my provider ?") [1624316](https://support.mozilla.org/questions/1624316 "Cannot access 2 No existing mail.com accounts but can access our outlook account") [1624500](https://support.mozilla.org/questions/1624500 "continua a non accettare la password") [1624538](https://support.mozilla.org/questions/1624538 "connection to mailserver (imap.mail.com) fails") |
+| monthly | 11.8× | 2026-12 | v162 × m:mailcom | 7 | 100% answered, 1.1h | new | [1624145](https://support.mozilla.org/questions/1624145 "Sign in problem with mail.com") [1624146](https://support.mozilla.org/questions/1624146 "my thunderbird is being deluged with failed login attempts") [1624191](https://support.mozilla.org/questions/1624191 "In all my accounts that i have in thunderbird the @mail.com stopped working. ove") [1624291](https://support.mozilla.org/questions/1624291 "I contributed lately and since then I can not access my email, keeps asking for ") [1624550](https://support.mozilla.org/questions/1624550 "Cannot access my email messages since update to 162.0") [1624751](https://support.mozilla.org/questions/1624751 "Authentications Error with Mail.com") +1 |
 | daily | 5.0× | 2026-12-08 | v161 × proto:imap | 4 | 75% answered, 2.4h | spreading | [1622268](https://support.mozilla.org/questions/1622268 "Maybe maybe not when sending gmail") [1622298](https://support.mozilla.org/questions/1622298 "What email to use when creating a Thunderbird Account") [1622376](https://support.mozilla.org/questions/1622376 "Recovery of address books after PC crash, Windows reinstallation, and Tbird rein") [1622393](https://support.mozilla.org/questions/1622393 "Thunderbird installation problem on new computer") |
 | daily | 4.1× | 2026-12-04 | v161 × m:microsoftemail | 4 | 75% answered, 7.7h | spreading | [1621661](https://support.mozilla.org/questions/1621661 "Not recieving emails from one of my hotmail addresses.") [1621695](https://support.mozilla.org/questions/1621695 "Outlook emails  when downloaded to the inbox is blank when opening (takes a very") [1621711](https://support.mozilla.org/questions/1621711 "configurazione posta in uscita thunderbird con outlook") [1621780](https://support.mozilla.org/questions/1621780 "Why does tabbing between time fields not immediately enter the field?") |
 | weekly | 3.3× | 2026-12-21 | v153 × proto:imap | 5 | 80% answered, 1.2h | new | [1624538](https://support.mozilla.org/questions/1624538 "connection to mailserver (imap.mail.com) fails") [1624555](https://support.mozilla.org/questions/1624555 "how to extract email addresses from received emails (sender)?") [1624893](https://support.mozilla.org/questions/1624893 "When using Shift-Delete to permananently delete and email; the email is not dele") [1624960](https://support.mozilla.org/questions/1624960 "Accesso a imap.tim.it non avviene") [1625288](https://support.mozilla.org/questions/1625288 "How to duplicate an account") |
@@ -133,15 +133,15 @@ Version and operating system are filters, not causes. A rise in the bare count o
 | daily | 11.0× | 2026-12-22 | tb_version_major | 162 | 11 [1624606](https://support.mozilla.org/questions/1624606 "I can't send emails. Thunderbird reports my mailbox is 100% full and it's not.") [1624607](https://support.mozilla.org/questions/1624607 "I am adding to my request for support with a SMTP Screenshot") | 1.0 |
 | daily | 7.0× | 2026-12-23 | tb_version_major | 162 | 14 [1624744](https://support.mozilla.org/questions/1624744 "Search does not find terms asked for") [1624749](https://support.mozilla.org/questions/1624749 "import calendar") | 2.0 |
 | monthly | new | 2026-12 | tb_version_major | 160 | 14 [1621399](https://support.mozilla.org/questions/1621399 "Waarom krijg ik niet al mijn mails binnen?") [1621511](https://support.mozilla.org/questions/1621511 "Report Scam False Positive") | 0.0 |
-| monthly | new | 2026-12 | tb_version_major | 161 | 83 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
-| monthly | new | 2026-12 | tb_version_major | 162 | 203 [1621534](https://support.mozilla.org/questions/1621534 "I'm running 162 beta 4, it was open in behind a browser window, I could see the ") [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") | 0.0 |
+| monthly | new | 2026-12 | tb_version_major | 161 | 84 [1621003](https://support.mozilla.org/questions/1621003 "When I try to delete email attachments the email and attachements get duplicated") [1621009](https://support.mozilla.org/questions/1621009 "Red wavy lines still shown although spellcheck disabled") | 0.0 |
+| monthly | new | 2026-12 | tb_version_major | 162 | 209 [1621534](https://support.mozilla.org/questions/1621534 "I'm running 162 beta 4, it was open in behind a browser window, I could see the ") [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") | 0.0 |
 | weekly | new | 2026-11-30 | tb_version_major | 161 | 63 [1620723](https://support.mozilla.org/questions/1620723 "Single spacing setting?") [1620734](https://support.mozilla.org/questions/1620734 "Unable to authenticate AOL account in Thunderbird 161.0") | 0.0 |
 | weekly | 9.0× | 2026-11-30 | tb_version_major | 160 | 9 [1620810](https://support.mozilla.org/questions/1620810 "Thunderbird and Windows Sleep") [1620817](https://support.mozilla.org/questions/1620817 "When will you enable an Auto Responder?") | 1.0 |
 | weekly | new | 2026-12-07 | tb_version_major | 162 | 40 [1622411](https://support.mozilla.org/questions/1622411 "comcast.net email will not download to Thunderbird email") [1622481](https://support.mozilla.org/questions/1622481 "forgotten password") | 0.0 |
 | weekly | 50.0× | 2026-12-07 | tb_version_major | 161 | 25 [1622084](https://support.mozilla.org/questions/1622084 "Recovering information from a Firefox profile will not work in Thunderbird becau") [1622093](https://support.mozilla.org/questions/1622093 "emails from 2005") | 0.5 |
 | weekly | new | 2026-12-14 | tb_version_major | 162 | 81 [1623294](https://support.mozilla.org/questions/1623294 "how do I change my password in an existing Thunderbird account") [1623295](https://support.mozilla.org/questions/1623295 "On a specific PC, parts of the message bodies in certain folders within Thunderb") | 0.0 |
 | weekly | new | 2026-12-21 | tb_version_major | 162 | 62 [1624471](https://support.mozilla.org/questions/1624471 "Show name only - not email address") [1624476](https://support.mozilla.org/questions/1624476 "Spellcheck results suddenly have a numeric annotation") | 0.0 |
-| weekly | 19.0× | 2026-12-28 | tb_version_major | 162 | 19 [1625454](https://support.mozilla.org/questions/1625454 "cant find where to change email password") [1625471](https://support.mozilla.org/questions/1625471 "How to stop the annoying popup in the lower left corner of the screen for donati") | 1.0 |
+| weekly | 25.0× | 2026-12-28 | tb_version_major | 162 | 25 [1625454](https://support.mozilla.org/questions/1625454 "cant find where to change email password") [1625471](https://support.mozilla.org/questions/1625471 "How to stop the annoying popup in the lower left corner of the screen for donati") | 1.0 |
 
 </details>
 
@@ -152,77 +152,77 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v162 | 203 | `▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▇▅▆▃▃▅▂▅▄▁` |
-| v153 | 149 | `█▅▆▃▅▃▆▄▆▄▄▂▄▅▄▄▆▃▅▃▅▃▂▃▂▂▁▂▂▁` |
-| v161 | 83 | `▅▃█▇▄▃▄▅▃▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| v140 | 24 | `▁▃▁▃▃▁█▃▁▃▃▁▁▆▃▁▃▃▅▃▁▃▁▁▃▅▁▁▃▁` |
-| v115 | 14 | `▁▃▃▁▁▃▃▃▁█▃▁▃▁▁▁▁▁▅▃▁▁▁▁▁▁▁▁▁▁` |
-| v160 | 14 | `▁▅▅▅██▁▁▁▁▁█▅▅▁▁▁▁▅▁▁▁▁▅▁▁▅▁▁▁` |
+| v162 | 209 | `▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▇▅▆▃▃▅▂▅▄▃▁` |
+| v153 | 153 | `█▅▆▃▅▃▆▄▆▄▄▂▄▅▄▄▆▃▅▃▅▃▂▃▂▂▁▂▂▂▂` |
+| v161 | 84 | `▅▃█▇▄▃▄▅▃▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▁` |
+| v140 | 24 | `▁▃▁▃▃▁█▃▁▃▃▁▁▆▃▁▃▃▅▃▁▃▁▁▃▅▁▁▃▁▁` |
+| v115 | 15 | `▁▃▃▁▁▃▃▃▁█▃▁▃▁▁▁▁▁▅▃▁▁▁▁▁▁▁▁▁▃▁` |
+| v160 | 14 | `▁▅▅▅██▁▁▁▁▁█▅▅▁▁▁▁▅▁▁▁▁▅▁▁▅▁▁▁▁` |
 
 The mail hosts named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| m:gmail | 60 | `▅▄▁▄▂▁▅▇▄▂▅▅█▅▁▂▇▄▂▂▅▅▂▂▄▁▇▄▅▁` |
-| m:microsoftemail | 51 | `▂▅▇█▂▂▄▂▄█▂▂▂▇▁▅▅▂▂▄▇▂▄▂▁▁▂▁▁▁` |
-| m:yahooemail | 30 | `▁▁▅▅▅▁▅▃▅▆▅▁▃▃▃▃█▁▃▁▁▃▅▁▃▃▁▁▁▁` |
-| m:mailcom | 15 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅█▂▅▂▄▁▁▁▁▁▁▁` |
-| m:spectrum | 8 | `▅▁▅▅▁▁▁▁▁▁▁▁▁▁▁▁▁▅▅▁▁▁█▁▁▁▁▅▁▁` |
-| m:thundermail | 8 | `▁▁▅▁▁▁▅▁▅▅▁▁▁█▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁` |
+| m:gmail | 61 | `▅▄▁▄▂▁▅▇▄▂▅▅█▅▁▂▇▄▂▂▅▅▂▂▄▁▇▄▅▁▂` |
+| m:microsoftemail | 52 | `▂▅▇█▂▂▄▂▄█▂▂▂▇▁▅▅▂▂▄▇▂▄▂▁▁▂▁▁▂▁` |
+| m:yahooemail | 30 | `▁▁▅▅▅▁▅▃▅▆▅▁▃▃▃▃█▁▃▁▁▃▅▁▃▃▁▁▁▁▁` |
+| m:mailcom | 15 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅█▂▅▂▄▁▁▁▁▁▁▁▁` |
+| m:spectrum | 8 | `▅▁▅▅▁▁▁▁▁▁▁▁▁▁▁▁▁▅▅▁▁▁█▁▁▁▁▅▁▁▁` |
+| m:thundermail | 8 | `▁▁▅▁▁▁▅▁▅▅▁▁▁█▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁` |
 
 The Thunderbird features named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| feat:import_export | 17 | `▆█▃▃▁▆▆▁▁▁▁▃▁▃▁▁▃▁▃▁▁▁▃▁▁▁▃▁▁▁` |
-| feat:attachments | 11 | `█▁▃▁▁▁▃▁▁▃▁▁▃▁▁▁▁▁▁▃▃▃▁▃▁▁▁▁▁▁` |
-| feat:junk | 10 | `▅██▁▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▅▁` |
-| feat:calendar | 10 | `▁▁▁▁▁▁█▅▁▅▁▁▅█▁▁▅▁▁▁▁▁▅▁▁▁▁▁▅▁` |
-| feat:addressbook | 9 | `▁█▁▁▁▁▁█▁█▁▁▁█▁▁▁█▁▁█▁▁██▁▁█▁▁` |
-| feat:spellcheck | 7 | `▅▁▁▁▁▁▁▅▁▁▁▁█▁▁▁▁▁▁▅▅▁▁▁▁▁▁▅▁▁` |
+| feat:import_export | 18 | `▆█▃▃▁▆▆▁▁▁▁▃▁▃▁▁▃▁▃▁▁▁▃▁▁▁▃▁▁▃▁` |
+| feat:attachments | 11 | `█▁▃▁▁▁▃▁▁▃▁▁▃▁▁▁▁▁▁▃▃▃▁▃▁▁▁▁▁▁▁` |
+| feat:junk | 11 | `▅██▁▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▅▅▁` |
+| feat:calendar | 10 | `▁▁▁▁▁▁█▅▁▅▁▁▅█▁▁▅▁▁▁▁▁▅▁▁▁▁▁▅▁▁` |
+| feat:addressbook | 9 | `▁█▁▁▁▁▁█▁█▁▁▁█▁▁▁█▁▁█▁▁██▁▁█▁▁▁` |
+| feat:spellcheck | 7 | `▅▁▁▁▁▁▁▅▁▁▁▁█▁▁▁▁▁▁▅▅▁▁▁▁▁▁▅▁▁▁` |
 
 The protocols named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| proto:imap | 51 | `▂▁▅▂▅▁▇▇▂█▂▄▁▂▁▂▅▅▁▂▅▂▇▇▁▄▁▂▄▁` |
-| proto:smtp | 36 | `▃▅▁▃▅▃▃▆▅▆▁▃▃▅▃▃█▁▁▁▆▆▅▁▁▅▁▁▁▁` |
-| proto:pop | 31 | `▃▆▁▆▃▁▅▅█▁▃▁▃▁▃▁▅▁▃▅▃▁█▃▁▁▁▃▁▁` |
-| proto:oauth | 15 | `▁▁▃▁▅▁▁▃▃▃▁▁▁▁▁▅█▁▃▁▁▁▅▁▁▁▁▁▁▁` |
-| proto:caldav | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| proto:ews | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| proto:imap | 51 | `▂▁▅▂▅▁▇▇▂█▂▄▁▂▁▂▅▅▁▂▅▂▇▇▁▄▁▂▄▁▁` |
+| proto:smtp | 36 | `▃▅▁▃▅▃▃▆▅▆▁▃▃▅▃▃█▁▁▁▆▆▅▁▁▅▁▁▁▁▁` |
+| proto:pop | 32 | `▃▆▁▆▃▁▅▅█▁▃▁▃▁▃▁▅▁▃▅▃▁█▃▁▁▁▃▁▃▁` |
+| proto:oauth | 15 | `▁▁▃▁▅▁▁▃▃▃▁▁▁▁▁▅█▁▃▁▁▁▅▁▁▁▁▁▁▁▁` |
+| proto:caldav | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| proto:ews | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 
 The antivirus products named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| av:mcafee | 4 | `▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| av:defender | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁█▁▁▁▁▁▁▁▁` |
-| av:bitdefender | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁█▁▁▁▁▁▁▁▁▁` |
-| av:avast | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| av:norton | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| av:zonealarm | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| av:mcafee | 4 | `▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| av:defender | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁█▁▁▁▁▁▁▁▁▁` |
+| av:bitdefender | 2 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁█▁▁▁▁▁▁▁▁▁▁` |
+| av:avast | 1 | `▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| av:norton | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| av:zonealarm | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 
 The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:windows | 522 | `▇▇█▅▄▄▇▇▅▆▅▄▄█▆█▇▄█▄▆▆▅▄▃▄▂▅▄▁` |
-| os:linux | 64 | `▂▃█▆▇▁▃▁▆▇▆▃▇▅▁█▂▆▂▁▃▂▂▂▂▃▁▁▂▁` |
-| os:macos | 40 | `█▁▃█▃▁▃▁██▆▁▃▃▃▃▆▆▆█▆▁▁▃▁▆▆▆▁▃` |
-| os:android | 7 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁█▁▁▁▁▁█████▁▁▁` |
-| os:other | 4 | `▁▁▁▁▁▁█▁▁█▁▁▁█▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁` |
+| os:windows | 534 | `▇▇█▅▄▄▇▇▅▆▅▄▄█▆█▇▄█▄▆▆▅▄▃▄▂▅▄▃▂` |
+| os:linux | 66 | `▂▃█▆▇▁▃▁▆▇▆▃▇▅▁█▂▆▂▁▃▂▂▂▂▃▁▁▂▃▁` |
+| os:macos | 40 | `█▁▃█▃▁▃▁██▆▁▃▃▃▃▆▆▆█▆▁▁▃▁▆▆▆▁▃▁` |
+| os:android | 7 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁█▁▁▁▁▁█████▁▁▁▁` |
+| os:other | 4 | `▁▁▁▁▁▁█▁▁█▁▁▁█▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁` |
 
 The macOS releases named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| macos:golden_gate | 2 | `▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| macos:tahoe | 2 | `▁▁▁▁▁▁▁▁▁▁█▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| macos:monterey | 1 | `█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| macos:sierra | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁` |
-| macos:ventura | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁` |
-| macos:high_sierra | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█` |
+| macos:golden_gate | 2 | `▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| macos:tahoe | 2 | `▁▁▁▁▁▁▁▁▁▁█▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| macos:monterey | 1 | `█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| macos:sierra | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁` |
+| macos:ventura | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁` |
+| macos:high_sierra | 1 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁` |
 
 
 </details>
