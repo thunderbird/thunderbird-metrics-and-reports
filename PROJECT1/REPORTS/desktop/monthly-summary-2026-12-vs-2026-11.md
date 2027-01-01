@@ -47,13 +47,13 @@ Version-agnostic (a provider outage spans versions), vs a trailing-month baselin
 | Cause clusters (provider / protocol / AV / feature) | November 2026 | December 2026 | Change |
 |:--|--:|--:|:--|
 | proto:imap | 82 | 55 | ▼ -27 (-33%) |
-| m:gmail | 85 | 64 | ▼ -21 (-25%) |
 | m:spectrum | 29 | 8 | ▼ -21 (-72%) |
+| m:gmail | 85 | 64 | ▼ -21 (-25%) |
 | m:mailcom | 0 | 15 | ▲ +15 |
 | feat:calendar | 24 | 10 | ▼ -14 (-58%) |
 | proto:smtp | 51 | 37 | ▼ -14 (-27%) |
 | proto:pop | 41 | 34 | ▼ -7 (-17%) |
-| feat:search | 12 | 7 | ▼ -5 (-42%) |
+| feat:filters | 10 | 5 | ▼ -5 (-50%) |
 
 ### 🆕 New cause clusters (first appearance ever)
 
@@ -95,4 +95,4 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2027-01-01 08:04 UTC_
+_Last updated: 2027-01-01 20:04 UTC_
