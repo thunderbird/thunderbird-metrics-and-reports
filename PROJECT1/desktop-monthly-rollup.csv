@@ -1011,6 +1011,7 @@ period,dim,value,count
 2026-10,mail_provider,m:microsoftemail,60
 2026-11,mail_provider,m:microsoftemail,53
 2026-12,mail_provider,m:microsoftemail,56
+2027-01,mail_provider,m:microsoftemail,1
 2025-02,mail_provider,m:onecom,1
 2025-03,mail_provider,m:onecom,1
 2025-04,mail_provider,m:onecom,1
@@ -1532,7 +1533,7 @@ period,dim,value,count
 2026-10,os,os:windows,848
 2026-11,os,os:windows,646
 2026-12,os,os:windows,545
-2027-01,os,os:windows,1
+2027-01,os,os:windows,4
 2025-02,protocol,proto:caldav,3
 2025-03,protocol,proto:caldav,3
 2025-04,protocol,proto:caldav,2
@@ -1830,7 +1831,7 @@ period,dim,value,count
 2026-10,tb_version_major,153,251
 2026-11,tb_version_major,153,190
 2026-12,tb_version_major,153,157
-2027-01,tb_version_major,153,1
+2027-01,tb_version_major,153,2
 2026-07,tb_version_major,154,2
 2026-08,tb_version_major,154,202
 2026-09,tb_version_major,154,42
@@ -1862,6 +1863,7 @@ period,dim,value,count
 2026-12,tb_version_major,161,84
 2026-11,tb_version_major,162,1
 2026-12,tb_version_major,162,218
+2027-01,tb_version_major,162,2
 2026-11,tb_version_major,163,1
 2026-08,tb_version_major,170,1
 2026-08,tb_version_major,176,1
@@ -1888,4 +1890,4 @@ period,dim,value,count
 2026-10,total,all,1030
 2026-11,total,all,802
 2026-12,total,all,678
-2027-01,total,all,1
+2027-01,total,all,5

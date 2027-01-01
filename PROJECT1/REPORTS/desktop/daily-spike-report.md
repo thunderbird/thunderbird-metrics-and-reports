@@ -5,12 +5,12 @@ title: DAILY: Thunderbird Desktop — Support Spike Report
 
 # DAILY: Thunderbird Desktop — Support Spike Report
 
-_Generated 2026-10-04 … 2027-01-01 · **daily** grain · trailing 90 days · 2402 questions · no AI (regex + traditional stats)_
+_Generated 2026-10-04 … 2027-01-01 · **daily** grain · trailing 90 days · 2406 questions · no AI (regex + traditional stats)_
 
-- **Volume:** 2402 questions, 26.7/day avg
-- **Answered (non-creator):** 1950/2402 (81%)
+- **Volume:** 2406 questions, 26.7/day avg
+- **Answered (non-creator):** 1955/2406 (81%)
 - **First-answer time (median):** 2.2h (p25 0.7h / p75 8.4h)
-- **Total volume trend:** `▄▇█▇▆▆▃▃▅▅▅▅▄▂▃▅▄▄▅▄▃▃▃▃▄▄▄▃▄▄▄▄▄▃▃▃▄▄▅▄▄▃▄▅▄▄▄▃▂▂▄▅▃▅▃▂▂▄▄▄▅▃▃▂▄▄▄▄▃▂▃▄▃▅▄▃▄▃▄▃▃▃▂▃▂▃▃▂▃▁`
+- **Total volume trend:** `▄▇█▇▆▆▃▃▅▅▅▅▄▂▃▅▄▄▅▄▃▃▃▃▄▄▄▃▄▄▄▄▄▃▃▃▄▄▅▄▄▃▄▅▄▄▄▃▂▂▄▅▃▅▃▂▂▄▄▄▅▃▃▂▄▄▄▄▃▂▃▄▃▅▄▃▄▃▄▃▃▃▂▃▂▃▃▂▃▂`
 
 > ⏱ **Reading spike timing:** a spike dates when users **piled in** — a *lagging* signal, usually days after an incident's onset and often near its resolution (e.g. the Jun 2023 Libero outage began ~Jun 14; the questions spiked Jun 19). Treat these as pain-cluster / triage signals, **not** real-time incident detection.
 
@@ -72,9 +72,9 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| v153 | 576 | `▂▆█▆▅▅▃▂▄▆▃▅▃▂▃▃▃▃▃▂▂▂▄▄▃▃▃▂▂▂▂▃▃▃▃▃▃▄▅▃▃▃▄▃▃▄▅▂▂▂▄▅▃▃▁▂▃▂▅▃▄▂▃▂▄▃▄▃▃▁▃▃▃▃▄▂▃▂▃▂▁▂▁▁▁▂▂▂▃▁` |
+| v153 | 577 | `▂▆█▆▅▅▃▂▄▆▃▅▃▂▃▃▃▃▃▂▂▂▄▄▃▃▃▂▂▂▂▃▃▃▃▃▃▄▅▃▃▃▄▃▃▄▅▂▂▂▄▅▃▃▁▂▃▂▅▃▄▂▃▂▄▃▄▃▃▁▃▃▃▃▄▂▃▂▃▂▁▂▁▁▁▂▂▂▃▂` |
 | v157 | 225 | `▆▇█▇▇▇▃▃▆▅▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
-| v162 | 219 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▇▅▆▃▃▅▂▅▄▃▅▁` |
+| v162 | 221 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▆▅▄▃▆▅█▅▄▇▄▇▅▆▃▃▅▂▅▄▃▅▂` |
 | v159 | 208 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂█▆▄▆█▆▃▆▆▄▅▇▆▃▂▂▁▂▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v158 | 186 | `▁▁▁▁▁▁▁▁▁▁▆▆▅▄▂███▆▆▅▅▄▅▃▁▁▁▁▁▂▂▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
 | v160 | 174 | `▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▃▆▃▃█▅▃▄▃▃▄▅▆▁▂▂▁▁▂▁▁▁▁▂▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -84,7 +84,7 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 | Value | Total | Trend |
 |:--|--:|:--|
 | m:gmail | 235 | `▂▄▃▃▃▄▂▂▂▄▇▃▂▂▂▂▄█▃▄▂▂▂▃▃▃▂▂▂▃▂▃▅▂▁▁▃▇▄▅▄▂▃▅▃▂▃▃▂▃▃▄▃▂▂▁▂▁▃▂▁▂▂▁▃▄▂▂▃▃▄▃▁▂▄▂▂▂▃▃▂▂▂▁▄▂▃▁▄▁` |
-| m:microsoftemail | 160 | `▃▅▃▁▆▂▃▂▂▁▆▇▂▁▁▃▅▅▂▁▅▁▅▅▃▁▃▅▃▃▃▁▃▂▂▁▃▆▂▃▃▃▃▅▃▂█▃▂▁▆▂▁▁▆▂▂▃▂▅▆▇▂▂▃▂▃▇▂▂▂▆▁▅▅▂▂▃▆▂▃▂▁▁▂▁▁▂▆▁` |
+| m:microsoftemail | 161 | `▃▅▃▁▆▂▃▂▂▁▆▇▂▁▁▃▅▅▂▁▅▁▅▅▃▁▃▅▃▃▃▁▃▂▂▁▃▆▂▃▃▃▃▅▃▂█▃▂▁▆▂▁▁▆▂▂▃▂▅▆▇▂▂▃▂▃▇▂▂▂▆▁▅▅▂▂▃▆▂▃▂▁▁▂▁▁▂▆▂` |
 | m:yahooemail | 107 | `▂▂█▅▁▇▄▅▂▂▄▄▂▁▁▂▁▄▇▂▄▂▄▅▂▄▂▂▁▂▂▁▂▁▁▇▂▂▂▂▄▂▁▂▄▂▁▂▂▁▄▂▁▁▂▄▂▂▁▁▄▄▄▁▄▂▄▅▄▁▂▂▂▂▇▁▂▁▁▂▄▁▂▂▁▁▁▁▄▁` |
 | m:spectrum | 44 | `▁▃▁▁▁▁▃▁▁▁▁▃▁▃▁▃▁▁▃▁▁▁▁▁▁▁▁▁▁▁▁▁▅▅▆▁▅▅▁▁▃█▃█▅▃▃▅▃▁▁▁▁▁▃▁▁▁▃▁▃▃▁▁▁▁▁▁▁▁▁▁▁▁▁▃▃▁▁▁▅▁▁▁▁▃▁▁▁▃` |
 | m:att | 33 | `▁▄█▅▂▁▂▁▁▁▁▁▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▂▁▁▂▁▂▁▁▁▁▁▁▁▁▁▂▁▁▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁` |
@@ -127,7 +127,7 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 | Value | Total | Trend |
 |:--|--:|:--|
-| os:windows | 1943 | `▄▇█▆▆▆▃▃▄▅▄▅▄▃▂▅▄▅▄▄▃▃▃▃▄▄▄▃▃▅▄▄▄▃▃▃▄▄▄▄▄▃▄▅▄▃▄▃▂▂▄▄▃▄▃▂▂▃▄▄▄▃▃▂▄▄▃▄▃▂▂▄▃▄▄▃▄▃▃▃▃▂▂▂▂▃▃▂▃▁` |
+| os:windows | 1946 | `▄▇█▆▆▆▃▃▄▅▄▅▄▃▂▅▄▅▄▄▃▃▃▃▄▄▄▃▃▅▄▄▄▃▃▃▄▄▄▄▄▃▄▅▄▃▄▃▂▂▄▄▃▄▃▂▂▃▄▄▄▃▃▂▄▄▃▄▃▂▂▄▃▄▄▃▄▃▃▃▃▂▂▂▂▃▃▂▃▁` |
 | os:linux | 212 | `▃▅▆█▁▃▂▆▆▅▃▃▅▁▅▂▆▃█▆▂▁▅▇▇▃▆▁▃▂▃▅▇▃▃▇▆▁▆▅▅▂▃▂▆▅▆▁▂▁▃▅▂▇▁▂▂▅▂▃█▆▇▁▃▁▆▇▆▃▇▅▁█▂▆▂▁▃▂▂▂▂▃▁▁▂▃▃▁` |
 | os:macos | 168 | `▁▄▄█▂▂▂▁▅▄▃▅▂▁▅▄▂▂▃▂▂▇▄▂▂▂▅▂▅▁▁▃▁▂▁▂▅▅▄▃▅▃▅▅▅▄▅▃▂▁▅▃▂▄▁▂▄▂▄▁▂▄▂▁▂▁▄▄▃▁▂▂▂▂▃▃▃▄▃▁▁▂▁▃▃▃▁▂▁▁` |
 | os:android | 23 | `▁▅▁▁▁▁▅▁▁▁▁▁▁▁▅▁█▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█▁▅▁▅▅▁▅▁▁▁▁▅▁▁▅▁▁▁▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▅▁▅▁▁▁▁▁▅▅▅▅▅▁▁▁▁▁` |
@@ -148,4 +148,4 @@ Causes surging **regardless of version** vs a trailing day baseline — provider
 
 _Notes: spikes detected at **daily** grain (coarser grains catch slow-burn incidents a daily threshold misses — e.g. the March 2026 GMX provider outage). Volume / cause / OS trends span the full scraper history (2023-01+). **Version×cause covers 2026-02 onward** — the native `thunderbird_version` field ([Kitsune PR #7443](https://github.com/mozilla/kitsune/pull/7443)) is only populated from Feb 2026 (~27% → 85% by mid-2026), so earlier questions carry no version; cause-level spikes use all history. Thresholds calibrated on the post-backfill baseline. Full IDs per spike in `PROJECT1/desktop-daily-version-cause-spikes.csv` (version×cause) and `PROJECT1/desktop-daily-single-spikes.csv` (cause-level); full series in `PROJECT1/desktop-daily-rollup.csv`._
 
-_Last updated: 2027-01-01 04:33 UTC_
+_Last updated: 2027-01-01 16:35 UTC_
