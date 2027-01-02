@@ -5,7 +5,7 @@ title: Thunderbird Android Report - 2026-04
 
 # Thunderbird Android Report - 2026-04
 
-*Last updated: 2027-01-02T18:09:16.003783*
+*Last updated: 2027-01-02T19:06:36.726928*
 
 ## Summary
 
