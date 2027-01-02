@@ -1,2 +1,2 @@
 Date,num_questions,num_solved,solved-percentage,num_ignored,ignored-percentage,synthetic_solved_by_random_contributors,synthetic_solved_by_random_contributors-percentage,synthetic_solved_by_trusted_contributors,synthetic_solved_by_trusted_contributors-percentage,synthetic_solved_rate,question_ids_question_creator_answered_last,question_ids_trusted_contributor_answered_last,question_ids_random_contributor_answered_last
-2027-01,17,4,24,4,24,1,6,6,35,59,1626134;1626140,1626059;1626138;1626144;1626147;1626189;1626191,1626183
+2027-01,21,4,19,4,19,1,5,9,43,62,1626134;1626140;1626191,1626059;1626138;1626144;1626147;1626189;1626196;1626221;1626222;1626225,1626183
