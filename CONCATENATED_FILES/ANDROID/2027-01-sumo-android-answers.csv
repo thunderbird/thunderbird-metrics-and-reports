@@ -1,2 +1,3 @@
 id,question_id,created,updated,content,creator,is_spam,num_helpful,num_unhelpful
 1871834,1626120,2027-01-01T14:41:27.526502Z,2027-01-01T14:41:27.526508Z,"<p>See the link below. </p><p><a href=""https://support.mozilla.org/en-US/questions/1624806"" rel=""nofollow"">https://support.mozilla.org/en-US/questions/1624806</a> </p>",platform34,False,0,0
+1871905,1626182,2027-01-02T00:49:47.639157Z,2027-01-02T00:49:47.639168Z,"<p>It's already fixed in the code and scheduled for inclusion in the TB v28 release. <a href=""https://github.com/thunderbird/thunderbird-android/pull/12162"" rel=""nofollow"">https://github.com/thunderbird/thunderbird-android/pull/12162</a> </p>",platform34,False,0,0
