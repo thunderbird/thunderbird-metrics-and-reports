@@ -95,4 +95,4 @@ _None — every cause cluster in December 2026 has appeared in a prior month._
 
 _Prototype engineering month-over-month summary · from SUMO Spike Detector feature tables + spike detectors · December 2026 vs November 2026._
 
-_Last updated: 2027-01-01 20:04 UTC_
+_Last updated: 2027-01-02 08:04 UTC_
