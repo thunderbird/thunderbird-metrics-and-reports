@@ -5,7 +5,7 @@ title: "2027-01 exec summary: Thunderbird Desktop support spikes"
 
 # January 2027: Thunderbird Desktop support spikes
 
-Executive summary for 2027-01. It covers 1 Thunderbird Desktop support questions. The tool wrote this page on 2027-01-01 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
+Executive summary for 2027-01. It covers 16 Thunderbird Desktop support questions. The tool wrote this page on 2027-01-02 05:31 UTC. No AI read the questions. The tool uses regular expressions and standard statistics only.
 
 <details markdown="1">
 <summary>Glossary</summary>
@@ -38,12 +38,12 @@ January 2027 is still in progress. The counts will grow.
 | version×cause (a release caused the problem) | 0 | 0 | 0 |
 | cause-level (mail host, protocol, antivirus, feature) | 0 | 0 | 0 |
 
-January 2027 holds 1 questions, about 1 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
+January 2027 holds 16 questions, about 8 a day. The detectors need 8 questions of one kind in a day, 6 in a week or 8 in a month before they call a spike. At this volume most real clusters cannot clear those floors, so read a zero as "nothing large enough to fire", not as "nothing happened".
 
 Three more numbers for context:
 
-- Volume: 1 questions. 1 of them (100%) carry a cause tag. The count per day was `█`, one block per day from January 1 to January 1.
-- Answers: 0 of the 1 questions (0%) got an answer from somebody other than the person who asked.
+- Volume: 16 questions. 7 of them (44%) carry a cause tag. The count per day was `█▅`, one block per day from January 1 to January 2.
+- Answers: 13 of the 16 questions (81%) got an answer from somebody other than the person who asked. The middle time to the first answer was 0.6 hours.
 - Release-adoption version spikes: 1. Users move to a new release, so the bare counts rise. These are not incidents.
 
 Every spike row, with its example questions, is in [All January 2027 detail](#all-january-2027-detail) below.
@@ -88,7 +88,7 @@ Version and operating system are filters, not causes. A rise in the bare count o
 
 | Grain | Rise | When | Dimension | Value | Questions | Baseline |
 |:--|--:|:--|:--|:--|:--|--:|
-| weekly | 34.0× | 2026-12-28 | tb_version_major | 162 | 34 [1625454](https://support.mozilla.org/questions/1625454 "cant find where to change email password") [1625471](https://support.mozilla.org/questions/1625471 "How to stop the annoying popup in the lower left corner of the screen for donati") | 1.0 |
+| weekly | 41.0× | 2026-12-28 | tb_version_major | 162 | 41 [1625454](https://support.mozilla.org/questions/1625454 "cant find where to change email password") [1625471](https://support.mozilla.org/questions/1625471 "How to stop the annoying popup in the lower left corner of the screen for donati") | 1.0 |
 
 </details>
 
@@ -99,19 +99,41 @@ The Thunderbird versions named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| v153 | 1 | `█` |
+| v162 | 7 | `█▄` |
+| v153 | 5 | `▆█` |
+| v149 | 1 | `█▁` |
+| v115 | 1 | `█▁` |
+| v140 | 1 | `▁█` |
 
 The mail hosts named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| m:spectrum | 1 | `█` |
+| m:microsoftemail | 2 | `█▁` |
+| m:spectrum | 1 | `█▁` |
+| m:gmail | 1 | `█▁` |
+
+The Thunderbird features named most often were:
+
+| Value | Questions | Count per day |
+|:--|--:|:--|
+| feat:import_export | 1 | `█▁` |
+| feat:calendar | 1 | `▁█` |
+
+The protocols named most often were:
+
+| Value | Questions | Count per day |
+|:--|--:|:--|
+| proto:smtp | 1 | `█▁` |
+| proto:oauth | 1 | `█▁` |
+| proto:imap | 1 | `▁█` |
 
 The operating systems named most often were:
 
 | Value | Questions | Count per day |
 |:--|--:|:--|
-| os:windows | 1 | `█` |
+| os:windows | 13 | `█▄` |
+| os:linux | 2 | `▁█` |
 
 
 </details>
